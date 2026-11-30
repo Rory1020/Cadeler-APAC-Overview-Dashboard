@@ -1,70 +1,6 @@
 window.NEWS={
- "industry": [
-  {
-   "title": "KEPCO E&C and Minh Thach agree to develop 500 MW offshore wind farm in Vietnam",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2l4bXZBR1RVUHU0ek42bWJ3NEZIUm9JSDc1RVpCNVRCb2FnVnhaSUJPVXdTb1BRNTFWcEhxMXpCR25HbVZrSFplYk9xaFp5Z0pOQVdsR3pwenA2NUZkelJfZEdYYVQ1MkRLT1hWendmV2owaGo4LURJTXJSalpvZF9YdThfWF9xV0lSUHhHNk42LWdnY1lESUI1QlVSR1JYeFA5a3FUb04zUUtrQlhGV2t2Z3J6cl9KNVpKY0tTWDh4azR3TUplVVQtRnZjNmFEN0R3M1Vhaw?oc=5",
-   "source": "Windtech International",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
-   "title": "Work starts on 1st PH port for offshore wind dev’t",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWNwSG1yeThkREVsRjdydTE2MmVRcjZmZzg4NnhNWmxyeklHM3hRaV81TDJXZTAySS0wMkt0cWVpR29JeVQzUV8xQ0MtNWZjRHA4cm82UDc4dklxdDlRd0FJUy12cHdKUXhJNkpQVnJvSF9teldNSjVyT1U4OEw2MWFXWmlSV1NEN1ZDQ1JvVdIBlAFBVV95cUxPRkVNTzhBZC0zVnFjajhOWV9neDhLWTkzNVZJRTdpY2w1MFF2azM2MU01UmRnZk9VWFdBX09NV3BsLXozaGNDUkN6T0JQczRIUXJPb0M1Yl9CdzEyNUVXUUp6b2I5MzROSFFUZjIyQlBkbXduZzJObTNfQWJEeHJtMmQwSkVsNkFlaFBRSExOci12MUkx?oc=5",
-   "source": "Inquirer.net",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
-   "title": "PetroGreen, Ming Yang partner for 2 GW Philippines offshore wind project",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTV2TFUtMFktcXE2b1dqVGxSWlpXek00cG9ucGpleUg4SGR6a1hEUnZEQ3pXOTc3T2JUM3ZLRE9FdkRWWW5nSDlTRmlMS3oyTElTcjlwei1Xa2pPUXhRanVhcXF4X1F3dFhNRXdhcWRaNmRaTUpFa1VZTnd5UVdJTHl1WlpBZWZKd3dEeDFEX1pQY1RYd09mTTVUZmZjaDdvUEpPdTkyUlpWU1RrejJFaA?oc=5",
-   "source": "Renewable Watch",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
-   "title": "HVDC Transmission Cables Market To 2035: Offshore Wind and Interconnection Demand Drive Growth - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZVhQcWxCOFhEZmllRC1iVzlMTFUwbVM5MUhDVTJYa0dNbk1JU2xIMElVdUlyUHpiYUZoS1QzRmxyOGNjMmEyZHZrclJxQl9uSDZEeG5ZU1ZZWDMtTWRDM2VWTkFvMjBZR19PZG9SQ0tDRkdjVV9HNWl6T052aExub2E3WHdFVUpLMjEtQi1NbXVtZlJvR0JXbDRGSExBVUY0LUpZUF9iMkZwU3BMZXlVVW1XWjJmck9JVTBzaG1uVFJwRFVVbjRQcG14d1dmUTd0aGloZmtJRQ?oc=5",
-   "source": "IndexBox",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
-   "title": "PPA builds P2.3-B port for offshore wind project",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRExBM2dtd2Vqekc4QWpvVERxYWg2QlFTQjJ5aE9xVTNqVDJoLWlacGpOd1UwTGNFNWhLekdoN0ZBXzNWSi1RNEhFQXduajB6M0trdTlPWkN0WVRQbEpPRWlsbE1Hd2tvMFp6Q3lmWlZLc0l2NC13cW9PNE43bjlzQUoxdkFrelZ2MHZ6VU0yZmhHMTFr?oc=5",
-   "source": "PressReader",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
-   "title": "Camarines Norte port to become Philippines’ offshore wind energy hub",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDhnYTVlUnF0TDdoQVN5WGcwR1JtWXRkYTZXbXZoYTBfdUhDc09qYTZaTVVVRmx5TUxLeEtuN1J5T254NjNNcFNZX1BjaXZITWR6bnJxMC0tdF9MNS1SNzgyNWVTZ2F1el9FTVVmSHZyN3E4OGljTnFfdTdUWnFjWEhyczhsZGpnUzhVa3I5VTNVQQ?oc=5",
-   "source": "Philippine News Agency",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
-   "title": "PHP 2.27-billion Pambuhan port to support offshore wind buildout",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZENFQ0lXNmZQeGY3c3FtRU1SbHJwUkMzOHZBWS1oR3ltSkhfSFVOUERILS16OXFPZm5BZzEtUzFFUDhmLVZHeG9sc0RFcklqdGVRNE92ckVMRTRXRzE2TGt0Smt2dV82eXlOUF9XNmFmQ1U5cjh3OWZkdW5kUWlKXzhoNnJTc2FRVUplV3lqSkZDbEZPN2s0Q0FR?oc=5",
-   "source": "Power Philippines",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
-   "title": "Philippines starts wind port buildout ahead of 2028 target",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHkxWlJybDk2d2JzVVhqVmRoQ2w4SEZCUkQzRHM2di1SSnZSdmthdHBBUzFZMFRrNVZFTUJIT3hwTjJzYXdQYWNYSzhZaTZDcWxtdVpfX21IUFhyN1hwNU5wNG1pdGZMbzg1NFhNOEtKdnRDMjUtVXRSQkpnMWhPbi1ERUVjQ0dvU2VReGJhaEM?oc=5",
-   "source": "Manila Bulletin",
-   "date": "2026-11-27",
-   "img": ""
-  }
- ],
+ "industry": [],
  "competitors": [
-  {
-   "title": "The Wind Power List 2026",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WNVhlNkR2SXNOQ3dGamdQb2d4UzkyOFE0ZWNoRG4tN3NJS0RKa1BvNWtBZkNXa1BPR2l1ckJtNzZrMVZ5cm1CT0NzU0d5YndtdVpVX3g3V2NfRFYzQkY3UjZ2U1U1aGFGM3Jxd0hpSkU2eVhXRFM5Ng?oc=5",
-   "source": "Wind Power Monthly",
-   "date": "2026-11-26",
-   "img": ""
-  },
   {
    "title": "CIP, TECO Enter Onshore Substation Deal for Fengmiao 2 Offshore Wind Farm",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWpvUTFKNjJZZ2ZIcmt1VVZWY2NGdDlhdmRkc2lGYzVGYXQ0amVKRi0wN2xHMUY1QjJ2Z0h5ak5MN3lKaTdmYmxxS0otdzRSdGJtZ1REMkRvWDhadjgyZ0ZndUlaM0FpRUlrekUwRFZ1QUJmMEdfS2hjY3NQSjc2MDlZT2hOS09mb3dYQ0Zla2JsX0NWWFhReGdqbnoxMHZYMlFpLVRFSkVWTlhBUUtjc2RR?oc=5",
@@ -87,7 +23,7 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "DNV supports Taiwan’s offshore wind with Formosa 4 design certification",
+   "title": "Taiwan’s offshore wind project advances with DNV certification",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xT3VLci1xa2Q1TTdaUjJvcXVWY1RuRHF3eG5oY0RERnF3LXBJR1pYUE5BeTJNbC1YUjNHMGZQZ0RjbmFpVGJnXzN4ODRURlRFblRFMWdIZklWRS1vNXZMSmFyRjN1UkR6dVhmUG9sWG9DM2RJ?oc=5",
    "source": "Inspenet",
    "date": "2026-11-23",
@@ -113,27 +49,20 @@ window.NEWS={
    "source": "Offshore Wind",
    "date": "2026-11-19",
    "img": ""
+  },
+  {
+   "title": "DEME’s CDWE Completes Offshore Installation Works for 1 GW Hai Long Offshore Wind Project in Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmpuTXRMamgyTWREOEl3RVNaenN6M3RpemVoTkE2eUY1bVZDM3l4cVYyQ2hDRjlMMFhDaEc0TUpKc09mRGNnY2JnWTVJbzhUalR2bm05M2I0OUFPQjBiRzZNMnYtS0hlUldUNXZVTm1FbFNqRzlTd3I3dWdvYUUxd1pzRkw3Q3pWUEZHRTkwNWdLXzFOQnBQNll1T3hIVk5BYXYxYnhaSUU4MEp5X1pwU1NNS095UWJlU2N4U1RVblFmV00?oc=5",
+   "source": "Windtech International",
+   "date": "2026-11-17",
+   "img": ""
   }
  ],
  "cadeler": [
   {
-   "title": "Cadeler plc (CDLR) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53S2V6WjBZSnYwemhTeXdkdlNKdUVNa1p0TXEzc1hleDZ5UHhEdHFtRi1UZ090djNGbHR6NWZOalZIZjl3eldHTk1jRDkxR3ZrN2c?oc=5",
-   "source": "Yahoo Finance UK",
-   "date": "2026-11-24",
-   "img": ""
-  },
-  {
    "title": "Cadeler revenue jumps 94% as offshore wind fleet expands",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmhtY0VWcXRSTDgzZ21kTzRjc1YxRDFLeG9fTzF1aUF6TmpaNlJnNEdZY1ByOUVCWHFReUNVbUZ4ZGIxSlo4dXVqNlh3OTEzcm1fYXlocE1wSWVINXNDelBVdVRCX2RUSHVRcmVXVENfTUJ6cHFIWG1rUGhiV3J4R01tclRTTGRzN0F3Wlptazhycm53WGhXUjN3OHo1VUNoZWdKWmRlTQ?oc=5",
    "source": "Recharge News",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
-   "title": "Cadeler reports higher revenue and fleet expansion in Q3 2026",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1J2aDBVWUYtdjZxMXU2SnhsWkdTZTl3UElNbnM1S0Y2eUVocHYyRzdKUzF6bkJUTnNocXZpUHFvX1JyR05SNFdCMmJWRzZkckhGWU5iaFU5QThiblRzSU00TEUyeUZrNWNlZGdxYVo1UHpmRUg4anFNYmQ2eVVSMXUtU3c1NDRvTGtOLTRjOG4ySjdqaHpzeWQwTUVTWkdZbXVYYi1iTTlmZk1lV1VPZlNpcw?oc=5",
-   "source": "Windtech International",
    "date": "2026-11-23",
    "img": ""
   },
@@ -145,23 +74,16 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Cadeler Q3 2026 slides: revenue surges 65% amid integration costs By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcEhvWUZaaDg4VFZ4ZkJpTTVLNUNNOUVTWTJScmZRc0wzcjR1QWwyQXk2YlRua2lVSnlya3RRUzY0MDZObUZ2WEJRdXkzVWxacFhXaEwzU2VEdXZYQm00X0Rrei1hZDZIeVEySzRtUGhOR3RMUXJRX3E0bVpJNXJ1dlVHOXcwc2VTWUt3NXlKNzV4NkxueVlmN0NoQVBua0x0dTk3VW9VTmhCUUxpbmJJbHdqSERxMVRrYlJadlpDRkhzUQ?oc=5",
-   "source": "Investing.com UK",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
-   "title": "Q3 2026 Earnings Release: Cadeler Delivers Robust Revenue Growth Alongside Continued Strong Execution and Investments in Its Full-Scope Foundation Installation Capabilities",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdW5UYzcwMk02cTZzTnpJajJsTlVyWUVUYmh2R1B1ekszNWs1ZXNNRVFDaEtDcE00Q0J1WnFGV2R3b3lOQXdzWVY5TmNITk92UDJRU1VFUXk0U2poY3JETWE3T1diVFA0ZURraUNtOUtvbk1Nbk1oYXNPWUlaQ2RURFNBbDU5anNI?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
    "title": "Cadeler A/S Q3 Earnings Call Highlights",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU91STNMNG1YWml4TFRpWGt6MXk4WFlnMlZzQXItQ3pfeHhmajFFWjhTWTh5UjNOODNKMEluR0FnRFVPemhCNGNSOXVCZ0Iyckp0Nkg3ZkwzWk9OelN2d2ZrVXYxX2Q1ekhYb1FQM2FoMjF2R1pNcFpXWDhwSzI3UjNSaVMzWG9yOE02a1Rha0N6Uzc5T0hvZ2l1eWJPaHpycUNGY0JB?oc=5",
-   "source": "MarketBeat",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWThTcnZrMzFveGcwVy1faWNYd3ozWlYxX2VYVUthMFJKU3ZZZy1uZXVyR2hTRG5jRGdaaEV2b3dkcm05aWN3S21ibTItR21zcjlEYkpwdl9Oc3llNlV5Wl9NZ2I0WVdHaUVxNFhHQ0Y0ejBxc0hEaTBJLVdyYWF4OHFKVzB2SS1IVkhmNDcyckZfb3p2SzUtOEJPcWdzbm1fNGc?oc=5",
+   "source": "TradingView",
+   "date": "2026-11-23",
+   "img": ""
+  },
+  {
+   "title": "Cadeler Q3 2026 slides: revenue surges 65% amid integration costs By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUk12QXpKWmp2UWhHa3Q5Y0U4X0EtZmp0Tk52anIwN3gzcHNoUTItMTBSWUNoMHhLQlYwdU5lMXh2NGpwRERjMGctSDJRaEdjVTZTRmJHRXVIcG9nODdETEtDTnhmT05IMmdmMjg0cFpub3pvZnFxUW9DXzYzc2hkUzBVSWk4dGtWWUliN2RTOThHd0xEdkNGQVdtUXRLY2pEYlNYUmpETmo4Njc2Y2ZIcHpUR3RVcWxYZ2lLTGM2cXZOQQ?oc=5",
+   "source": "Investing.com India",
    "date": "2026-11-23",
    "img": ""
   },
@@ -171,7 +93,28 @@ window.NEWS={
    "source": "Offshore Wind",
    "date": "2026-11-20",
    "img": ""
+  },
+  {
+   "title": "Dogger Bank Wind Farm signs Cadeler contract for second turbine installation vessel",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzFCMllnV3g2dVYyYnRINXI2a0I3RnRrNVdwbXgtTXltS0NxZk93TGFVSUJiWXJrYWVWLUsyZVlIVHRiVmtYcjEtN1NubmNnLXJnLVprUnlOLUlUVGc4V3lMWUZUQ3VFczUtN3BWMzAtYWo1LWFrbkVGNjg0ZFNOelR2VVcxdjNUUXF5MWFCWVpfTW13d2hWVWRXd2dMS2NwNlRXNEltS2RYQzdyYjNzVjR1Qnd2QnBidWNQMUF1RFkxRDlFTUE?oc=5",
+   "source": "Energy Global",
+   "date": "2026-11-05",
+   "img": ""
+  },
+  {
+   "title": "Fugro Wins East Anglia Two Post-Installation Survey Contract",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWV2elIteG1WMVlFalNsTFZXbnRWMVRwZXpmdmZaMks5dVhBdF9kM3UzS3pCVkhUNUlScjFnVkUxRFUxdUIwQ0U5Si1vZTQxa0RnVHNLRThZbUd1a0tDaHk5cm56aFo4eHJRNXRxUGhfbFhsVWd4S3VFc1VZS3BiQjY0MV9GSGVrcGozWXlYLVR6aS1IbGlOTEtoQVpZbFhOZ0E?oc=5",
+   "source": "Offshore Wind",
+   "date": "2026-11-04",
+   "img": ""
+  },
+  {
+   "title": "Cadeler A/S (NYSE:CDLR) Stock Price Down 11.8% - Time to Sell?",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjBxYk1CYk5SbjhIX0h2OUZ1UHl4dExSTTFaZnprT2lBSFA2X1pZU1dYYVFLSFNrMnlNTmFGbjN1cUJncnNLSk02MmR0d0hmNWotd0htYkF6TDJkNGdoX1lPUE5rSURCd2NjdHdtemNfTDljUkpweVhmZWFrc1FYMEZncmFlY1pXSEpCX0twZlVuTXhveGVfMG5wUHA2alVwWGk2SHdzcHBRNDBLMHc?oc=5",
+   "source": "MarketBeat",
+   "date": "2026-11-03",
+   "img": ""
   }
  ],
- "updated": "2026-11-29 02:43 UTC"
+ "updated": "2026-11-30 03:01 UTC"
 };
