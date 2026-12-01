@@ -1,6 +1,91 @@
 window.NEWS={
- "industry": [],
+ "industry": [
+  {
+   "title": "Can Japan meet its offshore wind ambitions amid rising costs, project setbacks?",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFUUZPaWZzalV4LTRyS1FtQnZRQmY4UE5wbUVESUhaQ2ZOWnVQZVBoVS0xcGZBMjhzWjcteTRNMUpTaEJVWW1KQ0JlU3NxdUJtR19Pa3IwaWlBSXF5MUdHWTFwaFRHV3NaTnpCQjkxTUJDbXBja3l3Qg?oc=5",
+   "source": "Reccessary",
+   "date": "2026-12-01",
+   "img": ""
+  },
+  {
+   "title": "Wind Energy Association to Hold '2027 Offshore Wind Supply Chain Conference' in Songdo, Incheon",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zdGRXeHlwd1EyRGg0Y2loLXBTN2h6Z1ZLVFJqRW9SZE1pQktzTExxbDhCNzg3WTFRS0hOQTd1MTk0aXZobDNmbWNDMTFZTE9TQ0tqUDB3RGt5V3RFdW9MYlAyY1NpMlFS?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-01",
+   "img": ""
+  },
+  {
+   "title": "Vard Launches UPO's First Hybrid CSOV in Romania",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckVwaF9GQnp3SEJNa3pZbUZUT09jenpZcmlDSDN4ZjBJSkgtOVBkSXZ4aDhvbnQwejBPcmR4NEh5YlNaQjdkWHByc1g2czZiOGhsR1EzZXg0dWp6bWpPQ3Z1RHFGeHBWbmp1Nm5VMklUU0d4UVVudXNNaTBKRmU1eWVoY2lrR01WWFNmc3lIbFg?oc=5",
+   "source": "Offshore Wind",
+   "date": "2026-12-01",
+   "img": ""
+  },
+  {
+   "title": "Vard Launches Vessel for Taiwan Offshore Wind Work",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0RHMWh0WHhBZmw2SlBFc3d6T3FqZmI4MWRCbXV5UklKUzN5QTdQX2V1RW5Wb2NhYVFRMlVsMUVaeDZIT0syWng0SldMOXBITmdvMXVQMGVEaWhuVk1YYnFzTTE1ODJ3Q2pqS1g2Z3RMVkZmSGdhVm9aSGlEWlBvdVBYUnFzX3ZXOUVVN1RVcw?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-01",
+   "img": ""
+  },
+  {
+   "title": "Taiwan unveils floating wind tariff",
+   "url": "https://www.renews.biz/offshore-wind/taiwan-moots-fit-for-floating-wind/",
+   "source": "reNEWS",
+   "date": "2026-11-30",
+   "img": "https://www.renews.biz/wp-content/uploads/2026/06/taiwan-flag-wikimedia-300x200.jpg"
+  },
+  {
+   "title": "Why the Philippines is betting on Chinese wind power amid security concerns",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWNfVkxlRmpkOFVybUF0Z1hkTW5GZW9yeGFvUVhMaDVnY2FldHNCdVphRmZGazE4bTlBZmtBb29UaDE1ZXFNdmwyOHVkOHRVeHdpZEZPRERNYnlPUDUwSkhzcXdybmdScDY2TnRtRWdpZ2IyMGgwemE0MGU3ZndWdzdKTkVtak81T1lVdGZmTFkyanh5RFQyS0lSQTY2NF83WXgyOURLdjhBVmlPWXc4c0pCODl1cnNXWWFMT0JsSdIBvwFBVV95cUxNYjdlVzFiQ0RINTFjcmp6UjQ4cnpEamlqOG5BQnE3TEw4U0RsYmdEUUpxc2s4SXd3M2R0aXlIeVQ0U0VfeGNrdzRJWlNvZHZSbGItbEs2RVB2bURaT0Fxcy1fMTZacEpaS3VjMmk2SW1GSlRKMFVIQlpxNEdWSXg3NFBGMnU5VWIyODlMbjlaRTJPMXlEUHRUUzJOSng2cWJvZ1NDTnljUEx3UkdiYVBSMFRGMWNMMmhwLVN5ZlZkRQ?oc=5",
+   "source": "South China Morning Post",
+   "date": "2026-11-30",
+   "img": ""
+  },
+  {
+   "title": "RWE CEO warns Germany's grid plan may push wind and solar investment overseas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVHZVbW1fQ085bmFoaGxyUWZ4Zl92MWtTTlhnelV6b2pxSHBZem1Vb1FqbTA3N3pRRUd2T3Z5R3preE5vX3JyajRWakdJb0ZKODRaZFJKRVpXN3dfTDlBeEE4b2k2NHNVYm9Rb3hKb3RMelk4VVo0a1hFdVN0VUtseTgzV2Y2eU0tamU4S2hhSGE0VjhaM0c2OHBPcm9QRG9ISm1hSXJGb0tQbXRCWTZOdUVpRzVOeTgya3VWZ3pkSGNjQQ?oc=5",
+   "source": "Recharge News",
+   "date": "2026-11-30",
+   "img": ""
+  },
+  {
+   "title": "Incheon to host largest-ever offshore wind expo next year",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93V1U0XzRSWVRtOW1TNWJ4ZHNkWFFITFQwc3JDOVNNSF9DM1FiWkRRS2RLYW9zb25HSWRXSkNCNEhiX21iUWNfWERCamxJcmUySEVKS1RaSQ?oc=5",
+   "source": "헤럴드경제",
+   "date": "2026-11-30",
+   "img": ""
+  }
+ ],
  "competitors": [
+  {
+   "title": "Jan De Nul commissions giant cable-layer",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNndUT0NKUUI3MVNUU3F4YmtKNHpxaXdVY3BoeURMSzVuZTRsZEtTdHBsN0RkY05WQ1dmaHFlbFB3SVhkaENHbDV0VWpBYzJPNFBUczlaZkgtenZuWTZaaTQ0UVJ4SzhUQUh5QklCc05oU2RGdDlpVXJxUEFOVmJ2QnNnQ3o?oc=5",
+   "source": "reNEWS",
+   "date": "2026-12-01",
+   "img": ""
+  },
+  {
+   "title": "Maersk Expands Western Australia Connect Service Between Asia and Australia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVlNQaWtQQkJEUHRGcmlIa25GY0lPUGJhQlJOMU5STHBCekJOQXlFcXNMQWhPY19ySEJsbGtIdV9TYVlxdHpDd1BpYnhiWDV3UFdiV1I0a0pRR19VWEFPdXoyUVJ5VjdZcng4dlRKVnZ0MkctX2VjYVBncks5SlZwRXF2WjNoczQyZ1VwTHZjQUFubmZGZGtQcDlHSzJlSkdzNmdhSWpwUmVYTVZHX3lrWHR6bFZpVTRQU3ctajRxcw?oc=5",
+   "source": "Data Portuaria",
+   "date": "2026-12-01",
+   "img": ""
+  },
+  {
+   "title": "Offshore Wind Market Size Forecast Signals Expansion To $120.04 Billion By 2030",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdm8tSGRNckplUDNWVEZTRlBBV3pDQ0pzb0RfYlZvNldLRVZ2bnJLNFFnVDVUQTd0YXpOblB6bUEzQ192aHg1Q05aMTZzZWVRRGQzUkRHTGpHbzVONmxqelFmZGNCbXZlUi1NN05ySERISWZLdWtXcml1YUtSZTlmbUJZdGtaYV9LZVhYNEczcWlpTEgwY24xSGpZMzVZSTA?oc=5",
+   "source": "openPR.com",
+   "date": "2026-11-30",
+   "img": ""
+  },
+  {
+   "title": "The Wind Power List 2026",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WNVhlNkR2SXNOQ3dGamdQb2d4UzkyOFE0ZWNoRG4tN3NJS0RKa1BvNWtBZkNXa1BPR2l1ckJtNzZrMVZ5cm1CT0NzU0d5YndtdVpVX3g3V2NfRFYzQkY3UjZ2U1U1aGFGM3Jxd0hpSkU2eVhXRFM5Ng?oc=5",
+   "source": "Wind Power Monthly",
+   "date": "2026-11-29",
+   "img": ""
+  },
   {
    "title": "CIP, TECO Enter Onshore Substation Deal for Fengmiao 2 Offshore Wind Farm",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWpvUTFKNjJZZ2ZIcmt1VVZWY2NGdDlhdmRkc2lGYzVGYXQ0amVKRi0wN2xHMUY1QjJ2Z0h5ak5MN3lKaTdmYmxxS0otdzRSdGJtZ1REMkRvWDhadjgyZ0ZndUlaM0FpRUlrekUwRFZ1QUJmMEdfS2hjY3NQSjc2MDlZT2hOS09mb3dYQ0Zla2JsX0NWWFhReGdqbnoxMHZYMlFpLVRFSkVWTlhBUUtjc2RR?oc=5",
@@ -16,45 +101,17 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Jan De Nul connected the offshore wind farm Baltyk 2 to the Polish mainland",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnlrWDQwaFdWR3dWUmwwNWJUR1J3dlNZcWlHZFhjdnR4RlBsQmxIWmpJNTFxUXNPc0VEVERiQktUTDFDMDViLW9SUmZmYjVnM2VtTERJbUZhNUZOM013cmdQaGpYQWRlUlNxMlRpc0ZSZmFuaFJnQ3UzQkdxQk82ZW9aSGI5TDRrb3B4Y0RLLVBzMzR1ajNDbk1TdDcyVFJy?oc=5",
-   "source": "DredgeWire",
+   "title": "KEPCO’s large offshore wind installation vessel plan faces uncertainty",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQi1WMkFmMU5lNk5IdmcwMUYzNngyNVBnalBGZ05WcW9XaGFxTTQ2ZE9fSDNtWEZzNmhFOXFEbHBia2dUc25sNkM1R2g5ZVl5dDBkSTlOUDhTT1lvT0tObnhweWd2XzFqQmVtd2pvSlNfWUFvRWplZGVnWE9aLUxvMzQtUUh6UG93a01HT2x4bXI2a19kSVp1VlNUeWRzSUN4SldEN05jYVp3WEZ2MFJHdE81T2NaZw?oc=5",
+   "source": "Ocean Energy Resources",
    "date": "2026-11-24",
    "img": ""
   },
   {
-   "title": "Taiwan’s offshore wind project advances with DNV certification",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xT3VLci1xa2Q1TTdaUjJvcXVWY1RuRHF3eG5oY0RERnF3LXBJR1pYUE5BeTJNbC1YUjNHMGZQZ0RjbmFpVGJnXzN4ODRURlRFblRFMWdIZklWRS1vNXZMSmFyRjN1UkR6dVhmUG9sWG9DM2RJ?oc=5",
-   "source": "Inspenet",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
-   "title": "Offshore wind projects advance as investment, construction and grid expansion gather pace",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFl0emRUQURwWHpHRE15TXFvaEUydEN3QnFIbENmX05acHdxZ1piNVNlRC1BM25PaGpLVk1rQmFFSko2bkRkd0ZHLWhRZVl3RkhoYVhQQ2tuaVRkTU1WcEtJaUZCUEtwVVhtSC1YNVVZTE50ODZCVUcwMktPYXlfRHpfdk1POGszNHhJVUpWd3JFRkUtV25tQ0k1dFRIcnNyOFhSQlA1c3ZDZlRVVzNpc1Qtd0hsZ01FOExWYW1oVkg5WG85M2xueWxvczE0NjdVYnNqLTlYYkF6YU5oSTJvRjNR?oc=5",
-   "source": "Offshore Magazine",
-   "date": "2026-11-20",
-   "img": ""
-  },
-  {
-   "title": "DEME completes land reclamation for Cuxhaven offshore wind terminal expansion",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUtJWHBUS3ZNeUQwVmpzTVJuTHhrM0RzNFk4ZTczVFZzYXRnTHlrMWhXcDBkLWZBdmhVdFFLUEwzZWlJUXRTRllaY2xCb2VkRnMtOUt1Xzd4a0JxUEJNQ0R2U1ZzUVV0SXRhNlRmMmxHX1o5X0JyX0dLdXAxUElUdmVOb2NKTmpjTE1SbU9OeVRSd0l4MG5QOEkxb9IBqAFBVV95cUxQcHRJYmlmVnFIdF9hcDN3LURpSG4zMWJndFBGOGlVemVxU2hLbjJXSG9wNGxVS251eDUwaG5MQm9ncFM2cDNyVGQwbDhxeWxHZWRmelJzWlh3RkM4b0hqZVE0bGlROEFRemJxLTZxQjZ4VjNOdW5za212bFp4NFhkZlUxTXpldzFyaldScS1fMUplejZWN0dDWWV4SFBVN2Y0aDBCV3FhN20?oc=5",
-   "source": "Baird Maritime",
-   "date": "2026-11-20",
-   "img": ""
-  },
-  {
-   "title": "NKT Upgrading Barge Bought from Boskalis for Nearshore Cable-Laying Ops",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPakdJaDdST3M5QTBNd0UtbnhlOG1oanhfdDhKeGtaMVotOEdtclN1TWM5R2xYSEZZWUlWZmJNdE5peVJ6RTB1MXVha2gybkY3eDhreXVVMWJ5TkFvX0FoZTNSMGhJUTE1amRtTGtpSy1naTQyOEN5SW13T1U3RzI0RWo4bUxIS3VEMTg3ZjYxNkE2aENkbWl3Wnlta1F0OUUyQzdBZlFvblptUm5HUGVwXw?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-11-19",
-   "img": ""
-  },
-  {
-   "title": "DEME’s CDWE Completes Offshore Installation Works for 1 GW Hai Long Offshore Wind Project in Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmpuTXRMamgyTWREOEl3RVNaenN6M3RpemVoTkE2eUY1bVZDM3l4cVYyQ2hDRjlMMFhDaEc0TUpKc09mRGNnY2JnWTVJbzhUalR2bm05M2I0OUFPQjBiRzZNMnYtS0hlUldUNXZVTm1FbFNqRzlTd3I3dWdvYUUxd1pzRkw3Q3pWUEZHRTkwNWdLXzFOQnBQNll1T3hIVk5BYXYxYnhaSUU4MEp5X1pwU1NNS095UWJlU2N4U1RVblFmV00?oc=5",
-   "source": "Windtech International",
-   "date": "2026-11-17",
+   "title": "Jan De Nul connected the offshore wind farm Baltyk 2 to the Polish mainland",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnlrWDQwaFdWR3dWUmwwNWJUR1J3dlNZcWlHZFhjdnR4RlBsQmxIWmpJNTFxUXNPc0VEVERiQktUTDFDMDViLW9SUmZmYjVnM2VtTERJbUZhNUZOM013cmdQaGpYQWRlUlNxMlRpc0ZSZmFuaFJnQ3UzQkdxQk82ZW9aSGI5TDRrb3B4Y0RLLVBzMzR1ajNDbk1TdDcyVFJy?oc=5",
+   "source": "DredgeWire",
+   "date": "2026-11-24",
    "img": ""
   }
  ],
@@ -63,27 +120,6 @@ window.NEWS={
    "title": "Cadeler revenue jumps 94% as offshore wind fleet expands",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmhtY0VWcXRSTDgzZ21kTzRjc1YxRDFLeG9fTzF1aUF6TmpaNlJnNEdZY1ByOUVCWHFReUNVbUZ4ZGIxSlo4dXVqNlh3OTEzcm1fYXlocE1wSWVINXNDelBVdVRCX2RUSHVRcmVXVENfTUJ6cHFIWG1rUGhiV3J4R01tclRTTGRzN0F3Wlptazhycm53WGhXUjN3OHo1VUNoZWdKWmRlTQ?oc=5",
    "source": "Recharge News",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
-   "title": "Cadeler delivers big increase in revenue compared to 2025 figures",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazNQRWJERlBoTVdPb1k0ei1uUk01dUtqMG5fNXV3QkpNZXdWRkZXSlZMcy1HSGlDd0FnRmRxaUQ1RWpQaVUwS1pjcW41VDNsRmdNYTZ1eXkwazJDd09TZUlrVlFtQWg1bTRjbVliZTJESkMzNzZzcGQ4Qjc1aWdJUmtseVRiQTFveUJ2cDRSX1AzZ0lqc2lieDdldW9pLTBESUJGVWkxY0ZIUFdVS1VvSnZlWXA?oc=5",
-   "source": "Riviera Maritime Media",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
-   "title": "Cadeler A/S Q3 Earnings Call Highlights",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWThTcnZrMzFveGcwVy1faWNYd3ozWlYxX2VYVUthMFJKU3ZZZy1uZXVyR2hTRG5jRGdaaEV2b3dkcm05aWN3S21ibTItR21zcjlEYkpwdl9Oc3llNlV5Wl9NZ2I0WVdHaUVxNFhHQ0Y0ejBxc0hEaTBJLVdyYWF4OHFKVzB2SS1IVkhmNDcyckZfb3p2SzUtOEJPcWdzbm1fNGc?oc=5",
-   "source": "TradingView",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
-   "title": "Cadeler Q3 2026 slides: revenue surges 65% amid integration costs By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUk12QXpKWmp2UWhHa3Q5Y0U4X0EtZmp0Tk52anIwN3gzcHNoUTItMTBSWUNoMHhLQlYwdU5lMXh2NGpwRERjMGctSDJRaEdjVTZTRmJHRXVIcG9nODdETEtDTnhmT05IMmdmMjg0cFpub3pvZnFxUW9DXzYzc2hkUzBVSWk4dGtWWUliN2RTOThHd0xEdkNGQVdtUXRLY2pEYlNYUmpETmo4Njc2Y2ZIcHpUR3RVcWxYZ2lLTGM2cXZOQQ?oc=5",
-   "source": "Investing.com India",
    "date": "2026-11-23",
    "img": ""
   },
@@ -114,7 +150,14 @@ window.NEWS={
    "source": "MarketBeat",
    "date": "2026-11-03",
    "img": ""
+  },
+  {
+   "title": "Cadeler shareholders accept move of corporate home to UK",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnpOOWc3THZ4SlJTSU9BWkZxQUpNMUllR204SFFLaGRMZGdiUnZRTlBBeHJlbV9EUHB0N0xTb3RyaF9HTE1nT2Y5RlVoeUd1UVdTRVR5LVdlTWxJcTNUSE8wcWsyMWdOQi1feGdBYmhZa2JmYjFGZTBTTy1BdlVEdlE3NXp4MVZZSzliQTVvSk91UnctN1dFOW1UdUsweG5Qa3VzS2I0QWp3ejQ?oc=5",
+   "source": "TradeWinds News",
+   "date": "2026-11-02",
+   "img": ""
   }
  ],
- "updated": "2026-11-30 03:01 UTC"
+ "updated": "2026-12-01 10:17 UTC"
 };
