@@ -1,67 +1,81 @@
 window.NEWS={
  "industry": [
   {
-   "title": "Goldwind secures 56MW Philippine turbine deal",
-   "url": "https://www.renews.biz/onshore-wind/goldwind-secures-56mw-philippine-turbine-deal/",
-   "source": "reNEWS",
-   "date": "2026-12-03",
-   "img": "https://www.renews.biz/wp-content/uploads/2026/12/Credit-Goldwind-300x200.jpg"
+   "title": "Engie, EDF and Iberdrola all winners in landmark Brazil battery storage auction",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmYyeVFwQzB2N0lNOWJheUZzTVZLVE4wUmJMcDh2SW1PQVZldEdjNElrdW9BS0FObGx6Z3VCbW9tQ1B4M2NmSnItYktFS1czSjNwRzJBNWNqTFJhaVlhN0xBbVk2dHJvTS1XbGRZX3lhbnVNMGh0MWd3U21fNm5MTXAzTlpWTDh0SHpUMlNEcXBkOFY5Q01KZzhEdjVsdUQ3cWZybjB4TXJya0lrNXlsZUI4SF9BTmt5VXVlb0NXcXBILU8zU0JHSkV3?oc=5",
+   "source": "Recharge News",
+   "date": "2026-12-04",
+   "img": ""
   },
   {
-   "title": "Taiwan's Taipower Delays Grid Connection for Phase 2 Offshore Wind Project; Economics Minister Kung Ming-hsin Says First Quarter of Next Year Is the Target",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZTZvY0VYZ0NWckY4ekxqcU1aaEg0WnpzZ3lJZnA5bThvV1FZR1JPeVZ5LVZOVk1QMzg3SzladnRGYjFWZFRSeWNnd2dKZUhWWHc1WE5hQjhSZ0pWQUxmTmtObkNsdF9jR3poQXotTFNCY3hPUGc?oc=5",
+   "title": "[Her Chee FY2026 Q3 Earnings Call] Yihai Wind Power vessel leasing contributes NT$511 million; Her Chee's first-three-quarter revenue surges 950%, per-share loss narrows to NT$0.34",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Qem91T3gzc2pucFQ2V3FzWWg3VHBvSURvUWpmRmNuY2hHVXZsRFh4R2VTUlZqTGNlODlfMmlPV01GYW9weS1vNXJqLUM3UUpaYlZIZXNJMUxOaUc5eHppM2NB?oc=5",
    "source": "finance.biggo.com",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "img": ""
   },
   {
-   "title": "Japan’s floating wind strategy and what they need from the UK",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjByT2dtNXpfbDFfSjdCVUNFNzhnc2hPWFJUZk92SUU1cUxkU3NjdXVVb2RzOEtTNFFlMTZ1dnBuRUI4ZTFTZ1lKNE80RjBxb0hsQmpMbkZmTHhkT0VORk51anNfTVU0czF1UUo3OXk4U1djYW5IRzRoV2IxSU5OdUZocmRoWDNzREpWTDJrSzZ0Mjhvd2RLUWl1VG5GTXdCMUE?oc=5",
-   "source": "Renewables Now",
-   "date": "2026-12-03",
+   "title": "KR Discusses Offshore Wind Certification With Finance, Insurance Sectors",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGhCRnNGX2w4TzloQWVMWHFjSjRUQTlodVRSQjNKeXdBTVRNSUNGSDBrUWtzUW9reE94VzZmLUhxRDQxWTVndkNWV3NvNXF6UzhIamtLdGszelJvclZUVXdhSHZNdFRobFRXSy1PRk5nWUJtSXNkMXg2VmNwZE5iaEkxSUcwOXlpMU1BYkQxNzNiMjB4TGt4Wk00TQ?oc=5",
+   "source": "Seoul Economic Daily",
+   "date": "2026-12-04",
    "img": ""
   },
   {
-   "title": "Citi puts Ørsted on positive catalyst watch ahead of offshore wind auctions",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ieXJYTVk5TElZZEF4UEFIWTVLYWNFeHRzdmhTSjJnSWJFSEs1R2V0ajh3MG4xZkxzUHdWdTF3UVMxWDIwMl9raktpUi12V2ZhT3cxa3JIaDFnX1lQWG1QRDFWd29wLVh6TFNr?oc=5",
-   "source": "EnergyWatch",
-   "date": "2026-12-03",
+   "title": "Scotland approves world’s largest floating offshore wind project",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3JUTmx0UFN2UnhoV0VrZFZEdkVQWWNlbHZCQUl1c3NEQmtXSzE5SzZhY05nWXlWZ1JtUnpsdTlsd0t2Y0JBMVBlUVZDZUxqM3dPSXVBOWxWeUdzbVFVZlpQWXYzTFR1TWF5OXdJemNpQjYzQmtabWk4dDdsNTUyam5obm5faHE3V2FTUUJ0QQ?oc=5",
+   "source": "Splash247",
+   "date": "2026-12-04",
    "img": ""
   },
   {
-   "title": "Three Northeast suppliers secure backing for £6.6 million offshore wind manufacturing expansion",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0lzc3A5alo3b3hDN1l2OXRaUGl0Zk1NTXJsUmEyRXdLNnlXVTZhblJjYUZCWnlUX1FfRG9CUEQwNmJKUnVhZXB0aWoyNTNuX0l0VDd2RzdkZzlaUTlMSVlUMTl6VDNLV2p1Vl9wTlpTTEVKOWsyQTlHaXhQZ3kxWkx4MnRRUl91dVZhbG9kOWdxYzBFSjRQSHRoRkRvN2ZNeHV4M0gwZFFqZlZWT1FrU1VGOERCSGo1ZURwTTYtUUpOUW1rTlBYVW0zTDBFYnBGcHFz?oc=5",
-   "source": "Energy Global",
-   "date": "2026-12-03",
-   "img": ""
-  },
-  {
-   "title": "Taiwan's Offshore Wind Syndicated Loans Hit Repeated Snags; Cathay Financial's Lee Chang-ken Says Global Banks \"Grew Up Standing on Bad Debt\"",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvYlRvWEZjMG0yYW9wU2dDc3Zvb2JNcHVxajVkWjA0LTRJREpnaWNSRkhmMkZpbkYzODNXODFRZWRrbHRMTEZJM3AzeXBQa3dsckxWWVZySl8yMWlBMWpCTTZva1doN3EtVVNnVld3Yzd4VC10cVE?oc=5",
+   "title": "Taiwan's Investment Commission Approves TSMC's Japan Plant, Joint Image Sensor Venture with Sony",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SaVFxS3ljbXdrX2ttZVJxMVpwa1VkVXhHQ29GMFpGeEhFOVoyNVBSTHQ0WnBoMWpSc0tSZW1Cci0zazhvemI1UGZoUnFhVVJSR1hPV2VYdjJ1X2JXdUdIUEFvQ3ZuU3dtb3oyWGtpX1VtWWxDWWc?oc=5",
    "source": "BigGo Finance",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "img": ""
   },
   {
-   "title": "How rising misinformation is slowing the global offshore wind transition",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbm95N3BsemdZV1p0aEVGbTRoM1JjR2JaTi1BcmlQR29nUXVrT1hYOHpqc1I2XzRFcGl5X2xON2t1bnBBc3huWGN4WGkyWHZ2MVd3YWhITnctY0w4M29EaTZ1LUpJcnl4WndLYVQ0dFVwemJGQk9SU21GVUl4U1V3OE5MVEpsZnh4WWc?oc=5",
-   "source": "Reccessary",
-   "date": "2026-12-03",
+   "title": "Dogger Bank partners agree offshore transmission asset sale",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONmdrNXl0Tm5DaHE0S2ZlR0w4emVVdHJnVzJNdnk2Z2hWMmZyYk8yNHpxcEtKUlptMXh5b1hETUY2YXJvTXRYRm9EMGszT2k4TFdIc1JwMVhoM3RlcHVFeE1OR25XVXdFS1J6OG5JZnpXTmVJVFQ5QnhnclBZY2RjQ0d4cnc1cHpGU3c?oc=5",
+   "source": "Splash247",
+   "date": "2026-12-04",
    "img": ""
   },
   {
-   "title": "Three RES-backed wind projects selected under Australia’s Capacity Investment Scheme",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR3JxRlZMUnE0QmcwYTJ5YW5tX1BvVkIwR3ZmMlBubWNIT25OM0lMRS1IRlBndVhSaDBYc09TbXA2Vkg5X3lQZEJLQlduN1VMZUNla1JNNVdmRFE0RU8xUWd5cnhiYi1LT1N2WGtQaVV0Y0stb0kwZ0xYdWtkc1VHUkJMbzM5S0dtNl9ISHdPYTNDeEZpYWFJMGxoT0tTNktKeE5zYlVMT0dUSng2bUVmY0gzb3pQX0l0MERsRjNnY2lEQkNZd2c?oc=5",
-   "source": "Energy Global",
-   "date": "2026-12-03",
+   "title": "Korea cuts energy financing, boosts wind and nuclear funding in 2027 budget",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMEJ4eFhxS3hueHpRenNDN3RDS0xUZDlNQjdDYlpVcklUSWE0TW9ZNnphYWh5TnRDVEVSM3hpal9CREtIRXpud21vdjQxWktqUERVNzNTN25qa0F2T1FtQ3VVczdKWXk5a0tST2txc09ET1ZURTVPcWIzVjR6UHJNM0IwYVNuN3pQVFJ4OTROOWVRQ1VneEHSAZYBQVVfeXFMTjBCeHhYcUt4bnh6UXpzQzd0Q0tMVGQ5TUI3Q2JaVXJJVElhNE1vWTZ6YWFoeU50Q1RFUjN4aWpfQkRLSEV6bndtb3Y0MVpLalBEVTczUzduamtBdk9RbUN1VXM3Sll5OWtLUk9rcXNPRE9WVEU1T3FiM1Y0elByTTNCMGFTbjd6UFRSeDk0TjllUUNVZ3hB?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-04",
+   "img": ""
+  },
+  {
+   "title": "Unlocking potential, transforming Ca Mau into a large-scale renewable energy hub.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc05DQ1Jrc2lzQVhqRHlYbXhHbGJhQm5iSHduaXFpMmxMOEFtVWUwTVFjS2dQaWtFNC1vTTgtdkZZZXJOcUY2aXJzejBUZWFjUzhfaGhEd0I0dUJwZ204cTNKV1ljVnRGOTJsakFaWjJXV0VLc0hxcDMyV1Z5aENRdHVyb1FnNzJ5Nkp4S2hCR2czTHJ0TFVfRTRNUWMtNlU5VjJqSQ?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-04",
    "img": ""
   }
  ],
  "competitors": [
   {
+   "title": "Van Oord Wraps Up Secondary Structures Installation at Baltica 2",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeU81YWJTdEdYYWF5VXZtVXh1TzU1a1dhMktHZE1KNTZ3d3ViQTZlNUVPU2t1bjd5a1dKZ3pId2NpSC1iemwtZHZEaS1Mbm05SVBTRmRXTmFPNVU1Y0VlaE9HSU40WjJBNTR3SFo0MmVvQ2t1cGRPTFNtcVZ4dmo1REJFcnpjbTNxcnk3YWl3THR4QQ?oc=5",
+   "source": "Marine Technology News",
+   "date": "2026-12-04",
+   "img": ""
+  },
+  {
    "title": "DEME Starts Cable Laying Ops at OranjeWind Offshore Wind Farm",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTll0VVpiZnpxTUdkRVZCMndvVUNVZ2tyWEFMMWtaaVRra1FvRG9Kd2ZiY21NMV9leDVjZFI2c2hLM1NyWU1NQW9UVDhMbHNzelZQekUtOU5NN09nT1hBWHdONHRTZVJRbFVyR21UZHJLOWdLU19fcWx6bDM1ZHJFdzQ3VDhWMGROeVFQZTNIYktfUWdjeE52M1VZWGFNMkJh?oc=5",
    "source": "Offshore Engineer Magazine",
+   "date": "2026-12-02",
+   "img": ""
+  },
+  {
+   "title": "Jan De Nul commissions the 28,000-tonne cable-laying vessel Fleeming Jenkin",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3B5UVB1R3FHd1VqVHVkS1ZaUWpZb2drOFBMTEhVRDZqSF9XalNBNFR0Z0FhUWhQV0hSLWc0SUtsVm4tMUliMUVRSW9UWl9MT3BJdzZMOFhQaUtBOTVXUUxtUkZoTjg4UTN4YUc2Nk5uSzZ3YjJTYUFhcGNaZmUxQ1ZadkN0b3pnc1ZRZTZLbTZjTHZpaHBiNXNTNFJpOE1DNGc?oc=5",
+   "source": "energynews.pro",
    "date": "2026-12-02",
    "img": ""
   },
@@ -73,8 +87,8 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Jan De Nul Commissions Largest Cable-Layer",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNndUT0NKUUI3MVNUU3F4YmtKNHpxaXdVY3BoeURMSzVuZTRsZEtTdHBsN0RkY05WQ1dmaHFlbFB3SVhkaENHbDV0VWpBYzJPNFBUczlaZkgtenZuWTZaaTQ0UVJ4SzhUQUh5QklCc05oU2RGdDlpVXJxUEFOVmJ2QnNnQ3o?oc=5",
+   "title": "Jan De Nul commissions giant cable-layer",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORWNKYjhiRXlWamI1OFE2UnMzeEdtQW9ZYm9HTDkwTDBPbHIzMlFNMHlIczYyR2k3YTVCbk85Vk55UVdsMkg1Ry1tb2FMOVJ5SnhIVldZVUVPbmV0NmF1dkRxaEs2MkpXakRLZ1ROQk8xUVJqcV9PWGpMUjZHbEdtVm16UQ?oc=5",
    "source": "reNEWS",
    "date": "2026-12-01",
    "img": ""
@@ -98,20 +112,6 @@ window.NEWS={
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVgtYkJvQ2ZXYzg4REd6RXRNZzJEalAwVnNjTDFLMy1aS0llMzkxXzFTaE80RGpWWXJld25uMXExZ1Y1S2tybEo0akxXYU1DNmFHZi1yRTVORFBrNDlxRE9FTDJueDN6dHF6YTZGUXFEdnR4dFRsM1Z3cUVBMEZNSVZVMWpzZXZXQ0FQX3RSQkxobTA0cHNXVlVZTkVvM2doelVxX21qeU11RlB3bnc?oc=5",
    "source": "Offshore Engineer Magazine",
    "date": "2026-12-01",
-   "img": ""
-  },
-  {
-   "title": "Offshore Wind Market Size Forecast Signals Expansion To $120.04 Billion By 2030",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdm8tSGRNckplUDNWVEZTRlBBV3pDQ0pzb0RfYlZvNldLRVZ2bnJLNFFnVDVUQTd0YXpOblB6bUEzQ192aHg1Q05aMTZzZWVRRGQzUkRHTGpHbzVONmxqelFmZGNCbXZlUi1NN05ySERISWZLdWtXcml1YUtSZTlmbUJZdGtaYV9LZVhYNEczcWlpTEgwY24xSGpZMzVZSTA?oc=5",
-   "source": "openPR.com",
-   "date": "2026-11-30",
-   "img": ""
-  },
-  {
-   "title": "CIP, TECO Enter Onshore Substation Deal for Fengmiao 2 Offshore Wind Farm",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWpvUTFKNjJZZ2ZIcmt1VVZWY2NGdDlhdmRkc2lGYzVGYXQ0amVKRi0wN2xHMUY1QjJ2Z0h5ak5MN3lKaTdmYmxxS0otdzRSdGJtZ1REMkRvWDhadjgyZ0ZndUlaM0FpRUlrekUwRFZ1QUJmMEdfS2hjY3NQSjc2MDlZT2hOS09mb3dYQ0Zla2JsX0NWWFhReGdqbnoxMHZYMlFpLVRFSkVWTlhBUUtjc2RR?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-11-26",
    "img": ""
   }
  ],
@@ -166,12 +166,12 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Cadeler lines up three vessels for UK offshore wind project",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2puY3BOMkdzUmlibHRvLUJpcEp2anlOdE1YaDVTXzlVbFFILTNoWWNaR19RN0dtZ3pva3dIVlVhbzUtTWVWcXFFY0RmWGdMbHdQd1FtMjMyZ05PczI0OTZKemR6aUlXcWRGaFFNUXVjUEt4NjJaLXc2R0VPb0FDempJZ3lobUFCM2c?oc=5",
-   "source": "Splash247",
+   "title": "Cadeler A/S falls 2.66% in Wednesday's session",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hczFleXVvRjdKaTl2SFJkTVRrV3lfRk51anROeVpUdkcybEJYYkdpR2IwM3h6bVQzc09vVHpkeFlmY1RLcHR3bU81djJoaVAtZXlsWEFKS01wdFBMeklKc3dmbHN4MUhSdERQVEtPaThEelBwZTNtVGdSazFKNlE?oc=5",
+   "source": "Global Banking & Finance Review",
    "date": "2026-11-11",
    "img": ""
   }
  ],
- "updated": "2026-12-03 21:15 UTC"
+ "updated": "2026-12-04 10:51 UTC"
 };
