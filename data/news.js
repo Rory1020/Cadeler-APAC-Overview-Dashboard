@@ -1,9 +1,9 @@
 window.NEWS={
  "industry": [
   {
-   "title": "Engie, EDF and Iberdrola all winners in landmark Brazil battery storage auction",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmYyeVFwQzB2N0lNOWJheUZzTVZLVE4wUmJMcDh2SW1PQVZldEdjNElrdW9BS0FObGx6Z3VCbW9tQ1B4M2NmSnItYktFS1czSjNwRzJBNWNqTFJhaVlhN0xBbVk2dHJvTS1XbGRZX3lhbnVNMGh0MWd3U21fNm5MTXAzTlpWTDh0SHpUMlNEcXBkOFY5Q01KZzhEdjVsdUQ3cWZybjB4TXJya0lrNXlsZUI4SF9BTmt5VXVlb0NXcXBILU8zU0JHSkV3?oc=5",
-   "source": "Recharge News",
+   "title": "Taiwan's Formosa 4 Offshore Wind Project Reaches 30% Completion; Offshore Construction to Begin Next Year, Targeting Grid Connection by End of 2028",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPQm9HajBjT1R3elZYWk5Ec29reFY0VU1peU1WdDhtOWVITjF6RnlNSVFxRnFkWVVnLWVZVklqNGstaWg1a2lTazFLVHRMeXVmN3YyXzBYZkhqN0M5WmNuN1ZvODVhc3hPazRPYTRhZ3B0WGdBRnc?oc=5",
+   "source": "BigGo Finance",
    "date": "2026-12-04",
    "img": ""
   },
@@ -29,9 +29,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Taiwan's Investment Commission Approves TSMC's Japan Plant, Joint Image Sensor Venture with Sony",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SaVFxS3ljbXdrX2ttZVJxMVpwa1VkVXhHQ29GMFpGeEhFOVoyNVBSTHQ0WnBoMWpSc0tSZW1Cci0zazhvemI1UGZoUnFhVVJSR1hPV2VYdjJ1X2JXdUdIUEFvQ3ZuU3dtb3oyWGtpX1VtWWxDWWc?oc=5",
-   "source": "BigGo Finance",
+   "title": "Offshore Wind Expands as New England Tests Reliability and Philippines Builds Port",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uVldHVjZrVWVWajJIeFRRcUxiZzhrd3FUQkdfWkM2QkhmbHpCX043MTVmeDl3Skg3TU9YUVpXMEtyMlducWp0UTBIckVXdFNIR1VXU3JCUHFOVWNNc1ZSSGFJOA?oc=5",
+   "source": "cwibc.co.id",
    "date": "2026-12-04",
    "img": ""
   },
@@ -50,8 +50,8 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Unlocking potential, transforming Ca Mau into a large-scale renewable energy hub.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc05DQ1Jrc2lzQVhqRHlYbXhHbGJhQm5iSHduaXFpMmxMOEFtVWUwTVFjS2dQaWtFNC1vTTgtdkZZZXJOcUY2aXJzejBUZWFjUzhfaGhEd0I0dUJwZ204cTNKV1ljVnRGOTJsakFaWjJXV0VLc0hxcDMyV1Z5aENRdHVyb1FnNzJ5Nkp4S2hCR2czTHJ0TFVfRTRNUWMtNlU5VjJqSQ?oc=5",
+   "title": "A breakthrough in converting wind into electricity.",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtVzFlYTZIODFUc1cwcC1kYWx4MEtMTEFhblZ2ZThycmRiOEt3TjZsUWJiS0VUb1hTamsxTjVNSTMtYV9Jem5SbkMtN0hZRnVHbkNPaTk5VkZOcllHbEh1Y2ZfMG1lZjA?oc=5",
    "source": "Vietnam.vn",
    "date": "2026-12-04",
    "img": ""
@@ -59,9 +59,16 @@ window.NEWS={
  ],
  "competitors": [
   {
+   "title": "Cable Installation Start Might Change The Case For Investing In DEME Group (ENXTBR:DEME)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXA1eEkzNGV4dGNPTXBSc1Badkh2cE1HWHhnTVBfY01XWG9CLXRJUlQzNkNHUTF0TEJlMHVMcHNNeG1jaGRIMS1pUmlMM3lhUjZsUnYxVUcwQXBINEJkbHRzejhNbDJNaTFac1RxZ0VIYU9pXzR5NjVFY0plTjNMUFFwNlZmQXBCZ2ZVVkhIYjBaREVIM3V1d0ZuYzAwUUUxQkwyNQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-04",
+   "img": ""
+  },
+  {
    "title": "Van Oord Wraps Up Secondary Structures Installation at Baltica 2",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeU81YWJTdEdYYWF5VXZtVXh1TzU1a1dhMktHZE1KNTZ3d3ViQTZlNUVPU2t1bjd5a1dKZ3pId2NpSC1iemwtZHZEaS1Mbm05SVBTRmRXTmFPNVU1Y0VlaE9HSU40WjJBNTR3SFo0MmVvQ2t1cGRPTFNtcVZ4dmo1REJFcnpjbTNxcnk3YWl3THR4QQ?oc=5",
-   "source": "Marine Technology News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjY0V0toUWRiclZzcGlKeXJuUG40MXNYdkJMZ1UtaW5RU1ZWQ2VZRFlaLXFIeUhmeEc2dHhkRlZYRFVzMjVhLVRNMlA1NWRBdjBmR3pibDBTNU9ta3RuSkxBNi05d3VXX0tMNG4wYkxKalNuVzMweGt0WElHMjFYRzR2R296aUw3N1ZxdkV6c3RFZjFsc01sY3RHY1RWRG40Zy1oWQ?oc=5",
+   "source": "Offshore Engineer Magazine",
    "date": "2026-12-04",
    "img": ""
   },
@@ -73,44 +80,37 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Jan De Nul commissions the 28,000-tonne cable-laying vessel Fleeming Jenkin",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3B5UVB1R3FHd1VqVHVkS1ZaUWpZb2drOFBMTEhVRDZqSF9XalNBNFR0Z0FhUWhQV0hSLWc0SUtsVm4tMUliMUVRSW9UWl9MT3BJdzZMOFhQaUtBOTVXUUxtUkZoTjg4UTN4YUc2Nk5uSzZ3YjJTYUFhcGNaZmUxQ1ZadkN0b3pnc1ZRZTZLbTZjTHZpaHBiNXNTNFJpOE1DNGc?oc=5",
-   "source": "energynews.pro",
+   "title": "Van Oord Completes Installation of Over 400 Secondary Structures Across All 111 Foundations at 1.5 GW Baltica 2 Offshore Wind Farm",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUDNKaVBCZlFjeXJib1d0U2t2QVNvb2ZlMHBHZG9Pc2dqRVlIVmxUd1RFUEgyRm8xWHpxcVJ5RmlqSWl2ekhlQUJrTlRxYjN2MXVTaFByZm51SU95Vlg5MFlrakRDcGFtcXczVzh2Qm9PWUFBLWlkRTh2ekJUUG9yOWFsNmhpeWxzNC1XQkdRMklnTG5LUHlnSkJyWms2RHlScmhGZjBheFNBb1N2VkJIVThoTkV4UXJIYUs0TTFhVTF3NWx3eTgyQ2ttWHBnM3ZldFpGU21SNUdoYzloeHktVzJnLURSOUd4Y0E?oc=5",
+   "source": "DredgeWire",
+   "date": "2026-12-02",
+   "img": ""
+  },
+  {
+   "title": "Jan De Nul puts Fleeming Jenkin into service",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHlDTnRwUkNKVHFxcFdmMTF5U2tYSlJjbS1EMG5jNC1kNTdISnp4dk5EaXktNG9xakphU2ZuZXg5dUJWM3ZUR3U1N0RoQjNLZGRLenJSNEhDWC1lUU9TbHBYSlNTNzBDelVXWlJRaF93UHhXcVdILWJIR0VKRWxabEVlbUVTc2pEQWc5Z0h2bDRoTEdE?oc=5",
+   "source": "Ocean Energy Resources",
+   "date": "2026-12-02",
+   "img": ""
+  },
+  {
+   "title": "DEME’s Viking Neptun Begins Installation of 115 km of Inter-Array Cables at OranjeWind Offshore Wind Farm",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDl4RUNKbmxrNkJGX0dpOThLNFFLNEsyTmMxeHVUd2RwWXJIRTFJR2VGazItOVQxYXFCT3hPQktES1o5LUc4eXNxME9VZFJmUEl2emZWT0N5cUE0T0VHdk1HWWllMGxiM09SSVBVX29pcTl2NUxiR2ItWE54NE8zSGlhTHIxVUdMVG5Bam04a0R1Y2x2QVg3RG1fZFIwak53RFNDWUhDclJUcEhCYk1Xbm1XUTRvOUM0SXZLdE1uRnk2OHpTZUM4?oc=5",
+   "source": "DredgeWire",
+   "date": "2026-12-02",
+   "img": ""
+  },
+  {
+   "title": "Jan De Nul expands subsea cable fleet with launch of Fleeming Jenkin",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTExSkFTSjlTTlUyUGRkaU91Y1RsdHNiLXlLLTQwUW1KbDBxal9CdkJSMlNXOWpkSmNTd0g3d1JPbTJKanhNUzZqMTg0UkdpOVU5VS0xb0tvQ3l0YzJTM0hMeFktbmY3WmE2M0pqa2R0Z2dFV3BERkpZWEE4ZFBGdGZhejYyUFJCaE1tY19B?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-12-02",
    "img": ""
   },
   {
    "title": "Jan De Nul deploys world’s largest cable-laying ship for German offshore grid projects",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZF8yMXNLUzJOMW95bC13Vkk0SWwySXlJVGh0VzNraTE5Y0NkZGVEZGdCNWEzNWU4UmRFMUFDdWJJMnJpc3JiNEZEZXRFbTdrNDY1N1dEaVdPUmQ3QVR1MjZYemVmdV9pQnRNeHU2Z0tVcGUyOVIxM2xRLTJPS1M4bmt4TEJVdzVMRXowNG11WVlSdVdvcGs5bmZoWUNwX01EWWVJQ094enhiZw?oc=5",
-   "source": "Energy Global",
-   "date": "2026-12-01",
-   "img": ""
-  },
-  {
-   "title": "Jan De Nul commissions giant cable-layer",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORWNKYjhiRXlWamI1OFE2UnMzeEdtQW9ZYm9HTDkwTDBPbHIzMlFNMHlIczYyR2k3YTVCbk85Vk55UVdsMkg1Ry1tb2FMOVJ5SnhIVldZVUVPbmV0NmF1dkRxaEs2MkpXakRLZ1ROQk8xUVJqcV9PWGpMUjZHbEdtVm16UQ?oc=5",
-   "source": "reNEWS",
-   "date": "2026-12-01",
-   "img": ""
-  },
-  {
-   "title": "Offshore vessel investments and infrastructure projects advance worldwide",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnUwRXFYbjl3dEY1aGh0SF9lS0s4VHd4Tk9lOUhTRGpka0pSLVl2aG5aU19wcGxuLVR6cTdBNkVERUFBRFZ5WEFFTTdSTks2b282VE1XZzNmb1NWbTRyME1nbldZNnc4RF9rOHJuVUJDVDRpdXJkR05RNHU4Y0JOX3FyMkJJS1dIUl9MZXZHYU5FT2IxMXZ2d3pocERtUnVsRS1id0RKRjNRcFFiMDhCWXdIbWExdWpGQXpLZVNKQ1BwQQ?oc=5",
-   "source": "Offshore Magazine",
-   "date": "2026-12-01",
-   "img": ""
-  },
-  {
-   "title": "Port of Rotterdam Authority Investigates Cyber Incident",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb1J4bVA2NmM0Q0htcTZKdG5DSkRvOWpObkRfMlE5WFJzZDZzNHQ1M0JmNXZoOTdwUEFWLXQxUGtKMlZNSzRUcUVXQV85dlVMR1NINUJiN3ZtY0JtZnZaMDhKYnRITXVwZWVPaHEwUW5EYWFDOC1RbjdBY0ZoWDFNWDd1RHJ4bmlVLVNPZVVSN3BjcjZ1S091Tnp0anlKc1FnazRDVQ?oc=5",
-   "source": "Data Portuaria",
-   "date": "2026-12-01",
-   "img": ""
-  },
-  {
-   "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVgtYkJvQ2ZXYzg4REd6RXRNZzJEalAwVnNjTDFLMy1aS0llMzkxXzFTaE80RGpWWXJld25uMXExZ1Y1S2tybEo0akxXYU1DNmFHZi1yRTVORFBrNDlxRE9FTDJueDN6dHF6YTZGUXFEdnR4dFRsM1Z3cUVBMEZNSVZVMWpzZXZXQ0FQX3RSQkxobTA0cHNXVlVZTkVvM2doelVxX21qeU11RlB3bnc?oc=5",
-   "source": "Offshore Engineer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUI2dVlsaXlJVGxRRk5yblNoUnBhWm44TXFGVk1zTkdzdzlMLXhkSGwxOXk5b3NHWFBhNnc0NkJYT1BjamhMOGtfdmZJaG9LSEN0Q1F4dmNoS3lyQmxsSFBKek0taFB4X2lyX1hBVmZ4MnlfSGJLbmxpelY5Y3hxa1dBM1FhTWh5aGhYM0ZUekxyTndHRWZFNmJ2NnVETDVZZF96RWp3?oc=5",
+   "source": "Offshore Wind",
    "date": "2026-12-01",
    "img": ""
   }
@@ -145,13 +145,6 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Around 150 Turbines Installed at 3.6 GW Dogger Bank Wind Farm, Remediation Work Underway at Dogger Bank A",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLTVGU2gzZUlGWDQ2SVZSUjAyMFo4aFNyY1prLXhUS1FtOHAxdXhWZFdCNzJZV0ZqX1ZVUkF3LVEyNElwZEpCX1pJR0pRZ3dKRlhRQXdNYWxzMm4zcHh5bUFwVkp0ZTZSQ0N6RGFSaVlrM0g0MlJ4bGNtU2Z0M1NFcDczLTBXdi1iWlY1Z3h3Ykt0dy04NjJ0RHRHUWctM3FqelptTGYtWkNnTU5UZTZWZjd4WkdmdHFBWEQ5ZFJIcVVyMTR6OW1XTm80ZUszc3VnZHNldGR3UG5oWjQ?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-11-20",
-   "img": ""
-  },
-  {
    "title": "Form 13D/A Cadeler A/S For: 13 November By Investing.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTBPVDdFTHNQamZQd3djelQ1MURjY3NYY0N0bEVuLXF3cFo1VU80dVVGZWoxN29uYnNwbGNBcEZiT19SS1pXMlhlbHotcjB0ckpJOE1xRU54UlIyMTE0TGRyazZ2LTdzWUNWNTZMLThjcGw3eXVSLTE5S2w0V2xEanFDWG1PXzlqdHVNY3Y1X2tQT2pFUEc5Znc5cDFoUQ?oc=5",
    "source": "Investing.com India",
@@ -171,7 +164,14 @@ window.NEWS={
    "source": "Global Banking & Finance Review",
    "date": "2026-11-11",
    "img": ""
+  },
+  {
+   "title": "Cadeler lines up three vessels for UK offshore wind project",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2puY3BOMkdzUmlibHRvLUJpcEp2anlOdE1YaDVTXzlVbFFILTNoWWNaR19RN0dtZ3pva3dIVlVhbzUtTWVWcXFFY0RmWGdMbHdQd1FtMjMyZ05PczI0OTZKemR6aUlXcWRGaFFNUXVjUEt4NjJaLXc2R0VPb0FDempJZ3lobUFCM2c?oc=5",
+   "source": "Splash247",
+   "date": "2026-11-11",
+   "img": ""
   }
  ],
- "updated": "2026-12-04 10:51 UTC"
+ "updated": "2026-12-05 03:12 UTC"
 };
