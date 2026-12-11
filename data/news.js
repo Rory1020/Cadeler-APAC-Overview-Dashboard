@@ -1,6 +1,34 @@
 window.NEWS={
  "industry": [
   {
+   "title": "CIP rejigs offshore wind PF refi",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzWkMzbm5UUGN3WUxial9SWktkb3JQckhVTWFDVW5Cazc4X3NLMTh5eUJXS2pwaUVyN2dGZ08zam03SHFSRzFJNUhUY3dMRVR1S0luYkx4dmVBbFNUZnFBWXBaNldTRU9WbXAzZFVLdlRDSWFCTGc?oc=5",
+   "source": "International Financing Review",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "Vestas embraces the new growth momentum of the Vietnamese wind power market.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1o4cHk5aHVFTnZYMEFDWkM3bkVORW4xdzlTZnE3YUR2Tm5wbUJGME1tLWR5SnBWdjhacU9NcUpHQ0NmbVpVVnlNYjNSNmdHZEpJbnNzMUczdXdJZF9YVFEtRnM2TVAyQ0JMZUR4S1BNenQ3TElNd3dlVFhVR1RYV2FxaXdxXzdiay12Z0prYWs3QQ?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "Offshore Wind Market Size to Reach USD 200.58 Billion by 2035 |",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmVsZmxwbzlJX1l5eWZyYldmM3FEYm42dUhqVXk0NXliSHp5UEE3aXpRYjJYMTd1NUtCaFhQUG1vUk1IczViZ2JiSjNSTUtBa2FxaE5FeHNVc0VWSnBrWFU2RC01cEpjbndPbHVnUlRwNUJNM3ZHVF9uZ2IyS2ZLc0ZZZDFTUV9YWEZGWG9YbExpeGJ2QWpQczVmX3Y0dw?oc=5",
+   "source": "openPR.com",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "CS Wind stock to leave Odense site as offshore unit exits leases - ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNFR2Sl8ySFc4b19QV1ZLWDJRTDRkV3d0XzdFSHlwbmRXYjhLbnkzeWE0OE5Rak1HdTgzNDkwU2NHaGczSks2cURPR21zMnRnYnVLd0pMa0Vja1hLSmczMlVZZ1Bzd09BdXRrSnVMWkVNVlJmdFVWdVdHVkFQZmdxaVUyR1ZjWFlTYlhlSGtwdjFUbVlvZy1VaWxETEp0dlNmQ3BHTEZMWEVERV9pemRVd19hRGhuMGJSWUF6SVJ0NFo?oc=5",
+   "source": "ad-hoc-news.de",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
    "title": "Wind and solar dominate US capacity growth",
    "url": "https://www.renews.biz/other-news/wind-and-solar-dominate-us-capacity-growth/",
    "source": "reNEWS",
@@ -8,68 +36,40 @@ window.NEWS={
    "img": "https://www.renews.biz/wp-content/uploads/2026/06/generics-solar-panel-credit-pexels-300x200.jpg"
   },
   {
+   "title": "Vestas secures 180 MW of wind turbine orders in South Korea and Japan",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdUVjdzNOTFZmNDhRSlV1SE1uY2tHUFRKRUtqY0xuOWtUQXVUYWhZczVxazh0WEw4SzkxMnVnTWMzZkxyZXpqWW03VjU3RG5kZDJUUFdUY0RUYVdlQXk0QUVLM014SUJsekoxaUMxdmxMUHhJRjAxbDhoMEJfb0s0Y0hXV3pGOHRTQ1RjaDg5R1NKeVpCMjM4WjZ6VHFJYTBZa3VPdC1lNGMyenJvOFBmMWVFSllpZWthWWZ5dlpINkZ4Qk5nOF9ZNE0wRQ?oc=5",
+   "source": "Windtech International",
+   "date": "2026-12-10",
+   "img": ""
+  },
+  {
+   "title": "홈>Communication>News > Incheon to Host “2027 Korea Offshore Wind Energy Expo”… Aiming to Become a Hub for Global Offshore Wind Industry Exchange | Incheon Metropolitan City",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDcFNEcXJEcG12LUtiYWthSWJxY2F0VnlUc3pRVEtuQmc4M0tScXN0UjdoX1NsVWhxa1ppUExBaVNWNVdlTkVmVERiUEtPZGkzajdsMlBUaEQ?oc=5",
+   "source": "인천광역시",
+   "date": "2026-12-10",
+   "img": ""
+  },
+  {
    "title": "MoU signed as Japan looks to Esbjerg for logistics expertise",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdk8xSWppeEl1OFJfSzVjQ2RhVDd5YmVPbTh5NHlkWGxyUmlHVHNwM3lTM2Q2N2k4Yll5dXQ4MWw4aFVUeDRoVWdQSDJlazZ1VzZidF94TXlHMUlaX1kzV3Qtdk5rTXc5Y0t1RkpuTFRTVWlKUlRFZ2YtaTNRVTVpZ0E5Z1NqbnJ4MURIWHc4NGNGTEJKdF9xTTlZdXlnQnVfeS1lQTJScTdqQQ?oc=5",
    "source": "Heavy Lift & Project Forwarding International",
    "date": "2026-12-10",
    "img": ""
-  },
-  {
-   "title": "Asia's wind industry to see 53% technician demand surge by 2030",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXgyQVA4YzB0eUx0ZHFNV2F3aV9aMVBfSWVpcEJ4YlF6eVVsX0x1UEpzZ2Rmc01FZUVYd2VCb0xzbXNvQ1dGVTQ4WEVOZ1gwbi1VVWdNc3lwV25ZSVgyZmVlNW0yZGk4RHBXZHM3OFpZOG8ybXA2T0JyRlhxNWY4dVRzbkJaQVhiSnFjaGVxeVY2aWRFR1FZSU1NajZKV1lDLVdaTg?oc=5",
-   "source": "Asian Power",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
-   "title": "Offshore wind power: The underwater technology race and opportunities for Vietnamese businesses.",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVJOWWNYQmU1RWxaQ3k5SHMtdVI3QjVrXzBncmxDZ211X0NWbXZ3STFVNnBUUmJpYWlwS3UzUnBqWTFWckZTZlFOZVMtN0stX05fd2t2TTgwdGdwSUpuUklTOEVNaXFnUUlQWVpSLU5ielBYaHVBSXRLdUtoSmdDRWlqWmNHOHZZOFZsUGdnNTRObGZzVUZ4QkNDNWt4bDFoclFGX3BVdlhtMzdSV2xoR0kxNm0?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
-   "title": "Building a strong maritime nation: Unlocking resources, opening up new growth opportunities.",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0xNSU1UVF9NU3U5QTVLMEllTFlYUmpkR29uQlkyeXNaLWFIVFd5d2J3aFhYTVZxVGFlRGhCeF9jYW1xbmJ6dDRSdkJERWdLUzRqb0ZIZGdQa19tVVZ5X05HSjNiQ3h1SkpPajJWVUcyMFlsZzVCbFZmemFxWV9WWjVNZzVkYVl0ZjlhUEt1WGQtM19MbE10b24yNHlJLWk5d2NxZXFPSQ?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
-   "title": "Korea’s 532MW Offshore Wind Project Advances with New Partnership",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1oxMEtiUmozMjJXLU5HRk5QS2Y4ZHFwZzkyVzZRbTVkbGdtTm14NV9qb2xiRzFER3ozQVhwYXFoWTRnY2xSVUVCdXRGOXRNaW5tQXJLYzhyc285SkNUSGhZdnZXWlVvVjQ0a182bE1GY3g0RlhwMHoxQ2EydWdVN05CTWt2RVpycmZlOTJHUWhkMXlmaE15dWYwbmxIOHpFS2paeE93?oc=5",
-   "source": "Offshore Engineer Magazine",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "Belgium to launch long-awaited offshore wind tender on Dec. 21",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUdUcDBQZXdkb2dWblZWUTNrMG85anBxVUpFeDNfbk1saGsxSGM5aUxXZGZTYzNMNWo3MjhuT2lva2tnandzR0NHemFab19LcVhIcGhvbmJwLVE5SVJ4RTlNNmYtbmhadExKVkR4clNIdXNYTm5IbzhleUJKVElXWFZ6cU5oSDZSZnlVTFluVFVsWjRudHRvdl9kamFuOUNKQ1BKNkJNdWJPbDZ4cERqWkU5eHBvN3M?oc=5",
-   "source": "Recharge News",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "Korea's offshore wind auction faces record competition ahead of policy shift",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdUlOc1RmWllzUlR4UXgwcEhMREYtX1NoWGtxYlZtRGtLWk9qNk1VcTIxY1F5U19adklETzBwd2Y4bU5MdG5Nbnl3REhIV3dJNmxvRklpeVNaZmE1NXVXcXBXVkFqZ2UxX2YtNjdIVUtTYldhRVV4TWVRQW12eDM1Vkx30gGWAUFVX3lxTE1NZEtzY2lEaFR1c3N2cXpPSlZCQTF2TWo4dHhpQXdFS1NjamgzMzdwXzZaa216c2xDdDZfY0VPaU45aG1XT3gtNWZTclNGT1ZWU3J4NTA1dVdXUkoyUUs4XzdMQS1fYzFYOHI5SkhSUWxXTWRyZy1aSW5rWXRVNV9TdVJhc203TTVLRlRzVXZaWFVzeWFkUQ?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-09",
-   "img": ""
   }
  ],
  "competitors": [
-  {
-   "title": "The Wind Power List 2026",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WNVhlNkR2SXNOQ3dGamdQb2d4UzkyOFE0ZWNoRG4tN3NJS0RKa1BvNWtBZkNXa1BPR2l1ckJtNzZrMVZ5cm1CT0NzU0d5YndtdVpVX3g3V2NfRFYzQkY3UjZ2U1U1aGFGM3Jxd0hpSkU2eVhXRFM5Ng?oc=5",
-   "source": "Wind Power Monthly",
-   "date": "2026-12-10",
-   "img": ""
-  },
   {
    "title": "Partnering up to pursue projects of national importance",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDZfMl8yVWNOZ25GM3hxUmFBbnZDYWphTnI4SGJXWWluTVRyaGJEUTBmNXN4S3pKWUJpSWVDZ3Z2TWl4N1BwZEZXZ0NYRnNXZVdmODlxa2Y0ejRuUzlyTURCT0JZVVVEeWt2eTdtMG9yY0lnWjY4X01KLXd0LUMyYzkzbTloYS1rSjNxOWczZHpKQ2YyUW9adUlqVzdIM2s0N1JpNHdhSWk?oc=5",
    "source": "The University of Western Australia",
    "date": "2026-12-10",
+   "img": ""
+  },
+  {
+   "title": "Port Esbjerg Signs Offshore Wind Cooperation Pact With Japan's Akita Prefecture for Three Years",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUpWT2l1ak4wdTd1dG95V20zd3pmdm1NdEduZC1DQTlkdm5mUURDSHVHV3J4aDNBTjlkenhBVHBLdlM5YklmMU1NMDdONDQ0Y2NORExPelUyb1dCTkxjNEVhc0Q4bzF6QWFicFlMdGFEWkxubWJBdnNlUDRickt3SXZrQXVVQQ?oc=5",
+   "source": "Marine News Magazine",
+   "date": "2026-12-09",
    "img": ""
   },
   {
@@ -80,9 +80,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "MODEC, COSCO Deepen Partnership for Next-Gen FPSOs",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFJ1ZTZwdTJqSktlYmxYX2dsb3dDdm5HMUpnN0llTXV1VzIyaE5qbXllZXJjbG53eTdUM2l6YUUyOG00OUVyZ0FjdHZiNm9DVjNLbFZVazd3a1R6OUV4bHVncHRoSXBBXzdDX202cmYxTHRmTjBiVVBGM0RsSFRRWG53S0lUX2RicmtfbWhJU0c?oc=5",
-   "source": "Offshore Engineer Magazine",
+   "title": "Pursuit of future FPSOs on the collaboration agenda as MODEC and COSCO Shipping Heavy Industry deepen ties",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWDlyRWV2bC1zcGktcDFrQ2ZDQjBody1qTkw1NzhOTmZoZDA5bHBQM3hqQmk1SVdzWndtOWg3R242UlVvR1M1QzcxSUs0R0ZidEE0cFh4bjR1eGdZWUNqU19ZNWtoNW1CZ3pIYVdMazRWWFJGY1diTWJ6NnhrOU5vdWFwa0Z3MmJRMl9tSVJWcnpEU2ZoakZKX0h1elBnMVh5ZlBsZmNaZGRPYUJvalNmUTE5OVhNMXA0dmFiQllldHk4LWtvajgydncwUWloSnRzOWlUTEdmWHBKVnlDZDdiU3RKUQ?oc=5",
+   "source": "Offshore Energy",
    "date": "2026-12-09",
    "img": ""
   },
@@ -94,13 +94,6 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Port Esbjerg Signs Offshore Wind Cooperation Pact With Japan's Akita Prefecture for Three Years",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWxZbzNuZk9wQ3cxUnRSZFZJUVdtaldxSGdwc1djb2JLNFFlNkw2cHFzbUxkcHY0ejBreFF5UktvUUZ1TmlXOFpIU1Y3TEF3TkFJVE1tY3MwQTFhTXl3SzJYSEpQdWpNem1UM1FHd0tRcnpYUElnenU0OEpKYlI0UFpBMTdBRXJkcVdmdTdVV0pjWWRRZEUwNUQtdllVM1NibVpnR2VFbEhNa00?oc=5",
-   "source": "Offshore Engineer Magazine",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
    "title": "RWE exits Korean offshore wind market, Hyundai takes control of Tongyeong",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUE15TFU1QWhGRVFWODlyS244LVBYOUVIT2FIX3cxQXZ5SW53MTFVQ2xLU0VMZkFpRzd4OGQ2RS1lbHNCbnlJUVpoQWRnU2FlYlNJdm85dEpaWGtDWDl5cmlrS0lDVkdDTW1QSm0xWkZXa3RSbW9EQVVVb00tc1pwMVJVeGI3NjQyR3dES0N0WlpNaXJSSXBLMlg4eG9ZRjRNdTh4MG5fV0JGaldIcFFoMmVnQlN5MlRvRHc?oc=5",
    "source": "Ocean Energy Resources",
@@ -108,10 +101,17 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Vestas investigates second blade failure on flagship offshore wind turbine",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWHpOaUFudXhBTlItanRXUUtGVERKUkl5VURES0k1M2QtdGJpQ1ZtMHROcndJY1VaTnJMYnZpUkNtYmNtTkVNZTA3cG5mb0xDSWd6RnRnMjRiM0ZWXzNXQjJwcklqNi1pS21oMEVEZUVQRmtYSmEwOFpERmRNZVNtM2hEQXJmb1Y2VzhMTW5kVENJcWJMdEk4eXZFWWhDM1lLSXhkVG9ldEdGRldGQzlaZFg4OWY0ZUNZUGRHZg?oc=5",
-   "source": "Ocean Energy Resources",
-   "date": "2026-12-07",
+   "title": "MODEC, COSCO Deepen Partnership for Next-Gen FPSOs",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFJ1ZTZwdTJqSktlYmxYX2dsb3dDdm5HMUpnN0llTXV1VzIyaE5qbXllZXJjbG53eTdUM2l6YUUyOG00OUVyZ0FjdHZiNm9DVjNLbFZVazd3a1R6OUV4bHVncHRoSXBBXzdDX202cmYxTHRmTjBiVVBGM0RsSFRRWG53S0lUX2RicmtfbWhJU0c?oc=5",
+   "source": "Offshore Engineer Magazine",
+   "date": "2026-12-09",
+   "img": ""
+  },
+  {
+   "title": "South Korea's Anma Offshore Wind Project Moves Forward, Signs Deal with Hyundai E&C and EWP",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LU3ZFNWY1dGV0SThqRHdWemc5ajBxMEFIdnBva2EzUkRWdGhuRmJvQXpJODhIQ1NoV19YQnR6S25LVHVOWHNQbE1maHozNDhvbVlFRmhSQ2dOWllRZGE1VWZIcHNiWVdpRzhoY2hpUDZrbFB0TlBYek9rcw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-08",
    "img": ""
   }
  ],
@@ -145,13 +145,6 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Increased activity lifts Cadeler earnings",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BYnl4WnYtU2E1cXRaMG9sdkNpUENMTHVpcHRzc0tsUGJWQWpMbEE0WFBKdFFVV0I4MzA1a3FjWVdxRGFJUEd2UmRiNkZjYXZqRGJiQWhfZ1ZuR2psS0lvLU1Ba2dhbGwzSjd6NXppQXFsMHFIcUVuOGRuRQ?oc=5",
-   "source": "reNEWS",
-   "date": "2026-11-23",
-   "img": ""
-  },
-  {
    "title": "Cadeler A/S Q3 Earnings Call Highlights",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU91STNMNG1YWml4TFRpWGt6MXk4WFlnMlZzQXItQ3pfeHhmajFFWjhTWTh5UjNOODNKMEluR0FnRFVPemhCNGNSOXVCZ0Iyckp0Nkg3ZkwzWk9OelN2d2ZrVXYxX2Q1ekhYb1FQM2FoMjF2R1pNcFpXWDhwSzI3UjNSaVMzWG9yOE02a1Rha0N6Uzc5T0hvZ2l1eWJPaHpycUNGY0JB?oc=5",
    "source": "MarketBeat",
@@ -171,7 +164,14 @@ window.NEWS={
    "source": "Investing.com India",
    "date": "2026-11-13",
    "img": ""
+  },
+  {
+   "title": "Cadeler: The Stock Didn't Crash, There Was A Corporate Action That Changed Things (Rating Downgrade)",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEdlUlNwOFhrSmg5YmdZUGJmMXRXZE1tU0gxWVZrTzRXaXMtak5BYjF2cHZLSFQ2XzJpUEtXZkhtT2w3Q0RNX3MxMVFwWDFVWVRRRUZSYUYyekh4S0ZCanpOOEpjbTJTcUtUeUItaHZMM2QtNWN3Y25seHRGaEdpelNWMk1iOTlYZ3dJMkswcTloc0N0NjdNOWtwWDBLUHV5OWl3Q2ZvOTNtSE9scUtQcmRBbmJnZk5mSFk0d2dlMDA?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-11-12",
+   "img": ""
   }
  ],
- "updated": "2026-12-10 10:04 UTC"
+ "updated": "2026-12-11 11:14 UTC"
 };
