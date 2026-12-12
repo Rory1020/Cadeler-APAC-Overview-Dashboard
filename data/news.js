@@ -1,9 +1,44 @@
 window.NEWS={
  "industry": [
   {
-   "title": "CIP rejigs offshore wind PF refi",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzWkMzbm5UUGN3WUxial9SWktkb3JQckhVTWFDVW5Cazc4X3NLMTh5eUJXS2pwaUVyN2dGZ08zam03SHFSRzFJNUhUY3dMRVR1S0luYkx4dmVBbFNUZnFBWXBaNldTRU9WbXAzZFVLdlRDSWFCTGc?oc=5",
+   "title": "Vietnam's southernmost province approves $96 mln wind power project",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3o2eF9jY2ZOWmRlTG1GVjl3V2xxZFZTazdDV3FEV25WR1RjZDFtZENkZU5VS3MyX1Q3LWlmNlBnWWdMQld4UGF2bzRnaV8zOHdZYVdYY1ljOHdqOVRvSmF3TnZXWl9xaGdQWWx1NDRBREZYWkwzWmxrRVJPQXRGOGtlMHhVMkV5WkZnLWgwUHZIZHZZQ1lKM0s3bk9PQXJaVmc?oc=5",
+   "source": "Theinvestor",
+   "date": "2026-12-12",
+   "img": ""
+  },
+  {
+   "title": "Environmental risk control in the energy transition",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkU2d2E0MHJTQVhMV1U0T01vQlUtRWJtd1VkT2NOTTFIM25EdS1ZV3JHa3d3by15N1BlWmwtYTJnNU9hRHduaGhpU3pYaGM0aTlJLVprUWpuMFhhZmVtQXllNFMxSG1DVkhnMU8tY2NoMzRIalNBSTgwV2Q5R25JUjdhVm4zeU95X1E?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-12",
+   "img": ""
+  },
+  {
+   "title": "CIP rejigs Taiwan offshore wind PF refi",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfcHNfLW5jRXdBOGVoVTZNZmhuQWJnTWJXd3VRblFrOExCMlliMFV1NWt4S181MWQ5SFh5VnhpZlZReVZLMElFZ0dkdjZNemlKdzhYVXpMUHZZNDBWU2JtX1VHejllUUV0Z1RrbjdCcmhVVmVVLWZRVUllTlFTa0E?oc=5",
    "source": "International Financing Review",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "Blue Aspirations deploys second floating Lidar system in the Philippines",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEoxNUkzSmJscWdybDFjTUd6ZWNJYzFqX244Sk4tRG1oc3VCdUd5eXNsa3h0NGR2RnVXUFBHNlJCYTFKb010QllBc1d5RUpLaF9iSXUtRnVuWVBOdFJfMFNYY3pHdU1JMllWU3I4NU9lZlp2RkEtenpSWUNLbUZ6YS0xQjlYaXRIQnJCVjBZMUpEWG5OZ21zZTBNaGpPVVE4dXZld1pXU3lqZkFyNW1KbHg1VQ?oc=5",
+   "source": "Hydro International",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "Global Wind Industry to Need 682,000 Technicians by 2030",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2wxQ3poRmpmZ0M5ZHdKTFlFSS1aQmFHaXNUZ0hQcmxkOFlINDg1akNJM2M5LW5qRmVzZjF2S1RfV2p0cGZudmxqbERhM0dBRFlpVC1QZUx6NFQ3VUQxbzlVS3poMHd6ejdYV24zUC1zS0JYODh0a1d2aE5udkN1YWNjbFlzNS1LU3FZY0g2M2dkb21FWEw0RA?oc=5",
+   "source": "Energetica India Magazine",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "Unison Targets Public-Led Bidding Market with Domestic Onshore Wind Turbines, Pursues 6 MW-Class Development",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLaU81R2h6VV92azVmM29uZFV1V0czeTNsM0FaVXBjekFDQ19LaC1Jd0t3OW1Hc194T0Uya0ZweWljOHU5d0FpQzZNRVJhVDJBcWpSRlBRc2JPVGY4eEdEbHNCNk5kMXpUVnc1NFBNNzc5THJyZ0R6ZHJwdw?oc=5",
+   "source": "아시아경제",
    "date": "2026-12-11",
    "img": ""
   },
@@ -20,48 +55,41 @@ window.NEWS={
    "source": "openPR.com",
    "date": "2026-12-11",
    "img": ""
-  },
-  {
-   "title": "CS Wind stock to leave Odense site as offshore unit exits leases - ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNFR2Sl8ySFc4b19QV1ZLWDJRTDRkV3d0XzdFSHlwbmRXYjhLbnkzeWE0OE5Rak1HdTgzNDkwU2NHaGczSks2cURPR21zMnRnYnVLd0pMa0Vja1hLSmczMlVZZ1Bzd09BdXRrSnVMWkVNVlJmdFVWdVdHVkFQZmdxaVUyR1ZjWFlTYlhlSGtwdjFUbVlvZy1VaWxETEp0dlNmQ3BHTEZMWEVERV9pemRVd19hRGhuMGJSWUF6SVJ0NFo?oc=5",
-   "source": "ad-hoc-news.de",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "Wind and solar dominate US capacity growth",
-   "url": "https://www.renews.biz/other-news/wind-and-solar-dominate-us-capacity-growth/",
-   "source": "reNEWS",
-   "date": "2026-12-10",
-   "img": "https://www.renews.biz/wp-content/uploads/2026/06/generics-solar-panel-credit-pexels-300x200.jpg"
-  },
-  {
-   "title": "Vestas secures 180 MW of wind turbine orders in South Korea and Japan",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdUVjdzNOTFZmNDhRSlV1SE1uY2tHUFRKRUtqY0xuOWtUQXVUYWhZczVxazh0WEw4SzkxMnVnTWMzZkxyZXpqWW03VjU3RG5kZDJUUFdUY0RUYVdlQXk0QUVLM014SUJsekoxaUMxdmxMUHhJRjAxbDhoMEJfb0s0Y0hXV3pGOHRTQ1RjaDg5R1NKeVpCMjM4WjZ6VHFJYTBZa3VPdC1lNGMyenJvOFBmMWVFSllpZWthWWZ5dlpINkZ4Qk5nOF9ZNE0wRQ?oc=5",
-   "source": "Windtech International",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
-   "title": "홈>Communication>News > Incheon to Host “2027 Korea Offshore Wind Energy Expo”… Aiming to Become a Hub for Global Offshore Wind Industry Exchange | Incheon Metropolitan City",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDcFNEcXJEcG12LUtiYWthSWJxY2F0VnlUc3pRVEtuQmc4M0tScXN0UjdoX1NsVWhxa1ppUExBaVNWNVdlTkVmVERiUEtPZGkzajdsMlBUaEQ?oc=5",
-   "source": "인천광역시",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
-   "title": "MoU signed as Japan looks to Esbjerg for logistics expertise",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdk8xSWppeEl1OFJfSzVjQ2RhVDd5YmVPbTh5NHlkWGxyUmlHVHNwM3lTM2Q2N2k4Yll5dXQ4MWw4aFVUeDRoVWdQSDJlazZ1VzZidF94TXlHMUlaX1kzV3Qtdk5rTXc5Y0t1RkpuTFRTVWlKUlRFZ2YtaTNRVTVpZ0E5Z1NqbnJ4MURIWHc4NGNGTEJKdF9xTTlZdXlnQnVfeS1lQTJScTdqQQ?oc=5",
-   "source": "Heavy Lift & Project Forwarding International",
-   "date": "2026-12-10",
-   "img": ""
   }
  ],
  "competitors": [
   {
+   "title": "Offshore wind roundup: Turbine installations, vessel developments and floating wind advances",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYzY2OTRzeEhjQ1ZtV0k3bmx0TXVpOHI4X05sUWtmYWs0TG04TUZOcFh5REdlUW9jMzVhd041WjRQUS1sWkJBTVVDMl9ZWkhPVXQ1REhIQWxnQ2FGbDBFT1pKbjg3UUxoRDJobW8wUmFvenFfVFdQOGhxZy1oOXNCa09uZnAta3FmUzVMOGg1TEtUWTBZUmVySDE3dlVVLUxiTk02WW9JbW1aOVRTbTVtaDVPbEYzcTNtWWwwdGQ2SWdZQl9Id0pJMmlYZWZDcmtCZGo5VnlMZmlrd0lWVWtxUGlhTGE?oc=5",
+   "source": "Offshore Magazine",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "CIP among bidders as South Korea’s offshore wind auction draws 'record response'",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa3hZMG5YSXFRWDljYmI5eS12TnhNeFd4eEZNaDRncE5zNXdkZE5TM3RyZUJkNWd2UDhBSWFnMURJVVdXb3dLT2xBZTVpZWZUUVRDd0FjemhtamMwRzU4czd6LVc2ZFR4TXk3SFR2VjRlOWtVSEtOZm5aNlk5Skk4WUdRd0dLQXJCeGRMSmlEMTZ5WFg0ZWdGcy01RWpSUW5nLTdSMXhlSGl0Wmtxd2JMY1h0YTV2Nng0T0UzWmRHaElxMXRDcXpIQ0NB?oc=5",
+   "source": "Recharge News",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
+   "title": "Multiple bids submitted for latest Dutch offshore wind projects",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUh5SE9JbWNhbmEwanRHOUs3WU1JWHlDN0RoeXc3Z25VVVppcDVaZEZsTGVMUXpPazBzeHNmY19td2h3WUNDQ3dZby0zVzVkMjZzNkppS20tdVBkWGxicFB2eVBnR3k4cFlhRTk1a09RQldQYUFEOU5fQUtJMTZKcGpHZkVfZlpfX04zNkpxMGRna0llUWRjMUNMdmdGd0ZiWWtMLVBrNDY3dDdsNm5RbTF3ZXA?oc=5",
+   "source": "www.rivieramm.com",
+   "date": "2026-12-11",
+   "img": ""
+  },
+  {
    "title": "Partnering up to pursue projects of national importance",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDZfMl8yVWNOZ25GM3hxUmFBbnZDYWphTnI4SGJXWWluTVRyaGJEUTBmNXN4S3pKWUJpSWVDZ3Z2TWl4N1BwZEZXZ0NYRnNXZVdmODlxa2Y0ejRuUzlyTURCT0JZVVVEeWt2eTdtMG9yY0lnWjY4X01KLXd0LUMyYzkzbTloYS1rSjNxOWczZHpKQ2YyUW9adUlqVzdIM2s0N1JpNHdhSWk?oc=5",
    "source": "The University of Western Australia",
+   "date": "2026-12-10",
+   "img": ""
+  },
+  {
+   "title": "Gennaker monopiles are now being manufactured in Rostock",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SZ1N4NUlEaTliVzFxSFFIa1NOQkdndy1oMjRsV1RsMHFVaHNqci16NG9CQm5YQ0xIT0JjRWRscTJtQm5nOUJnTWk3ZnI4MklQMkN2dnUyUDFVMXRnTDVkU3ptNnNmY3FjN1RjdlAxYi16ZTloeno1cw?oc=5",
+   "source": "Inspenet",
    "date": "2026-12-10",
    "img": ""
   },
@@ -73,9 +101,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Synera Renewable Energy completes the horizontal directional drilling work for wind project",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOel9oRkthT0QxaXA5d0c0YVNSMGIzQ0lLQVh0LWljQ1BfbzkwckJGXzEwZzdfYkhwRk5HRFpzNWc3dmNEUE81U3dIZkxhSDZSYXUySVJCUVRjaEpPQ0NUQWRVTm5UeTlfQ2RkaUtMVTJNSkNZN05UeWktZ0dUNjJGMG9aUkN0ZkNXQTZ6bHhXeU5EeGN4ZzJ2ZWV4N3plTkloaFh0NVFWdjlGcWFqc0ZlQTROclBLRDdZQUp6MmNObEhrd1pfZXdnU1d1SnlWdjVa?oc=5",
-   "source": "Energy Global",
+   "title": "Synera completes Formosa 4 landfall drilling",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG5fRS1pSWl6Q3lnemlUclR1Zkc2WlU1bUR6VG9lV3YxMnB5ZHp0aVpBMlVIc3RFQlpBU1pfYTlmZ1B4bHBCUGRfcklQVEN1a0hjT0RWYTY2Z1RlQm1EWHJqdHlUWlo1V0swNHItYWVfMzFNSVhpNFQ2OVFQejVFWXpXRXJEY2NlMEE?oc=5",
+   "source": "reNEWS",
    "date": "2026-12-09",
    "img": ""
   },
@@ -84,34 +112,6 @@ window.NEWS={
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWDlyRWV2bC1zcGktcDFrQ2ZDQjBody1qTkw1NzhOTmZoZDA5bHBQM3hqQmk1SVdzWndtOWg3R242UlVvR1M1QzcxSUs0R0ZidEE0cFh4bjR1eGdZWUNqU19ZNWtoNW1CZ3pIYVdMazRWWFJGY1diTWJ6NnhrOU5vdWFwa0Z3MmJRMl9tSVJWcnpEU2ZoakZKX0h1elBnMVh5ZlBsZmNaZGRPYUJvalNmUTE5OVhNMXA0dmFiQllldHk4LWtvajgydncwUWloSnRzOWlUTEdmWHBKVnlDZDdiU3RKUQ?oc=5",
    "source": "Offshore Energy",
    "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "Synera completes Formosa 4 landfall drilling",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG5fRS1pSWl6Q3lnemlUclR1Zkc2WlU1bUR6VG9lV3YxMnB5ZHp0aVpBMlVIc3RFQlpBU1pfYTlmZ1B4bHBCUGRfcklQVEN1a0hjT0RWYTY2Z1RlQm1EWHJqdHlUWlo1V0swNHItYWVfMzFNSVhpNFQ2OVFQejVFWXpXRXJEY2NlMEE?oc=5",
-   "source": "reNEWS",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "RWE exits Korean offshore wind market, Hyundai takes control of Tongyeong",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUE15TFU1QWhGRVFWODlyS244LVBYOUVIT2FIX3cxQXZ5SW53MTFVQ2xLU0VMZkFpRzd4OGQ2RS1lbHNCbnlJUVpoQWRnU2FlYlNJdm85dEpaWGtDWDl5cmlrS0lDVkdDTW1QSm0xWkZXa3RSbW9EQVVVb00tc1pwMVJVeGI3NjQyR3dES0N0WlpNaXJSSXBLMlg4eG9ZRjRNdTh4MG5fV0JGaldIcFFoMmVnQlN5MlRvRHc?oc=5",
-   "source": "Ocean Energy Resources",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "MODEC, COSCO Deepen Partnership for Next-Gen FPSOs",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFJ1ZTZwdTJqSktlYmxYX2dsb3dDdm5HMUpnN0llTXV1VzIyaE5qbXllZXJjbG53eTdUM2l6YUUyOG00OUVyZ0FjdHZiNm9DVjNLbFZVazd3a1R6OUV4bHVncHRoSXBBXzdDX202cmYxTHRmTjBiVVBGM0RsSFRRWG53S0lUX2RicmtfbWhJU0c?oc=5",
-   "source": "Offshore Engineer Magazine",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "South Korea's Anma Offshore Wind Project Moves Forward, Signs Deal with Hyundai E&C and EWP",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LU3ZFNWY1dGV0SThqRHdWemc5ajBxMEFIdnBva2EzUkRWdGhuRmJvQXpJODhIQ1NoV19YQnR6S25LVHVOWHNQbE1maHozNDhvbVlFRmhSQ2dOWllRZGE1VWZIcHNiWVdpRzhoY2hpUDZrbFB0TlBYek9rcw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08",
    "img": ""
   }
  ],
@@ -145,6 +145,20 @@ window.NEWS={
    "img": ""
   },
   {
+   "title": "Vitol fires up its LNG bunkering operations with first newbuilding",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREcwNzZYc1ZKUmNkdEE4dDVJYl9acWhrM2Z2VmhfanY0N1Z5aTRIR2VwZ2I1dnZURndzaVNncDdnbGtsNmhraGFKVmU1cEx5ZlpDakpLSGJCX2gwUm1FSWtBRnBjYzNCWktNUjIzSFZjTmZOZERaYXNjUnNFWVhEWF9TakZaT0Z5QVl6WGNvRWFxSl9tNEZfVGVScm56emZfenQyQ3VOTmxqTEI3QjJwb0IxVQ?oc=5",
+   "source": "TradeWinds News",
+   "date": "2026-11-27",
+   "img": ""
+  },
+  {
+   "title": "Cadeler Q3 2026 slides: revenue surges 65% amid integration costs",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWxCZFJndnF1R1VLTVU2YlFWdDY1ekpEOWtKeEhWSE55dV9tNDYydEhiNWZIRnhIUW9oN0xWVXZmU2pVekhWRVFjNU42ZUlxdWJhVE1iUFU3STdCcjhoYWFyeVBMSmRSb0lDcElBeWw1MEhlTlN4MHJVQXRWRHNZMndOOXJYd0VvZEhRN0xyNkk3R0l5aE9lUWF2eWt2VzVuc3E4WGxUODJoN3RRNWhFT3pNY3U0ck05SEd0Tw?oc=5",
+   "source": "Investing.com",
+   "date": "2026-11-23",
+   "img": ""
+  },
+  {
    "title": "Cadeler A/S Q3 Earnings Call Highlights",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU91STNMNG1YWml4TFRpWGt6MXk4WFlnMlZzQXItQ3pfeHhmajFFWjhTWTh5UjNOODNKMEluR0FnRFVPemhCNGNSOXVCZ0Iyckp0Nkg3ZkwzWk9OelN2d2ZrVXYxX2Q1ekhYb1FQM2FoMjF2R1pNcFpXWDhwSzI3UjNSaVMzWG9yOE02a1Rha0N6Uzc5T0hvZ2l1eWJPaHpycUNGY0JB?oc=5",
    "source": "MarketBeat",
@@ -157,21 +171,7 @@ window.NEWS={
    "source": "Offshore Wind",
    "date": "2026-11-20",
    "img": ""
-  },
-  {
-   "title": "Form 13D/A Cadeler A/S For: 13 November By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTBPVDdFTHNQamZQd3djelQ1MURjY3NYY0N0bEVuLXF3cFo1VU80dVVGZWoxN29uYnNwbGNBcEZiT19SS1pXMlhlbHotcjB0ckpJOE1xRU54UlIyMTE0TGRyazZ2LTdzWUNWNTZMLThjcGw3eXVSLTE5S2w0V2xEanFDWG1PXzlqdHVNY3Y1X2tQT2pFUEc5Znc5cDFoUQ?oc=5",
-   "source": "Investing.com India",
-   "date": "2026-11-13",
-   "img": ""
-  },
-  {
-   "title": "Cadeler: The Stock Didn't Crash, There Was A Corporate Action That Changed Things (Rating Downgrade)",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEdlUlNwOFhrSmg5YmdZUGJmMXRXZE1tU0gxWVZrTzRXaXMtak5BYjF2cHZLSFQ2XzJpUEtXZkhtT2w3Q0RNX3MxMVFwWDFVWVRRRUZSYUYyekh4S0ZCanpOOEpjbTJTcUtUeUItaHZMM2QtNWN3Y25seHRGaEdpelNWMk1iOTlYZ3dJMkswcTloc0N0NjdNOWtwWDBLUHV5OWl3Q2ZvOTNtSE9scUtQcmRBbmJnZk5mSFk0d2dlMDA?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-11-12",
-   "img": ""
   }
  ],
- "updated": "2026-12-11 11:14 UTC"
+ "updated": "2026-12-12 11:35 UTC"
 };
