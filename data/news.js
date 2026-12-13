@@ -15,9 +15,16 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "CIP rejigs Taiwan offshore wind PF refi",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfcHNfLW5jRXdBOGVoVTZNZmhuQWJnTWJXd3VRblFrOExCMlliMFV1NWt4S181MWQ5SFh5VnhpZlZReVZLMElFZ0dkdjZNemlKdzhYVXpMUHZZNDBWU2JtX1VHejllUUV0Z1RrbjdCcmhVVmVVLWZRVUllTlFTa0E?oc=5",
-   "source": "International Financing Review",
+   "title": "Japan opens its first commercial floating wind farm with eight turbines using innovative steel-and-concrete spar foundations",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UHBPQVRwSzN4YXF4MUdtY1FkMW1IMXl6Ump6cHBEV1U5S0s5T2RQYWdwQ1Vtb0tXazVnUllBZmlsNzFOeTdqUTF0aHBSanpyS0FqRnl3Q0N2UWpDdkNPZ3ZtMjBwMFdGejdoU0dyVFF6YWRuNFk0VHRoWmU?oc=5",
+   "source": "EcoPortal.net",
+   "date": "2026-12-12",
+   "img": ""
+  },
+  {
+   "title": "CIP among bidders as South Korea’s offshore wind auction draws 'record response'",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa3hZMG5YSXFRWDljYmI5eS12TnhNeFd4eEZNaDRncE5zNXdkZE5TM3RyZUJkNWd2UDhBSWFnMURJVVdXb3dLT2xBZTVpZWZUUVRDd0FjemhtamMwRzU4czd6LVc2ZFR4TXk3SFR2VjRlOWtVSEtOZm5aNlk5Skk4WUdRd0dLQXJCeGRMSmlEMTZ5WFg0ZWdGcy01RWpSUW5nLTdSMXhlSGl0Wmtxd2JMY1h0YTV2Nng0T0UzWmRHaElxMXRDcXpIQ0NB?oc=5",
+   "source": "Recharge News",
    "date": "2026-12-11",
    "img": ""
   },
@@ -29,16 +36,16 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Global Wind Industry to Need 682,000 Technicians by 2030",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2wxQ3poRmpmZ0M5ZHdKTFlFSS1aQmFHaXNUZ0hQcmxkOFlINDg1akNJM2M5LW5qRmVzZjF2S1RfV2p0cGZudmxqbERhM0dBRFlpVC1QZUx6NFQ3VUQxbzlVS3poMHd6ejdYV24zUC1zS0JYODh0a1d2aE5udkN1YWNjbFlzNS1LU3FZY0g2M2dkb21FWEw0RA?oc=5",
-   "source": "Energetica India Magazine",
+   "title": "Unison Targets Public-Led Bidding Market with Domestic Onshore Wind Turbines, Pursues 6 MW-Class Development",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLaU81R2h6VV92azVmM29uZFV1V0czeTNsM0FaVXBjekFDQ19LaC1Jd0t3OW1Hc194T0Uya0ZweWljOHU5d0FpQzZNRVJhVDJBcWpSRlBRc2JPVGY4eEdEbHNCNk5kMXpUVnc1NFBNNzc5THJyZ0R6ZHJwdw?oc=5",
+   "source": "아시아경제",
    "date": "2026-12-11",
    "img": ""
   },
   {
-   "title": "Unison Targets Public-Led Bidding Market with Domestic Onshore Wind Turbines, Pursues 6 MW-Class Development",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLaU81R2h6VV92azVmM29uZFV1V0czeTNsM0FaVXBjekFDQ19LaC1Jd0t3OW1Hc194T0Uya0ZweWljOHU5d0FpQzZNRVJhVDJBcWpSRlBRc2JPVGY4eEdEbHNCNk5kMXpUVnc1NFBNNzc5THJyZ0R6ZHJwdw?oc=5",
-   "source": "아시아경제",
+   "title": "Global Wind Industry to Need 682,000 Technicians by 2030",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2wxQ3poRmpmZ0M5ZHdKTFlFSS1aQmFHaXNUZ0hQcmxkOFlINDg1akNJM2M5LW5qRmVzZjF2S1RfV2p0cGZudmxqbERhM0dBRFlpVC1QZUx6NFQ3VUQxbzlVS3poMHd6ejdYV24zUC1zS0JYODh0a1d2aE5udkN1YWNjbFlzNS1LU3FZY0g2M2dkb21FWEw0RA?oc=5",
+   "source": "Energetica India Magazine",
    "date": "2026-12-11",
    "img": ""
   },
@@ -48,13 +55,6 @@ window.NEWS={
    "source": "Vietnam.vn",
    "date": "2026-12-11",
    "img": ""
-  },
-  {
-   "title": "Offshore Wind Market Size to Reach USD 200.58 Billion by 2035 |",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmVsZmxwbzlJX1l5eWZyYldmM3FEYm42dUhqVXk0NXliSHp5UEE3aXpRYjJYMTd1NUtCaFhQUG1vUk1IczViZ2JiSjNSTUtBa2FxaE5FeHNVc0VWSnBrWFU2RC01cEpjbndPbHVnUlRwNUJNM3ZHVF9uZ2IyS2ZLc0ZZZDFTUV9YWEZGWG9YbExpeGJ2QWpQczVmX3Y0dw?oc=5",
-   "source": "openPR.com",
-   "date": "2026-12-11",
-   "img": ""
   }
  ],
  "competitors": [
@@ -62,13 +62,6 @@ window.NEWS={
    "title": "Offshore wind roundup: Turbine installations, vessel developments and floating wind advances",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYzY2OTRzeEhjQ1ZtV0k3bmx0TXVpOHI4X05sUWtmYWs0TG04TUZOcFh5REdlUW9jMzVhd041WjRQUS1sWkJBTVVDMl9ZWkhPVXQ1REhIQWxnQ2FGbDBFT1pKbjg3UUxoRDJobW8wUmFvenFfVFdQOGhxZy1oOXNCa09uZnAta3FmUzVMOGg1TEtUWTBZUmVySDE3dlVVLUxiTk02WW9JbW1aOVRTbTVtaDVPbEYzcTNtWWwwdGQ2SWdZQl9Id0pJMmlYZWZDcmtCZGo5VnlMZmlrd0lWVWtxUGlhTGE?oc=5",
    "source": "Offshore Magazine",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "CIP among bidders as South Korea’s offshore wind auction draws 'record response'",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa3hZMG5YSXFRWDljYmI5eS12TnhNeFd4eEZNaDRncE5zNXdkZE5TM3RyZUJkNWd2UDhBSWFnMURJVVdXb3dLT2xBZTVpZWZUUVRDd0FjemhtamMwRzU4czd6LVc2ZFR4TXk3SFR2VjRlOWtVSEtOZm5aNlk5Skk4WUdRd0dLQXJCeGRMSmlEMTZ5WFg0ZWdGcy01RWpSUW5nLTdSMXhlSGl0Wmtxd2JMY1h0YTV2Nng0T0UzWmRHaElxMXRDcXpIQ0NB?oc=5",
-   "source": "Recharge News",
    "date": "2026-12-11",
    "img": ""
   },
@@ -87,13 +80,6 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Gennaker monopiles are now being manufactured in Rostock",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SZ1N4NUlEaTliVzFxSFFIa1NOQkdndy1oMjRsV1RsMHFVaHNqci16NG9CQm5YQ0xIT0JjRWRscTJtQm5nOUJnTWk3ZnI4MklQMkN2dnUyUDFVMXRnTDVkU3ptNnNmY3FjN1RjdlAxYi16ZTloeno1cw?oc=5",
-   "source": "Inspenet",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
    "title": "Port Esbjerg Signs Offshore Wind Cooperation Pact With Japan's Akita Prefecture for Three Years",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUpWT2l1ak4wdTd1dG95V20zd3pmdm1NdEduZC1DQTlkdm5mUURDSHVHV3J4aDNBTjlkenhBVHBLdlM5YklmMU1NMDdONDQ0Y2NORExPelUyb1dCTkxjNEVhc0Q4bzF6QWFicFlMdGFEWkxubWJBdnNlUDRickt3SXZrQXVVQQ?oc=5",
    "source": "Marine News Magazine",
@@ -108,10 +94,24 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Pursuit of future FPSOs on the collaboration agenda as MODEC and COSCO Shipping Heavy Industry deepen ties",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWDlyRWV2bC1zcGktcDFrQ2ZDQjBody1qTkw1NzhOTmZoZDA5bHBQM3hqQmk1SVdzWndtOWg3R242UlVvR1M1QzcxSUs0R0ZidEE0cFh4bjR1eGdZWUNqU19ZNWtoNW1CZ3pIYVdMazRWWFJGY1diTWJ6NnhrOU5vdWFwa0Z3MmJRMl9tSVJWcnpEU2ZoakZKX0h1elBnMVh5ZlBsZmNaZGRPYUJvalNmUTE5OVhNMXA0dmFiQllldHk4LWtvajgydncwUWloSnRzOWlUTEdmWHBKVnlDZDdiU3RKUQ?oc=5",
-   "source": "Offshore Energy",
+   "title": "MODEC, COSCO Deepen Partnership for Next-Gen FPSOs",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFJ1ZTZwdTJqSktlYmxYX2dsb3dDdm5HMUpnN0llTXV1VzIyaE5qbXllZXJjbG53eTdUM2l6YUUyOG00OUVyZ0FjdHZiNm9DVjNLbFZVazd3a1R6OUV4bHVncHRoSXBBXzdDX202cmYxTHRmTjBiVVBGM0RsSFRRWG53S0lUX2RicmtfbWhJU0c?oc=5",
+   "source": "Offshore Engineer Magazine",
    "date": "2026-12-09",
+   "img": ""
+  },
+  {
+   "title": "South Korea's Anma Offshore Wind Project Moves Forward, Signs Deal with Hyundai E&C and EWP",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LU3ZFNWY1dGV0SThqRHdWemc5ajBxMEFIdnBva2EzUkRWdGhuRmJvQXpJODhIQ1NoV19YQnR6S25LVHVOWHNQbE1maHozNDhvbVlFRmhSQ2dOWllRZGE1VWZIcHNiWVdpRzhoY2hpUDZrbFB0TlBYek9rcw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-08",
+   "img": ""
+  },
+  {
+   "title": "OKI Selected for Cabinet Office’s Marine Unmanned Vehicle (Marine Drone) Demonstration Project (Basic Plan Development)",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUFLZEp2eGE5OTVJR1pXWGdWem52VVFVSmplR2U3WmUzMnJYQ3JTU29iZnkwYmNoQnhwc3BaeC1aMW1TZlBUX2hmRVlyUnQ2Mk1MOFBnQnlTcEQwdHE5ZDBILUlZeXIyRFFISWU0dkxsYkYteUR3N1JpN0ZZYU56dmlzTmFleUZKRExJLWNJb3hVd2pPSFE?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-08",
    "img": ""
   }
  ],
@@ -128,13 +128,6 @@ window.NEWS={
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcWZHbHFDbHhsVmpYS2E0YWhYOHBKYlB3amE3LTlOOVpsY2VhNXdsSXItZkFzNHplTUJ6dGk2aEVPUlJUalo4SnAyM3I0LUpOLUlmRWREcU1XNW1MMzFvMkdnaHBMTlJ0RktDWlZSTWRXdWNMZjRwWjBvWmxkY2RGSFhjWTNtTk5ENVUyUjg0cGVqNl9TVmlHZ0Zob0d2UTRRb1Q2cXJlM29VeUVZYURhZ1BLNVlBVDUydUk4dTktRF84YjE5RUM3T3VRTVBLUHducjIzQTQ5NEhEOS1iT2Zob0JsT0c2VVVPVFRTRDhHMWU2TGlrZi1ZLVlwdjAxRWNnZ1ZmVDhMbW56Qm40NTlsS3lNbl90Z9IBowJBVV95cUxQRWtscEhIZkxSVlF1eWltVVkzVzlfMkhXN2pfdVhueGFOMWZlZzhmZjRfbUtXNk9UZmhVblVQbE1ieUphTUtaLXZDMW42NVJyRW02aU45UXItejlfSlJ4ZmtfM0NydkF1dS1sSktLUElNRXdoYXZ3MjBqVE52LXJISkRwUzJMSEIzZjZZWnE5OGo2MFY0MGpXd2lDaTZGbEJnWTVDTUlZZFNNTDZ5eVE4c2RZZDFqeHhpYkRTclpwalVPd0tZR3NtVGE1VERqZzB2SHpORktyOG9rQTlPbGx5SXJRcFBUUnkzREtCRUR5TU16SFYtRWFVUWVxZU9VckFoNXBkODFMT0NwU2FDNVd2NWlwSTFpMjFJMk56QWFqd0hpazg?oc=5",
    "source": "Baird Maritime",
    "date": "2026-12-07",
-   "img": ""
-  },
-  {
-   "title": "CADELER PLC (CDLR.OL) Q1 FY2026 earnings call transcript",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWdncW00U3hHbnBndGs2RE1Bb0g5aGlzZ19kWEJTLWZlanZlUloxMWNsaG5uRW8yejBMMURDZHZPanFJYk9mTkxLTzFjT1BXQTd5ZG9mQkxobGhLVFJvTGJwQVctTkZpYk12aGhCelFGRVR4aGRKTVlsX0VTRHUwWkNWN0hrQXM0Vi1jYTNwd09vRloz?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-06",
    "img": ""
   },
   {
@@ -173,5 +166,5 @@ window.NEWS={
    "img": ""
   }
  ],
- "updated": "2026-12-12 11:35 UTC"
+ "updated": "2026-12-13 09:21 UTC"
 };
