@@ -1,120 +1,63 @@
 window.NEWS={
  "industry": [
   {
-   "title": "Vietnam's southernmost province approves $96 mln wind power project",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3o2eF9jY2ZOWmRlTG1GVjl3V2xxZFZTazdDV3FEV25WR1RjZDFtZENkZU5VS3MyX1Q3LWlmNlBnWWdMQld4UGF2bzRnaV8zOHdZYVdYY1ljOHdqOVRvSmF3TnZXWl9xaGdQWWx1NDRBREZYWkwzWmxrRVJPQXRGOGtlMHhVMkV5WkZnLWgwUHZIZHZZQ1lKM0s3bk9PQXJaVmc?oc=5",
-   "source": "Theinvestor",
-   "date": "2026-12-12",
-   "img": ""
-  },
-  {
-   "title": "Environmental risk control in the energy transition",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkU2d2E0MHJTQVhMV1U0T01vQlUtRWJtd1VkT2NOTTFIM25EdS1ZV3JHa3d3by15N1BlWmwtYTJnNU9hRHduaGhpU3pYaGM0aTlJLVprUWpuMFhhZmVtQXllNFMxSG1DVkhnMU8tY2NoMzRIalNBSTgwV2Q5R25JUjdhVm4zeU95X1E?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-12",
-   "img": ""
-  },
-  {
-   "title": "Japan opens its first commercial floating wind farm with eight turbines using innovative steel-and-concrete spar foundations",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UHBPQVRwSzN4YXF4MUdtY1FkMW1IMXl6Ump6cHBEV1U5S0s5T2RQYWdwQ1Vtb0tXazVnUllBZmlsNzFOeTdqUTF0aHBSanpyS0FqRnl3Q0N2UWpDdkNPZ3ZtMjBwMFdGejdoU0dyVFF6YWRuNFk0VHRoWmU?oc=5",
-   "source": "EcoPortal.net",
-   "date": "2026-12-12",
-   "img": ""
-  },
-  {
-   "title": "CIP among bidders as South Korea’s offshore wind auction draws 'record response'",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa3hZMG5YSXFRWDljYmI5eS12TnhNeFd4eEZNaDRncE5zNXdkZE5TM3RyZUJkNWd2UDhBSWFnMURJVVdXb3dLT2xBZTVpZWZUUVRDd0FjemhtamMwRzU4czd6LVc2ZFR4TXk3SFR2VjRlOWtVSEtOZm5aNlk5Skk4WUdRd0dLQXJCeGRMSmlEMTZ5WFg0ZWdGcy01RWpSUW5nLTdSMXhlSGl0Wmtxd2JMY1h0YTV2Nng0T0UzWmRHaElxMXRDcXpIQ0NB?oc=5",
-   "source": "Recharge News",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "Blue Aspirations deploys second floating Lidar system in the Philippines",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEoxNUkzSmJscWdybDFjTUd6ZWNJYzFqX244Sk4tRG1oc3VCdUd5eXNsa3h0NGR2RnVXUFBHNlJCYTFKb010QllBc1d5RUpLaF9iSXUtRnVuWVBOdFJfMFNYY3pHdU1JMllWU3I4NU9lZlp2RkEtenpSWUNLbUZ6YS0xQjlYaXRIQnJCVjBZMUpEWG5OZ21zZTBNaGpPVVE4dXZld1pXU3lqZkFyNW1KbHg1VQ?oc=5",
-   "source": "Hydro International",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "Unison Targets Public-Led Bidding Market with Domestic Onshore Wind Turbines, Pursues 6 MW-Class Development",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLaU81R2h6VV92azVmM29uZFV1V0czeTNsM0FaVXBjekFDQ19LaC1Jd0t3OW1Hc194T0Uya0ZweWljOHU5d0FpQzZNRVJhVDJBcWpSRlBRc2JPVGY4eEdEbHNCNk5kMXpUVnc1NFBNNzc5THJyZ0R6ZHJwdw?oc=5",
-   "source": "아시아경제",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "Global Wind Industry to Need 682,000 Technicians by 2030",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2wxQ3poRmpmZ0M5ZHdKTFlFSS1aQmFHaXNUZ0hQcmxkOFlINDg1akNJM2M5LW5qRmVzZjF2S1RfV2p0cGZudmxqbERhM0dBRFlpVC1QZUx6NFQ3VUQxbzlVS3poMHd6ejdYV24zUC1zS0JYODh0a1d2aE5udkN1YWNjbFlzNS1LU3FZY0g2M2dkb21FWEw0RA?oc=5",
-   "source": "Energetica India Magazine",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "Vestas embraces the new growth momentum of the Vietnamese wind power market.",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1o4cHk5aHVFTnZYMEFDWkM3bkVORW4xdzlTZnE3YUR2Tm5wbUJGME1tLWR5SnBWdjhacU9NcUpHQ0NmbVpVVnlNYjNSNmdHZEpJbnNzMUczdXdJZF9YVFEtRnM2TVAyQ0JMZUR4S1BNenQ3TElNd3dlVFhVR1RYV2FxaXdxXzdiay12Z0prYWs3QQ?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-11",
-   "img": ""
-  }
- ],
- "competitors": [
-  {
-   "title": "Offshore wind roundup: Turbine installations, vessel developments and floating wind advances",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYzY2OTRzeEhjQ1ZtV0k3bmx0TXVpOHI4X05sUWtmYWs0TG04TUZOcFh5REdlUW9jMzVhd041WjRQUS1sWkJBTVVDMl9ZWkhPVXQ1REhIQWxnQ2FGbDBFT1pKbjg3UUxoRDJobW8wUmFvenFfVFdQOGhxZy1oOXNCa09uZnAta3FmUzVMOGg1TEtUWTBZUmVySDE3dlVVLUxiTk02WW9JbW1aOVRTbTVtaDVPbEYzcTNtWWwwdGQ2SWdZQl9Id0pJMmlYZWZDcmtCZGo5VnlMZmlrd0lWVWtxUGlhTGE?oc=5",
-   "source": "Offshore Magazine",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "Multiple bids submitted for latest Dutch offshore wind projects",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUh5SE9JbWNhbmEwanRHOUs3WU1JWHlDN0RoeXc3Z25VVVppcDVaZEZsTGVMUXpPazBzeHNmY19td2h3WUNDQ3dZby0zVzVkMjZzNkppS20tdVBkWGxicFB2eVBnR3k4cFlhRTk1a09RQldQYUFEOU5fQUtJMTZKcGpHZkVfZlpfX04zNkpxMGRna0llUWRjMUNMdmdGd0ZiWWtMLVBrNDY3dDdsNm5RbTF3ZXA?oc=5",
-   "source": "www.rivieramm.com",
-   "date": "2026-12-11",
-   "img": ""
-  },
-  {
-   "title": "Partnering up to pursue projects of national importance",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDZfMl8yVWNOZ25GM3hxUmFBbnZDYWphTnI4SGJXWWluTVRyaGJEUTBmNXN4S3pKWUJpSWVDZ3Z2TWl4N1BwZEZXZ0NYRnNXZVdmODlxa2Y0ejRuUzlyTURCT0JZVVVEeWt2eTdtMG9yY0lnWjY4X01KLXd0LUMyYzkzbTloYS1rSjNxOWczZHpKQ2YyUW9adUlqVzdIM2s0N1JpNHdhSWk?oc=5",
-   "source": "The University of Western Australia",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
-   "title": "Port Esbjerg Signs Offshore Wind Cooperation Pact With Japan's Akita Prefecture for Three Years",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUpWT2l1ak4wdTd1dG95V20zd3pmdm1NdEduZC1DQTlkdm5mUURDSHVHV3J4aDNBTjlkenhBVHBLdlM5YklmMU1NMDdONDQ0Y2NORExPelUyb1dCTkxjNEVhc0Q4bzF6QWFicFlMdGFEWkxubWJBdnNlUDRickt3SXZrQXVVQQ?oc=5",
-   "source": "Marine News Magazine",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "Synera completes Formosa 4 landfall drilling",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG5fRS1pSWl6Q3lnemlUclR1Zkc2WlU1bUR6VG9lV3YxMnB5ZHp0aVpBMlVIc3RFQlpBU1pfYTlmZ1B4bHBCUGRfcklQVEN1a0hjT0RWYTY2Z1RlQm1EWHJqdHlUWlo1V0swNHItYWVfMzFNSVhpNFQ2OVFQejVFWXpXRXJEY2NlMEE?oc=5",
+   "title": "Bids total 3.2GW in Korea offshore wind tender",
+   "url": "https://www.renews.biz/offshore-wind/bids-total-3-2gw-in-korea-offshore-wind-tender/",
    "source": "reNEWS",
-   "date": "2026-12-09",
+   "date": "2026-12-14",
+   "img": "https://www.renews.biz/wp-content/uploads/2026/06/southwest_owf_korea_credit_doosan-300x200.jpeg"
+  },
+  {
+   "title": "Orsted tipped for success in Taiwan offshore wind auction",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmpxZENJV2tqQjBXS3Bacy1UbHFTTWVDcGRLd0NmR25PZk9FNzFmcWdheUM0UF9lbG92Q3NIWGNQQmhTaWl4SWh5eS1ad00wSEpUMHBOODJCWmkyODY0YnVhZ200YlNITWFxd0FhMnFhWXRUbDZsQlZFZEZoOHBlaDdTNldTTHNHb3pETnMyWFc5MFBxTi0yVlNWVDl4OXZLbEE4eHlMZFRQQ1E?oc=5",
+   "source": "Recharge News",
+   "date": "2026-12-14",
    "img": ""
   },
   {
-   "title": "MODEC, COSCO Deepen Partnership for Next-Gen FPSOs",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFJ1ZTZwdTJqSktlYmxYX2dsb3dDdm5HMUpnN0llTXV1VzIyaE5qbXllZXJjbG53eTdUM2l6YUUyOG00OUVyZ0FjdHZiNm9DVjNLbFZVazd3a1R6OUV4bHVncHRoSXBBXzdDX202cmYxTHRmTjBiVVBGM0RsSFRRWG53S0lUX2RicmtfbWhJU0c?oc=5",
-   "source": "Offshore Engineer Magazine",
-   "date": "2026-12-09",
+   "title": "SK Innovation E&S Partners With Financial Institutions for Sinan Offshore Wind Complex",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVVQYzVERTk4ZkJ4ZUppXzJSaDRaWmpiNHNmbDFONE5SVW8yOUpvWkpaVmlIWlRfT1cyaHh5aXROaElRT252XzAtMXNwbGo3WDBnZjNkLXNuMDd6aGo3dHZFVVAwaDhoMTgxZXpyZjMzTEQ2b2JWbnF5RFZqbmNId1JVSTV3YWdYampvNVRB?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-14",
    "img": ""
   },
   {
-   "title": "South Korea's Anma Offshore Wind Project Moves Forward, Signs Deal with Hyundai E&C and EWP",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LU3ZFNWY1dGV0SThqRHdWemc5ajBxMEFIdnBva2EzUkRWdGhuRmJvQXpJODhIQ1NoV19YQnR6S25LVHVOWHNQbE1maHozNDhvbVlFRmhSQ2dOWllRZGE1VWZIcHNiWVdpRzhoY2hpUDZrbFB0TlBYek9rcw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08",
+   "title": "Jeonnam Offshore Wind Farm Projects Move Forward with Financial Cooperation Deal",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWptQWM4Qk9jVFRkUlBfVGRZLWN0NTl1TDBvbnlpTTl1WW9qaWFMbFVZNkVFV0ZjdFk5WDRMSFZRZTc4bG42ZFh3cENEcVEtcmxwYW1yd1hXUEhHSW1URWNJc29uZ0gtZTRJSER6c1lHRXpHOWU1ZjJoaTZaTlVnbnEtRTVIUmNqQ2JJajhDNmRyRk5USnhyekUtUGtrcnZwVERaZU1lUkg2RFVlVzNTVDVJV3ZCazRoY3NwTA?oc=5",
+   "source": "Offshore Wind",
+   "date": "2026-12-14",
    "img": ""
   },
   {
-   "title": "OKI Selected for Cabinet Office’s Marine Unmanned Vehicle (Marine Drone) Demonstration Project (Basic Plan Development)",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUFLZEp2eGE5OTVJR1pXWGdWem52VVFVSmplR2U3WmUzMnJYQ3JTU29iZnkwYmNoQnhwc3BaeC1aMW1TZlBUX2hmRVlyUnQ2Mk1MOFBnQnlTcEQwdHE5ZDBILUlZeXIyRFFISWU0dkxsYkYteUR3N1JpN0ZZYU56dmlzTmFleUZKRExJLWNJb3hVd2pPSFE?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08",
+   "title": "South Korea's SK Innovation E&S Taps KDB, Shinhan, KB for Financing of 798MW Jeonnam Offshore Wind Phases 2 and 3",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SVko2LVpQWVRzWFpvQkRzY0xtWXBDQ29TdVNUb25PQXVOVkFOWi1CMzlMRklVSkJPZWRWUlpILUhlNkNHenhQYkVoZ3FHa01JSDNfV1h1dzluQklWSHh3UEtfbnFSczNyM01DSzhDVXlTVnhVZlE?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-14",
+   "img": ""
+  },
+  {
+   "title": "SK Innovation E&S inks Jeonnam finance deal",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVGtYbjVRd2JFbTEtRWlncGZlU0F2MUhnQ3ZfZ0xVZjdZdktVQmNBbHFqY3lVUmdVdzc5UXdIcmJGdmJYa24xYlo5THk0emwtOTNuVTdkYWtFSTg2enhKMklWdUk5M0Jsc3ZqeXB4WllEcUE0STBGZWR4WWFPdHhicmpXcTBDcUE?oc=5",
+   "source": "reNEWS",
+   "date": "2026-12-14",
+   "img": ""
+  },
+  {
+   "title": "Shinan Offshore Wind Power Complex 2 and 3 Financial Agreement …The 10 km standard for resident participation is a 'challenge'",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zRlQta3RuQ25OUTFXaEtwOGVaTnJaNzRVOEJFa1ZSalBPeVZHaVhsNUdTd3prbFFobnRoOTJSR2pIdFViWnpDTVVMNWphT0VxM3pNTzBqV2Y1U2VKNFBLY3BKTlQyZHdFN3haTw?oc=5",
+   "source": "뉴스웍스",
+   "date": "2026-12-14",
+   "img": ""
+  },
+  {
+   "title": "SK Innovation E&S Signs Pact to Arrange 798-MW South Jeolla Offshore Wind Financing",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FTlp1VXUzSDRRbFd1emNMR29yMnlULU83UVVJNGppbGRGV2VkOTRJMDdkR05Ibm1xbnRhV0tpRnRoRVcybXE4WUlHSkRReTVUZWdPeDYxQ3g?oc=5",
+   "source": "파이낸셜뉴스",
+   "date": "2026-12-14",
    "img": ""
   }
  ],
+ "competitors": [],
  "cadeler": [
   {
    "title": "Overall Construction Progress on Formosa 4 Reaches 30 Pct, Cable Landfall Drilling Completed",
@@ -138,16 +81,16 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Vitol fires up its LNG bunkering operations with first newbuilding",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREcwNzZYc1ZKUmNkdEE4dDVJYl9acWhrM2Z2VmhfanY0N1Z5aTRIR2VwZ2I1dnZURndzaVNncDdnbGtsNmhraGFKVmU1cEx5ZlpDakpLSGJCX2gwUm1FSWtBRnBjYzNCWktNUjIzSFZjTmZOZERaYXNjUnNFWVhEWF9TakZaT0Z5QVl6WGNvRWFxSl9tNEZfVGVScm56emZfenQyQ3VOTmxqTEI3QjJwb0IxVQ?oc=5",
-   "source": "TradeWinds News",
-   "date": "2026-11-27",
-   "img": ""
-  },
-  {
    "title": "Cadeler Q3 2026 slides: revenue surges 65% amid integration costs",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWxCZFJndnF1R1VLTVU2YlFWdDY1ekpEOWtKeEhWSE55dV9tNDYydEhiNWZIRnhIUW9oN0xWVXZmU2pVekhWRVFjNU42ZUlxdWJhVE1iUFU3STdCcjhoYWFyeVBMSmRSb0lDcElBeWw1MEhlTlN4MHJVQXRWRHNZMndOOXJYd0VvZEhRN0xyNkk3R0l5aE9lUWF2eWt2VzVuc3E4WGxUODJoN3RRNWhFT3pNY3U0ck05SEd0Tw?oc=5",
    "source": "Investing.com",
+   "date": "2026-11-23",
+   "img": ""
+  },
+  {
+   "title": "Rise in North Korea missile testing brings risks for shipping",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVBYSGdmei1YVHFVWDhFSmtUakRvbWFpbXp0ZXdISXFTUFU4Z1hNbl9lNDV1M2kxOExCWDR2WngwTGp6d3I0QXlDeEthRHZ4RVRmaTBna2FnMjh4b1l4c3l0aHIzcDEyR3g4OGRTMnh3eFR2YWg4andLOHFxWkhEeURaTzZYMW05c3RPZGdVVVBLaVNKUzNHY1VEeVRLUUFJeC1RZnVHTmtGbDVUMWhJOGdfQWdYUQ?oc=5",
+   "source": "TradeWinds News",
    "date": "2026-11-23",
    "img": ""
   },
@@ -166,5 +109,5 @@ window.NEWS={
    "img": ""
   }
  ],
- "updated": "2026-12-13 09:21 UTC"
+ "updated": "2026-12-14 09:45 UTC"
 };
