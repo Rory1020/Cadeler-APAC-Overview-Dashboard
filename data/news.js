@@ -1,63 +1,98 @@
 window.NEWS={
  "industry": [
   {
-   "title": "Ørsted Wins Rights to 1.5GW Morgan Offshore Wind Project",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTFwVm5NMXp5MTc3bFBsbWhLUThzRXUxdTZoRHpoUmZXalVXeER5aGVRSGxlZWt1R0kwdERIT3JPSGlVMG93VjhDVDdrR3k1UUl1bmYxandSRzc3TlprUUtHN3Rja0RsNVp4V0NqUUJOWGJ0NWZpV0JqYTVXbUdJM1l6dVpvZC03SDJDYTNDQQ?oc=5",
-   "source": "Energy Digital",
-   "date": "2026-12-17",
+   "title": "Ørsted A/S Completes 920 MW Greater Changhua 2b and 4 Offshore Wind Farms in Taiwan, Finishing 1.82 GW Cluster",
+   "url": "https://www.renews.biz/offshore-wind/orsted-unleashes-920mw-taiwan-offshore-wind-farm/",
+   "source": "reNEWS",
+   "date": "2026-12-18",
+   "img": "https://www.renews.biz/wp-content/uploads/2026/12/Greater-Changhua-2b-and-4-CREDIT-Orsted-300x200.jpg"
+  },
+  {
+   "title": "Ørsted finalises Greater Changhua wind cluster off Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMndjM2M2bDJCaVB0T1NWQzFLOHN4V09oeUNqYk9HN19zSVFKS1RxZ3FBX01HUVVzTHNqV0p3aUJpVG1rSWVFWFNQT1E2UmhlamZRY2dTRmhzeG9tWnNyVldaTDlvd0t0SmhjeEZVTmJ3eDFDa05MN3ZDcGFQZkYySEM3eUwxRXp3dFZtSzh0SHZXSVRTSW94RGl6QTc?oc=5",
+   "source": "Renewables Now",
+   "date": "2026-12-18",
    "img": ""
   },
   {
-   "title": "Unison Fights Back in Wind Turbines, Challenging European Dominance",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEJIZ3BHbjhzNEQxbEZWUXZ0UUgzdVF6cEd2cUgwNlZXOE05T2ZubTlRWVREYkNPWVVpdW5Lcmt3eGdFdEtCWEVhRmRJTEN1Y1J3a05FZGFFV2dpa2Y2b0t4Rlk2QXMxbDFpTUloX1BMYjAxRk95RGZLLUpQbXFtYzJMeWswNFRwTHVfZWhpdzlobDc0dGp4Ul9SbkZhc3lE?oc=5",
-   "source": "Seoul Economic Daily",
-   "date": "2026-12-17",
+   "title": "Japan To Boost Offshore Wind Power With Financial Support, Nikkei Reports",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX25XOWJnajR6bUhZdG5LcWJlaXg0dWxBUUFkTThzUU80OEZRZEQyYWJmRE9qWWhTV2hrTkxKT2NlRlJqeThwS1NmcUpxdVpsRWs3QWxidFFEcEhXOHZXSU1mWEhQcHFsbE9JY1FRakZSYTFHX3dQX1Y1UXdTdWtUaHpEdElZeDRlSUdkZ2cydXpES1VFVkpuSkdzZFZiUQ?oc=5",
+   "source": "Nikkei Asia",
+   "date": "2026-12-18",
    "img": ""
   },
   {
-   "title": "Korea East-West Power, KHNP and Jeonbuk Join Forces on 800 MW Offshore Wind Project",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUnlDQ0VjOXpWTXRKRmRFa3RIemtJNjc0bTIxbHRaVXJwVU5EVFBCZXpCWVYzNWdVa1c5Wld3U3Y1ZTRqUDNsRjdIXzJpazRjQkloWnJPR29ReXF0?oc=5",
-   "source": "국민일보",
-   "date": "2026-12-17",
+   "title": "Japan advances four offshore wind development areas",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzVKTzBxWU00WDNKX21qd3pmYWxPc2FQTGhRUXhJdm1KT0Q3dDh5MTNWaGE0WFNkenl1enNfRklSbEszSEIyN3dXTnp3ZHhNUm52VENUeUJqNUpXQmYxX3l1X1J1emMwSFpVR0szeV9kTTlVYVpZTVZxdk55YmV4NHNFVVNoSlI4OGNGNzNfWldqQ01tSFFR?oc=5",
+   "source": "TGS 4C Offshore",
+   "date": "2026-12-18",
    "img": ""
   },
   {
-   "title": "Ørsted beats CIP to 840MW Taiwan offshore wind award",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZGFKRVNTRk5ycEdhTXhObHJsUzhSaTBORUNWcWwwZGRqVjNZU1FSTjlvd3FVMkJsT25sUlFYdzRuOXhhYXkyWWw2VjJDRWdtYjhNNFotODZZbUFDWVpQY1h3bmdwc2VkVFU1R1hYZUZqcWJzNGMweFNWcDBFd2ItRA?oc=5",
-   "source": "Splash247",
-   "date": "2026-12-16",
-   "img": ""
-  },
-  {
-   "title": "South Korean Partners Team Up to Develop Offshore Wind O&M Expertise",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQmc2dDZOTmwwNlNwOV95d2JzazdxcHJFMWFqUkNtUmdCQlg3R003NGpvQ0QxMWVVQWs5Z2dIUXo0a205U0JmQ1hIWXFkMFFqUENpTlR5NWx3R3hzZGY2Rm1fZ0UxLUlFSTBLU25OSGpzZ1RtZUZHazVJRjN3My1TWDhsNGN1dlVIOUltczJ3UGtDUDVUOTQxYjlOc0NNaXlxaEktTFRRVUNvdXFPclM0?oc=5",
+   "title": "920 MW Taiwanese Offshore Wind Project Enters Commercial Operation",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWZ3YWtpWk40azN5WjRoVmN5LWxLN0ozb1pweXpEbHlHdDg0SC1HS2drUUl0dlRBR1kzYUgzUUEzWnhKNHN5OGEtSjM4eHZveGt1STkwaFBGZGV4bzhzbmVZNmFmOFRMYW9ZbEpLZWdxdWlRVHR2LUw3bTZ3WTRhWUFDTWZCczV3dDNDNlhkRmhSajZCSVprX003R3QwTWE3WDR6eDZ5M3AwZw?oc=5",
    "source": "Offshore Wind",
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "img": ""
   },
   {
-   "title": "Orsted’s Dadu 1 Wins Priority in Taiwan Offshore Wind Tender - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWt4aTZxeW8tb2syblFja1dlVTlHbXRsY2VkWUc5VkswSURsMHFvVFBZRFBHamxoUWNrV1NpR05qenJBcFBtU01aZHY0bDhmZUgwdmt2MmpBQVVwc2RjeDBiTkNkU1VlbHAyQVJ0b29icldSblpoTG03ZnVjcnRaRkxEWV9uUUdwU09qUWowNjItVm8?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-16",
+   "title": "Orsted hits 1.8GW finish line to cap big week in Asia",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0JxVzNwRERrYktTaWNRNi10eDhOYTNHRm5RcnU2ZDlwSV9ybUdvSHljVkp4S09uRDhKVGxNUmZ1eVcydkpTanh5M2t2bkJ1M0RoSkVPWGZMdnNVdW1DaVFZdVFnclNkZVVIZWVmYkhCS3dfdzN6WWZtdHZKOER5Zk9HSWUxdmZVSVZRNDd1R1piMzNESGg4VXYwVVlWY0hjeDFsakpIc1d6VjVi?oc=5",
+   "source": "Recharge News",
+   "date": "2026-12-18",
    "img": ""
   },
   {
-   "title": "Korean offshore wind project moves ahead without Hanwha Ocean",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnBoRnpDbVRiSkhBODVDajNtcUZ2TjBua2JlZmlGamU5RzV6b0FUeWFPM2tVTFV1U1lDZ0FnZnRiaXZiSTkzbTFOTjNvMHNteFFUZ1VUUzRZc3VxeGk0LTR0X2RFbzJjTzk0SkZSci1uLTNjY005VndmU2psaHRhbUExaWRieEZnM1dnQw?oc=5",
-   "source": "Splash247",
-   "date": "2026-12-16",
+   "title": "TODA Corp. joins Pentland Floating Offshore Wind Farm new partner",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVZkM2t3MHItN2pfblNOZjBsZjZXdGdqZDFOLVJMR0VCWVd3YmlzaEkyYzBlNFZITVJ0SnZQNl9nNTN1ZDVRczdOczBlamtqNjFEZi1kektQTGZWN0w0WUpYaWF4SmJwTWlJVUxUeFc4dXRfc0NPU2tjUjRGYUFMcFVFYzFXVUFxTlhhSmRSY0hxMzJ0NEdHdXQzSHhIeUdzZ28wbmhZQzRGNDI5?oc=5",
+   "source": "Energy Global",
+   "date": "2026-12-18",
    "img": ""
   },
   {
-   "title": "South Korea consortium wins rights for 800MW offshore wind farm - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEZKbkc4alIyU3gyVVVzWi1YQTZfYmZpTGlJdXp6UENXV3pvMmtnYmFDWjJYbHduV3FvTlZHaWI4YjhrNkc0bjdXYTBHbDVNVzJRckhRWDZXRFMxNUNIQTNFOVdSaTVzNHhUVlg3TTBYa2d6ZG5Lc2JvUGctYnlDTVo5NHJibkFuajYtQ1I5S3RkRXVmZWthT3ZJbFg?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-16",
+   "title": "Ørsted unleashes 920MW Taiwan offshore wind farm",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3BZclduaGd4UVlNU3NlSFFtdUdfcEZaZmJJRE01TGV3clBUYVduWC11QmVVLTBOdTFtTU9Sa1d4TFZaNy03YnlicEJhbW9HYk9LQWVhWUZIa1JaWjVLWXlWQWFTYlNSRlh3TTJaZmU0S2hKc3ZBOTdfLXF2QWVqZE9qOVJlZ0xGNjdYc3RjZw?oc=5",
+   "source": "reNEWS",
+   "date": "2026-12-18",
    "img": ""
   }
  ],
  "competitors": [
+  {
+   "title": "Foundation installation completed at OranjeWind offshore wind farm",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNnJ3QUlQYURkSTJvZ0ZVd1ZPY0t6Nkhsdll6Nl8yUVVMUWt5d0M3UXBnMnJWZUVEVmpCYjN5NkQtUWw2QUFSTnJaX2xMMnlKRHBWSk15TFJ4OHhpMENHaHNpN3pBVC0zWm1acEZMVUowSXd3TGJpU2RMcVRlVW5GZWlFSE9hUnJFbjhEVWpvb0pqTDdCNi1ZWDdtdnM2cEQ1Tmd6ZXJCRC1IM29iRHJmZ0lBeFZTV1ZqeURGdzJ3cEVQOXMtSnF3?oc=5",
+   "source": "Windtech International",
+   "date": "2026-12-18",
+   "img": ""
+  },
+  {
+   "title": "Skyborn Set to Join 1 GW Polish Offshore Wind Project as Ørsted Sells Its Stake",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVpGQkVsMlJmeHBQR3pjSXhuNUpXLVRpbkVBV3oxNjRkVWNaT1E4YXJueXp3Vm9za2M5VEVwN2VVbjhXTDZUZG91UDUyVlNtMXhlbDVYQnZ4VjdzOE5pdnI5TFRYU2ZZeGdMYWYzQTdkalhXa3FYM1dDX0EtY2FRN0pzSXJQbEI3MnlZU3NKWnI4bGVTcm5ueU1FV2xrcmk0cGNOMF9GTFFoYW9aUDdxNEx1c05fME9zZW93?oc=5",
+   "source": "Offshore Wind",
+   "date": "2026-12-18",
+   "img": ""
+  },
+  {
+   "title": "All foundations installed at 795-MW OranjeWind offshore wind project",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW8zOEFzWHA1bUZPT2hEQkVSeUhjby1vUV84RmVYNlM4a2F1Yl9yeG1mOEFFNkpQQzJYSlFxR0NOT09uZURQTkhsQl9Nb1lZSTR1cWZ2b3lLVFliaVNGbzRBakRqNXRDdklzVVQ5cTMxcmpua3pPbTRiY0c4NGZ4M3BRcmltYzlleE1NSU1jc0taTWt3R0g3MjhqZWRmUVJ6ODNsM0dRcDZxT1ZU?oc=5",
+   "source": "Renewables Now",
+   "date": "2026-12-18",
+   "img": ""
+  },
+  {
+   "title": "RWE, TotalEnergies wrap up OranjeWind foundations",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1l4TmpTMm9FTmczSkdHcVpRdVUtUXNJMUtVWWQwN1ZjaUl6Wm0wbjBPYUROUTlNRGlYX1puUlRBRUdNTWdTV0V1djZ4MWJFLWNxVms1NnhBaUVrTVcyY3FGM2pSRjJGVzF4YWRFQ2ZDNi1JSmN1UTh2NUk0VE5LSndBZEpnU0s2bXQ1MzZPdw?oc=5",
+   "source": "reNEWS",
+   "date": "2026-12-18",
+   "img": ""
+  },
+  {
+   "title": "Skyborn swoops for Orsted stake in 1GW Baltica 3",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHFQaTJRUTZWQlRiMldIelc2UEw2SnBTczl3MzZPSVpGREJ2UnpaUmw1enhsUDVlLVRuczZDSWJoSUNCa1BGMXpPS2F5VGQ1QkN6ZWV6MVIwN05McjFoU2dkbjFMb1hqWm9OcTJNZE9TWXlmWlVSdFJoTGlGa0xpdHQweXRfdE56X0E?oc=5",
+   "source": "reNEWS",
+   "date": "2026-12-18",
+   "img": ""
+  },
   {
    "title": "Princess Elisabeth Island enters next phase",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQU9vOUJDeEw0cWxiV0ZfMWI2UXdxUzRaVFhlTloxTlNUOXJOX2hiblVOdDBFMWYzaTVLOFZNUjY1UmVLYWVoYXRsaGIwME1lS1dqR2tldXJFSFk3bjdnWFdpY0xENDhGWlpMal9jdzE0bzVEQm41OHNNcTBRODFNdEg4OXAzZzFYSVEzc1JVVF8?oc=5",
@@ -78,44 +113,16 @@ window.NEWS={
    "source": "Offshore Wind",
    "date": "2026-12-16",
    "img": ""
-  },
-  {
-   "title": "Taiwan's Round 3-3 Offshore Wind Auction Results: Ørsted's Dadu No. 1 Wins 840MW, Set to Grid-Connect in 2031",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnNha25oamhEUDdRTEFmZS1VdWVMVTNjemZUX29PYWZMVzZlY1puQ2ZHQ092V3dHblI3Z2xTeTlhM2M0MkN3VHlvUHY5VVVwY0huNWFjTXpCSzc4LXNBeEd3TXNVeDAwNHBabEE0c05iT0luZlJscGl1Vk5fYXRQbWpXakVYOFQ0MjB4MFlVdVdJRG9qMk9ycXgzeERTNlNvNy1MeFJKTWxGQUlfdWtsQnhoRWZxZw?oc=5",
-   "source": "Recharge News",
-   "date": "2026-12-15",
-   "img": ""
-  },
-  {
-   "title": "Hai Long 2A Grid Connection and Completion in 2026",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRFA1WHE1bjh2eFpyaGU0bFRpTmRsTVJFREJmdnU1OUdnR1N3amZ5Q2VVME9oNUxRWFZHa0c4RFdYYjBOR1RwUDBpcG9ja0pDQ0p1bHJtbUx0c3pFM0RwSkI2cFdvX25OdlU0MDkyZHM1RlNlNE5FNHJfeWwwekN5Y1RDWmw4WHdfVmNkVnFYMWVoRVZ0cWhKbWE3eW95ZF9LTkZRQm9B?oc=5",
-   "source": "Construction Review",
-   "date": "2026-12-15",
-   "img": ""
-  },
-  {
-   "title": "Looking back at 2026 and how the closure of Hormuz made renewables a security question across Asia",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUloT3A4RmFleDJYOTByWGxLMFNnSWJqWjZHRDI1RnZFTlZsR3JtUGx3MVhpZElFX1J6T3hJdkxyZVpLNmJ3QldPTk1mQjVmNm1CMXQwTWplSU5FNmlZWmVhRnFhV2VYQ25kQ0NCeWlyR2twaHFkUUxxRjl5NllCR05pbDlHV0RzdnJ6Qjl1MHBNVEZvc1JIa3JabWVTcXpwNmZUNG1mTnpKOUpvSlZFeGJBS0pDTUduZ1pVcElLdjA3NkVNR2c?oc=5",
-   "source": "IntelliNews",
-   "date": "2026-12-15",
-   "img": ""
-  },
-  {
-   "title": "Off Germany’s Borkum Island, 20 wind-turbine foundations stand on three giant suction buckets apiece, using water pressure to pull their steel feet into the seabed without a single hammer blow",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90OG1QWU5QUi1PdEVMcS16RE5CcXNGLUh0bV9ELXZYcHdMdDlpdmEtWk1QZ19rWWozeTNXWExhRmtUVUNma19Nb2VZX0QtaURheFNTdlRLb0lfU2VJSkNWcm8yZlJ3X21LeE8ta0gweF9rSGctRUIwSw?oc=5",
-   "source": "Energies Media",
-   "date": "2026-12-15",
-   "img": ""
-  },
-  {
-   "title": "Sand fill completed at Belgium's Princess Elisabeth Island",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlBwUk81MjFLRUo3OU94Rmh5VXlGeDFON3N4THBwNmZvUlFBZGJyaUwzdEpNZEQ3OTJBdEhLdXB4aXZtNWpGZHM5WDFCUkt1bnBsdWhzZ1VCODF1RHFoOXZyT1l4VGRscURpcFBYLWh2QUdrMHZ2LWwtZ3RVNHVyUXA3Q0MwOFdDREk2SU1oUi1WLWVubjIxakZUSVhXLUZLb0dNOVpoMjdHSGR5NW5LMFpZLV9YSmJQR3pnZ9IBygFBVV95cUxQOVdydjh5WUpzRVBRWXV1WUJfZGVvWTZFd3Zia3hSaFBrUmNGLXdIS0dzZWxob21fYi11eTlZS1VXQ1NoQmtWczloNjFXUHprbG1kRUszVF9oTjA5ckdEd041cmV5Z2ZfOTVVclg5djhSSzdWc3VaZ1JFM1pEeHY4T0Q0T0I4Vm8wRmNxLWROcS1MVDFQSFMzTXFzbGpSLWp6TEQ4eVZ4OEthbjZGZGJ5YkdxeEJfRVRabGhGZnNoQjVNZ0thYVlkR3Zn?oc=5",
-   "source": "Baird Maritime",
-   "date": "2026-12-15",
-   "img": ""
   }
  ],
  "cadeler": [
+  {
+   "title": "Cadeler secures vessel reservation agreement for Berwick Bank B offshore wind farm",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZzlHVlMwSjY2S2hJM2ZvbFpTMkd3NEFfWlJJZnlFT3JZeHl3OTQwMmllWVk2MHVWTzJZbG1sYmhaaTU4RjMyb3RGcVhIUHlVVlFkU0hHVFBJQW45OXRPSmQweHdjTk8yNFYzdmY2MnpRb2ZPNHByUVloc1NHSWw4SHRBbmdtUUxsRlFscUtZbFZuVmtIQWRZcGg2MWo2YURwM2hsUXZ0LWI3T29TOHlVX01wWDlxR2lxUVVLZE1GUHZxR0RQ?oc=5",
+   "source": "Energy Global",
+   "date": "2026-12-18",
+   "img": ""
+  },
   {
    "title": "Cadeler A/S Sponsored ADR (NYSE:CDLR) Shares Shorted: Short Interest Down 38.1% in November",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbURRLUdrRXRRQV9tU0dyR2t2VTZrRHMzTjRpNGNhSUNWbTZPUVZmT3p5RkY3clZHQzBEcTB1UXRmUE1EeHZaRE1FaUE0TnQ0bWRORWVmMEw3NWtqakFHY3lCQ3lqa2VSMHY3d3I0UGJrMU4zWTV4YkVZWmoxemJLTGt6NHVuYnlKcUQ5SlA4allXZDB2VWVFcHdnUEFIak5TaHc1eG1rRGROSExJNlhrZktaMFl3Wl9PWU1vU0VUcER1WHNjTkZmdnRLMUVGVkRZZExSNHpzemhPSnJJcHVYOA?oc=5",
@@ -164,14 +171,7 @@ window.NEWS={
    "source": "TGS 4C Offshore",
    "date": "2026-12-02",
    "img": ""
-  },
-  {
-   "title": "21st UK-Taiwan Renewable Energy Conference and 8th UK-Taiwan Energy Dialogue Highlight Cooperation on Energy Security, Offshore Wind and CCUS",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbnlFQWZBNW5UTzViYlF3MkFGUUNSaFpUc29pdTRvcWVJaEVqUkxFSWRXVFMtTE5TbV9Hdkt1M2FtaVlWZ3hBQ0J5V0ZWZ2xhTGF3a0JMenRKMTN2eWYzdTV2dnpod29peTRJaGw4b1ZCT3dkOXhoU0NHN2lCRnlzcVNoRWg4V3dzODVHUw?oc=5",
-   "source": "經濟部",
-   "date": "2026-12-01",
-   "img": ""
   }
  ],
- "updated": "2026-12-18 01:05 UTC"
+ "updated": "2026-12-19 00:57 UTC"
 };
