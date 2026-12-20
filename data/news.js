@@ -1,6 +1,27 @@
 window.NEWS={
  "industry": [
   {
+   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUlVmWG1heDUzN2ExTXhiRVdvVnpCNmlxVTJIOXVVZzVvQWxoU0x4UFhGUUs5N0R0aHpLNjNabHBkblh1M3Z5QkZjTHA0Sk9nenJyb256Rnl5V0FzSmVDZ3NxTUlrN1JzRTBBQzhSbkl0dDh4a1htZGY4N0NNdGZmQkowUXM5UTRuZXBuZ2s4ckl3Q3haZFFPSTdrMHA4cW9vVFFFRXFIMUR4RWlSblZpSlRoM2todkFYQmZtc1QyN0FYdk1wZzVrekxwMVZPbDBWRU9EUw?oc=5",
+   "source": "Japan Today",
+   "date": "2026-12-19",
+   "img": ""
+  },
+  {
+   "title": "Philippine Ports Authority begins construction of offshore wind port",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYjdfYXM2a3hqdk9uMGdmNXBQTXlJSXc2SmJEOWR3QjZRTy16WTl4RnpCUUU0cTlFTUMwY1o1eTR0SlNQTEZNYWNBZVdGVFFjTGw1aDU2LV84SDBfcGxfa21sU2Y1U29SY2g1ZGVyR3Q2NkV0UHVQTnVpb3ZfS2V3Nm5WYnZuTWdJYXhSbnVLZm1tTEFJRE9QMTRmVWFNYUg3Y29jbFNwNjcyUWRsYlE?oc=5",
+   "source": "TGS 4C Offshore",
+   "date": "2026-12-19",
+   "img": ""
+  },
+  {
+   "title": "Buhawind, Mapúa, MMSU to build offshore wind workforce",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OFZ3dFBtVnZnU25DeExKQ1ZxOG13OEY3TFhnRFN3SmF4TzFmUUlONmxQcXVvdmkyNXYyM2UzYjZkRDVpTjZXN2taUzlLUVM1SkthTkdnT1VBT1oyVENmRkdBbjliakZnN2h5bldsUGFQdER0bEJkeUtoYlNhMU0?oc=5",
+   "source": "InsiderPH",
+   "date": "2026-12-19",
+   "img": ""
+  },
+  {
    "title": "Ørsted A/S Completes 920 MW Greater Changhua 2b and 4 Offshore Wind Farms in Taiwan, Finishing 1.82 GW Cluster",
    "url": "https://www.renews.biz/offshore-wind/orsted-unleashes-920mw-taiwan-offshore-wind-farm/",
    "source": "reNEWS",
@@ -8,16 +29,16 @@ window.NEWS={
    "img": "https://www.renews.biz/wp-content/uploads/2026/12/Greater-Changhua-2b-and-4-CREDIT-Orsted-300x200.jpg"
   },
   {
-   "title": "Ørsted finalises Greater Changhua wind cluster off Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMndjM2M2bDJCaVB0T1NWQzFLOHN4V09oeUNqYk9HN19zSVFKS1RxZ3FBX01HUVVzTHNqV0p3aUJpVG1rSWVFWFNQT1E2UmhlamZRY2dTRmhzeG9tWnNyVldaTDlvd0t0SmhjeEZVTmJ3eDFDa05MN3ZDcGFQZkYySEM3eUwxRXp3dFZtSzh0SHZXSVRTSW94RGl6QTc?oc=5",
-   "source": "Renewables Now",
+   "title": "920 MW Taiwanese Offshore Wind Project Enters Commercial Operation",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWZ3YWtpWk40azN5WjRoVmN5LWxLN0ozb1pweXpEbHlHdDg0SC1HS2drUUl0dlRBR1kzYUgzUUEzWnhKNHN5OGEtSjM4eHZveGt1STkwaFBGZGV4bzhzbmVZNmFmOFRMYW9ZbEpLZWdxdWlRVHR2LUw3bTZ3WTRhWUFDTWZCczV3dDNDNlhkRmhSajZCSVprX003R3QwTWE3WDR6eDZ5M3AwZw?oc=5",
+   "source": "Offshore Wind",
    "date": "2026-12-18",
    "img": ""
   },
   {
-   "title": "Japan To Boost Offshore Wind Power With Financial Support, Nikkei Reports",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX25XOWJnajR6bUhZdG5LcWJlaXg0dWxBUUFkTThzUU80OEZRZEQyYWJmRE9qWWhTV2hrTkxKT2NlRlJqeThwS1NmcUpxdVpsRWs3QWxidFFEcEhXOHZXSU1mWEhQcHFsbE9JY1FRakZSYTFHX3dQX1Y1UXdTdWtUaHpEdElZeDRlSUdkZ2cydXpES1VFVkpuSkdzZFZiUQ?oc=5",
-   "source": "Nikkei Asia",
+   "title": "Ørsted finalises Greater Changhua wind cluster off Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMndjM2M2bDJCaVB0T1NWQzFLOHN4V09oeUNqYk9HN19zSVFKS1RxZ3FBX01HUVVzTHNqV0p3aUJpVG1rSWVFWFNQT1E2UmhlamZRY2dTRmhzeG9tWnNyVldaTDlvd0t0SmhjeEZVTmJ3eDFDa05MN3ZDcGFQZkYySEM3eUwxRXp3dFZtSzh0SHZXSVRTSW94RGl6QTc?oc=5",
+   "source": "Renewables Now",
    "date": "2026-12-18",
    "img": ""
   },
@@ -29,30 +50,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "920 MW Taiwanese Offshore Wind Project Enters Commercial Operation",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWZ3YWtpWk40azN5WjRoVmN5LWxLN0ozb1pweXpEbHlHdDg0SC1HS2drUUl0dlRBR1kzYUgzUUEzWnhKNHN5OGEtSjM4eHZveGt1STkwaFBGZGV4bzhzbmVZNmFmOFRMYW9ZbEpLZWdxdWlRVHR2LUw3bTZ3WTRhWUFDTWZCczV3dDNDNlhkRmhSajZCSVprX003R3QwTWE3WDR6eDZ5M3AwZw?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-12-18",
-   "img": ""
-  },
-  {
-   "title": "Orsted hits 1.8GW finish line to cap big week in Asia",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0JxVzNwRERrYktTaWNRNi10eDhOYTNHRm5RcnU2ZDlwSV9ybUdvSHljVkp4S09uRDhKVGxNUmZ1eVcydkpTanh5M2t2bkJ1M0RoSkVPWGZMdnNVdW1DaVFZdVFnclNkZVVIZWVmYkhCS3dfdzN6WWZtdHZKOER5Zk9HSWUxdmZVSVZRNDd1R1piMzNESGg4VXYwVVlWY0hjeDFsakpIc1d6VjVi?oc=5",
-   "source": "Recharge News",
-   "date": "2026-12-18",
-   "img": ""
-  },
-  {
-   "title": "TODA Corp. joins Pentland Floating Offshore Wind Farm new partner",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVZkM2t3MHItN2pfblNOZjBsZjZXdGdqZDFOLVJMR0VCWVd3YmlzaEkyYzBlNFZITVJ0SnZQNl9nNTN1ZDVRczdOczBlamtqNjFEZi1kektQTGZWN0w0WUpYaWF4SmJwTWlJVUxUeFc4dXRfc0NPU2tjUjRGYUFMcFVFYzFXVUFxTlhhSmRSY0hxMzJ0NEdHdXQzSHhIeUdzZ28wbmhZQzRGNDI5?oc=5",
-   "source": "Energy Global",
-   "date": "2026-12-18",
-   "img": ""
-  },
-  {
-   "title": "Ørsted unleashes 920MW Taiwan offshore wind farm",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3BZclduaGd4UVlNU3NlSFFtdUdfcEZaZmJJRE01TGV3clBUYVduWC11QmVVLTBOdTFtTU9Sa1d4TFZaNy03YnlicEJhbW9HYk9LQWVhWUZIa1JaWjVLWXlWQWFTYlNSRlh3TTJaZmU0S2hKc3ZBOTdfLXF2QWVqZE9qOVJlZ0xGNjdYc3RjZw?oc=5",
-   "source": "reNEWS",
+   "title": "Japan To Boost Offshore Wind Power With Financial Support, Nikkei Reports",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX25XOWJnajR6bUhZdG5LcWJlaXg0dWxBUUFkTThzUU80OEZRZEQyYWJmRE9qWWhTV2hrTkxKT2NlRlJqeThwS1NmcUpxdVpsRWs3QWxidFFEcEhXOHZXSU1mWEhQcHFsbE9JY1FRakZSYTFHX3dQX1Y1UXdTdWtUaHpEdElZeDRlSUdkZ2cydXpES1VFVkpuSkdzZFZiUQ?oc=5",
+   "source": "Nikkei Asia",
    "date": "2026-12-18",
    "img": ""
   }
@@ -101,9 +101,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Peterson Energies Wins Dual Contracts for RWE and TotalEnergies' OranjeWind",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2RVWlVrdC0yaXhOd3hqSHhlLXdUOU9EVEYxZ1pjMThVM3lVV1dheDVaRDJkME9ib0VuWHFDeFZGTlNuaTlhQjU4RUdTUS1GTEpmZWlYY1lYVHllYlZBcy1mcG0xWEh4UDNhZTg3TzR3dGZXY2tSbFVhbVhxaVE0UlEzVnRScVA5cGN3ZEZHSHVQRHVKeS02bERLdVNPYm9sTDkzMUZIeGJmVkg4Ums0T21uT3k?oc=5",
-   "source": "Offshore Wind",
+   "title": "DEME wins contract for maintenance dredging on the Elbe River in Germany",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN1U2ZUhtX2RBWjNMM1U4LXJjckcyWnp5S3Y1Mjh6WURnc2hDMHFNTFlkWnAtSjZ4QThxdFhTTC1tRjNDa1FwUVlmSDcyNlRsNXEwcEhveHBDUWdpcE8yZzVLc0l4QkZiY2ZrSEl2cE9kVkxjUmlvWVlaekhJYlpjd09pU1VxbDVXN0pUaTE4d0NYdw?oc=5",
+   "source": "Yahoo Finance UK",
    "date": "2026-12-16",
    "img": ""
   },
@@ -124,36 +124,15 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Cadeler A/S Sponsored ADR (NYSE:CDLR) Shares Shorted: Short Interest Down 38.1% in November",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbURRLUdrRXRRQV9tU0dyR2t2VTZrRHMzTjRpNGNhSUNWbTZPUVZmT3p5RkY3clZHQzBEcTB1UXRmUE1EeHZaRE1FaUE0TnQ0bWRORWVmMEw3NWtqakFHY3lCQ3lqa2VSMHY3d3I0UGJrMU4zWTV4YkVZWmoxemJLTGt6NHVuYnlKcUQ5SlA4allXZDB2VWVFcHdnUEFIak5TaHc1eG1rRGROSExJNlhrZktaMFl3Wl9PWU1vU0VUcER1WHNjTkZmdnRLMUVGVkRZZExSNHpzemhPSnJJcHVYOA?oc=5",
-   "source": "MarketBeat",
-   "date": "2026-12-16",
-   "img": ""
-  },
-  {
-   "title": "Cadeler plc (CDLR) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CazJZcU1MSWthUnRSUkR3TC0yMy1xclZhdFI5R0JLbDdGajdwVkc2NU1JdE1DejNHZXg5SklldHBwald5YWI5dXhzM0FyRmxjNkE?oc=5",
-   "source": "Yahoo Finance Singapore",
+   "title": "NextEra tops first Recharge Index of the wind industry’s biggest players",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjlTNVlxV1hxS3ZzdDE5Q0J6X2JiNnQyVlNtZXU0OHVGX1I4LVFwYVc4c3VXM1dGZExSNmRVSXBPYTJDRmg1MGNHcDc4aTV6UGdaN1lyWFV3bDFHR1J5dVNNODdQaWtQV0hPdmF5UFI3R3AtSXBycGoxQ0NYN3BqY2o5TUFQbmRSMWtfVlVrM1g4NVc4SFBrRkp1RHUyOG8tcW50a1FUd2lhR2xGNUh4Ym5ZV215LTd1Y0ZIQUFfWQ?oc=5",
+   "source": "Recharge News",
    "date": "2026-12-14",
    "img": ""
   },
   {
    "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGg4QWpKTHV6c2gzb2ppc2dPTm9oTE9Fd0NrbUdIay03a3lKWm1OQjZNWkdzQndOSUdqclh5Mk9TRUk4cTVLSk1DTjVUSGtJXy02U0ZySHJBUGN1Q3pSNmRSN04zenoyRUNlTG5VbENDd3hnZktPY3lXMHA3djRLYXo5MFMtQ3RtQ2RQSmJHS01Qc3hlclp1ZlFiZ04wdk5yOUdkb05KY3UxM2pWSUNleXV6TQ?oc=5",
-   "source": "Offshore Engineer Magazine",
-   "date": "2026-12-14",
-   "img": ""
-  },
-  {
-   "title": "Cadeler signs Berwick B turbine installation deal",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFdGQXNqUkdEeHdzeExJZGFUZVlpVGRYamVfWEM1LUJzai1NOGdCYnM1X1ljdkZvMlFTcWgzZ1p1aHc1MmtzcDdZM1hQQ3p3X2prYWpyQXJEcGxaajlvdHRQMUlicVNUamJiV1h0dlEtdWRZOGgxQXlYUEZFY1VZV3V1REtBZw?oc=5",
-   "source": "reNEWS",
-   "date": "2026-12-14",
-   "img": ""
-  },
-  {
-   "title": "Ithaca Energy Appoints Eni Executive as its New CEO",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN2dpTVBSX0tSU3phMy1Vejg1U0d2cVlsZjUxc3ZTOXp3VG1GQ1pqVUpwZllGMmJyc1ZWcE5aQThmRWlaREZVRTZvbXNIeXN5ZnNmUzRvV0dyUTBLUURyV3lrQjNpdDlYUi04Z3RiYkx4eWlFWHBfRGdJSkZQR2ZES3U0bkJNVEhibTRJVW1ZR0tfRmM?oc=5",
    "source": "Offshore Engineer Magazine",
    "date": "2026-12-14",
    "img": ""
@@ -171,7 +150,28 @@ window.NEWS={
    "source": "TGS 4C Offshore",
    "date": "2026-12-02",
    "img": ""
+  },
+  {
+   "title": "21st UK-Taiwan Renewable Energy Conference and 8th UK-Taiwan Energy Dialogue Highlight Cooperation on Energy Security, Offshore Wind and CCUS",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWM1T0pTUHg5LUptbVQwQzV5eHNtdEtLeThaanNLUWpNYXZlLTBGcVhQUDg2MmdOZmpTT0RfRC1xZlI0bzNBRlJpNHVYVHVMNGV2SGp3aWttT0p4bDAyQXRlZVE3M2p3dWgyc0RoNks5azZhQ3dMSnY4ekpNTWNOaDZtb3k3Q01xOVhIbw?oc=5",
+   "source": "經濟部",
+   "date": "2026-12-01",
+   "img": ""
+  },
+  {
+   "title": "Increased activity lifts Cadeler earnings",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BYnl4WnYtU2E1cXRaMG9sdkNpUENMTHVpcHRzc0tsUGJWQWpMbEE0WFBKdFFVV0I4MzA1a3FjWVdxRGFJUEd2UmRiNkZjYXZqRGJiQWhfZ1ZuR2psS0lvLU1Ba2dhbGwzSjd6NXppQXFsMHFIcUVuOGRuRQ?oc=5",
+   "source": "reNEWS",
+   "date": "2026-11-23",
+   "img": ""
+  },
+  {
+   "title": "Cadeler A/S Q3 Earnings Call Highlights",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU91STNMNG1YWml4TFRpWGt6MXk4WFlnMlZzQXItQ3pfeHhmajFFWjhTWTh5UjNOODNKMEluR0FnRFVPemhCNGNSOXVCZ0Iyckp0Nkg3ZkwzWk9OelN2d2ZrVXYxX2Q1ekhYb1FQM2FoMjF2R1pNcFpXWDhwSzI3UjNSaVMzWG9yOE02a1Rha0N6Uzc5T0hvZ2l1eWJPaHpycUNGY0JB?oc=5",
+   "source": "MarketBeat",
+   "date": "2026-11-23",
+   "img": ""
   }
  ],
- "updated": "2026-12-19 00:57 UTC"
+ "updated": "2026-12-20 00:16 UTC"
 };
