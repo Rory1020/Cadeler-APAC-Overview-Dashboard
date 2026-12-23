@@ -1,6 +1,48 @@
 window.NEWS={
  "industry": [
   {
+   "title": "Japanese Firms Move to Build an Offshore Wind Supply Chain",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lcG1wNWJXU3hVbGlhWmgzVnJQaHpQYlJPN2oxTTJ0ZE5tQ0Rkbl9SdEdfWVdNX1lQZG9pSjN4cXJ2ZHF1eFZBcVNpSW52TWowMlhETFVpek9Zdk53blg4dzFPRzN5ekdf?oc=5",
+   "source": "JAPAN Forward",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "Taisei Backs Feasibility Study for PetroGreen’s 2 GW Floating Wind Project in Philippines",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTTJWUnlURDdQWXlJOWJoRlNpOURtR0E0bzlaVjFCZmpmbEtra2h6XzNDcDFzcV9HeHVEZlJxOENQSS1BY0g4MjV1NWZueHZOZ1ppUUdSbWxEVTJrRDVINXhheUUzTWpTRTNWSVI1aHpQeDNUVE9tMjJXTDVTaWdVUm5Db2NwTkNrcm5zVzB5ODlHRTFobFBvZW9vVnhGei10MHhtUzl0a2U1T2MtRXJlRlBLQk5KVFZ0dWNkWVVOR2lxTXEtMEJj?oc=5",
+   "source": "Offshore Wind",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "Vestas secures four wind turbine orders totalling 125 MW in Greece and South Korea",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM2VqRWtQMXhjaHEwQ05yOW5HWVNIeWZuaWNYOW9oaE9JMGpfY0lvRVdhZnNPVXFjNjM0REt1TVFfWGhkU1c3NDJhWmVkWmowWm4zZm82SjlPaThkYVFvYUFEQUVGRGNtZ1lBSVBydWdlSDg3aDV5VE5PU3BGdU8wdVpNYkUtUHY0N1NaM3d0b0VQVWVaWHRkV0pTLTJkSVVhTE41QjFTdXd5bVYwZnF5MlBmbmFrM0NtS2xpTzNtbHJhNnMtcmRIcExEVFpmS1F6aklQS1NlRFZSOGVi?oc=5",
+   "source": "Windtech International",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "The price of Britain's battery queue: who can afford to stay in the market?",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjQ0MDRfZFRXMVlNdy1fRndDd0ZPYlpOSzI3eS1fZF9UUThBSDBpOElBdFpzNzU2LUJveGg0SzlFMHJNRllHdWRpcEcwV0F5RUVZNlIyTkFabnVwXzlacFNzSlFhei1WZm1lTlE4U2V2UHM2cFVaN0c4SHlCcm9xS0tEOFJhdlhxQmVBSHVRZW1weF9LZlVzS24wbWxyMDJaU255aUx3NjBoN2dEbWduSXRkNGhtUWJlVjZzQmgxSTY?oc=5",
+   "source": "Recharge News",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "Panel warns of port shortages as South Korea targets offshore wind expansion",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY0stYm1CRGNPaWFJYnNvUkw3X0NWWXdRUTNINHVUeTN3TVQ3MnV6c0VhYVNqekZxUkNXaUltSk4xZ0FYRDhldkNRSjd2QVRxZFoxN2lSS1ktWVhLZjdnTHZPZFhGYWtUTmdwemdOQnNfVmRpSHRzYzRsMkxOcl8yMHVB0gGWAUFVX3lxTE94Mm8wbTJGeDI3SXI5X3czcWQ4NW1KRkhob3FmeV96NWpjaHRFSG50eWtVU3dLVlNZRVJENUN0d0JUYm1TLUI3Y05uWE9jdXdBcXNETTFveEN6RmVZS2llMk5VeTd0eldOQjBQYlRObUpiZkJ0MTVFXzZEaEdMSFJFeUVDWXFRMWN2eW81X2I4WEh6dVRlZw?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "Public-Private Analysis: \"Offshore Wind Prices Can Be Nearly Halved by 2035\"",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzdXlxaUVPS3JjWjBleVkxSzN1NFNrVzhTYWFRRzdjQ2E0V0p5VDBnS0VwakdDM0Y0SUtmMFRfWldydjFEVnVWYy1lcVVTZWVyZXNrVmd3NFlraHBURjc3bXJxZXMta1Mw?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
    "title": "Worker dies at Chinese wind farm after crane falls down slope",
    "url": "https://www.windpowermonthly.com/article/1978087/worker-dies-chinese-wind-farm-crane-falls-down-slope",
    "source": "Windpower Monthly",
@@ -13,54 +55,26 @@ window.NEWS={
    "source": "Mongabay",
    "date": "2026-12-21",
    "img": ""
-  },
-  {
-   "title": "Greater Changhua 2b and 4 offshore wind farms enter commercial operation",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDBUTEVIZy1qb1dYUFVrbTNVZ0FYVTlxY21kazlxN3M0MGNYejY1TW1TZnkwMnBSbDVPSkYyWmFFMmZHS2laMllScnF6TmVZQnA1TXl1NGNMdkF6cjkycm91OWxNMnJpZkhPdTZDT2lNM1E3NFBGTnZiOHhXVXBaRE1ENmxmNFNIVzhoY3JIS3M0aE1RY1NzMy15dmFLeTE4Ri1uaDdkOW0xTGVHU1l5NUNnRlQtdU0?oc=5",
-   "source": "Energy Global",
-   "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "Taisei Signs Up for Philippine Offshore Wind Feasibility Study",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMmRpU2Jxb2U3aWxsSmxwUVdrQndSVzZUVUxkUUZ2c1JWejNtYUkyalNJZF81Ym0zbnRJMEJXWXhzbjNDeXpfdTEwMUt3VlkzcjRqajRwRERHSlhpT1ZwT3pwWjhHQXRESkJhNDZTbjFnMElKaDB6NFJKTVFWNF9UNFU2VmJWY3pMamxYTHdaMGxEc0FUS0E1dml5QmpwMjZHcHc?oc=5",
-   "source": "Offshore Engineer Magazine",
-   "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "Denmark’s new consul general sees offshore wind opportunities in southern Vietnam",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSVNtUWRuc1E5bzU1MnNrQjY1X1dTNURSU2x5NXk1aVhULWFfUTRsVUJKbXhzMWhzLXdHd0RwUkxSdTZuZ2s2UzVadThnUy1uVXFFTU1vbGJRcjUzS2NEYmR1YkVmaG9TU1ZERWRNRUZ1dm9rUGtBUEo3a29RNXowM3hReFRyYUl2YjViQ080NjE0bVA2X1ZlTEVwOVhQM2dDTTNNZklB?oc=5",
-   "source": "Scandasia",
-   "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "Ørsted commissions 920 MW in Taiwan and secures 1.5 GW UK wind project",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR1htSzRjUzJqX0ZyUWhRVEhjLWJUQ2c3QU40am5BLVREY2syc1RBWFNjcjlCMW9STlBMc01DRHFnVFZSeXVnNHhtdzh4a3VvajJWV2YyeFBBcU9KUUN5ZGJ5aHZ5VGFfbEhxRGdBdmRELVhtWVZrQzFzcm5CQnp0d1J6R2Y1M0pxQVRpRFJCcjNzU2E1QV9yMmFOWndLVXhPNWNGMkpmbHpSbUNWV3luWG1EV3ZUa0dneW41c0Jjb0I0YVFGTmc?oc=5",
-   "source": "Enerdata",
-   "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "Japanese engineering outfit joins 2GW Philippines study team",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkthcU93alhWQ29tZnJyWGVSWTlFWmRWVWVTSUpSNjlPUXhqNlNsZGhNMkI5YjVKRnUyb0dJQUxjZG9uMGVNWDUtVFVCMXJ5aEtrSGsxbjZaY3NBMnRoM1hDTXN2NnA4Rm9ya3BwWGRFWFFBT0VGdjhpa0hmMklvSHhSXzlxOWVDbEJBZmxuTFpuYU1uRjdvT0lUM1hRaUk?oc=5",
-   "source": "reNEWS",
-   "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "Philippine Ports Authority begins construction of offshore wind port",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYjdfYXM2a3hqdk9uMGdmNXBQTXlJSXc2SmJEOWR3QjZRTy16WTl4RnpCUUU0cTlFTUMwY1o1eTR0SlNQTEZNYWNBZVdGVFFjTGw1aDU2LV84SDBfcGxfa21sU2Y1U29SY2g1ZGVyR3Q2NkV0UHVQTnVpb3ZfS2V3Nm5WYnZuTWdJYXhSbnVLZm1tTEFJRE9QMTRmVWFNYUg3Y29jbFNwNjcyUWRsYlE?oc=5",
-   "source": "TGS 4C Offshore",
-   "date": "2026-12-21",
-   "img": ""
   }
  ],
  "competitors": [
   {
-   "title": "Ørsted A/S Completes 920 MW Greater Changhua 2b and 4 Offshore Wind Farms in Taiwan, Finishing 1.82 GW Cluster",
+   "title": "Belgium relaunches tender for 735 MW of offshore wind power and seeks to expand its capacity to 5.8 GW",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW4xaHEwQnBXSy1pOUVxcThqSFF4bmFXTjlzQTJlTnlZMTJmWVFPYTgzSVROOWFaWERhSGFYWnBMb0Y2bW5iNlRjMTc5SUYzODNYTWduOHJJVU0xSFBwS1FkVzR2c3BxUHdqeVFSS1djZlluc19IY0N0M3RFSl9lTXBldGxzOGpCdnNBbERTZzJMclowMHp0amJscU41TGJrYlh3d2JCa3dIV25OaFVhRndhLVNuYmkxQXEtak1uSnpsdjE1TmJLR0tLUnhheWxISW9YVXpadC0ta25r?oc=5",
+   "source": "Energía Estratégica",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "Ørsted brings Greater Changhua offshore wind farms to commercial operation",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa29ZbVVlbFZfTmwxTm9rUEtja0M2dGR1dm1FRkE2ZEtrTlVGRnpDUDhlNGFNR19qT25BSlNlX1BtRmtTaFlXNzVfWU5JSUhvczJzX2dFS3BxSTJDVy12c0tCREc5T0pwWEN3SlA3S18yZW4wWE1tSUQydk02S0otZ2FBSzFWVnJkU2g3X0RScGs4VlZweHNhWXVCbUw?oc=5",
+   "source": "DredgeWire",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "First power generated at Hornsea 3, world’s biggest offshore wind farm",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWnJNeXVZM3JUZG1EUTUzQjNEWjNxZXpqV1NpUVJuSE03RUxWNnNQS08yZHB5WnZmaloxdHRvOTB5UFQ0XzRDMDhfTWZ5ZlJKNjlBY29IV0xmeHJ1NXRPb3RpRlN5cFNkVWxuMVlNVVBJa0NzZ1YyeVFHMnA1cGdjN0NnbWc4a0lBT1RrTmJ5TkdRd25ibGRj?oc=5",
    "source": "DredgeWire",
    "date": "2026-12-22",
    "img": ""
@@ -69,6 +83,13 @@ window.NEWS={
    "title": "Secondary steel scope completed at the OranjeWind project",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZk1QNkJGeWk3dlVuUl9EVlFIZXVHakI1U1R6NVVUcDBDb1RtXzZ3SktZYzhuSkp6LW1TRlNKWlJNRHVOTnJWNF80OTFKcWh5bnM1VmdmVXhNQmJYLXdOTUxxY3Vfa1U1aVJnSHBCLU9lN0VacTFVcm00bmpmOWFtMTZnd2I4SVRY?oc=5",
    "source": "DredgeWire",
+   "date": "2026-12-22",
+   "img": ""
+  },
+  {
+   "title": "Baltica 2 Offshore Substations Installed on 1.5 GW Farm",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHRzdEhpT0hwWW82aUlrMkRzYnJkMVJIekhzNGh3TlpFdzVKMDRlRXRldEtwRGZHMkNKeHg1alowUzczV2JRTzRlcnVuYkNLS1hFY3ZHbHpOVlI2V0dqUFV3SmJXdW45VlFZVHppdWxscVYzcDUzNmt3aVJvcl95LWFUOHBuSjFMUzY1MzNVU3lZcjctaUVNdg?oc=5",
+   "source": "Construction Review",
    "date": "2026-12-22",
    "img": ""
   },
@@ -92,39 +113,18 @@ window.NEWS={
    "source": "Offshore Wind",
    "date": "2026-12-18",
    "img": ""
-  },
-  {
-   "title": "RWE, TotalEnergies wrap up OranjeWind foundations",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1l4TmpTMm9FTmczSkdHcVpRdVUtUXNJMUtVWWQwN1ZjaUl6Wm0wbjBPYUROUTlNRGlYX1puUlRBRUdNTWdTV0V1djZ4MWJFLWNxVms1NnhBaUVrTVcyY3FGM2pSRjJGVzF4YWRFQ2ZDNi1JSmN1UTh2NUk0VE5LSndBZEpnU0s2bXQ1MzZPdw?oc=5",
-   "source": "reNEWS",
-   "date": "2026-12-18",
-   "img": ""
-  },
-  {
-   "title": "Skyborn swoops for Orsted stake in 1GW Baltica 3",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHFQaTJRUTZWQlRiMldIelc2UEw2SnBTczl3MzZPSVpGREJ2UnpaUmw1enhsUDVlLVRuczZDSWJoSUNCa1BGMXpPS2F5VGQ1QkN6ZWV6MVIwN05McjFoU2dkbjFMb1hqWm9OcTJNZE9TWXlmWlVSdFJoTGlGa0xpdHQweXRfdE56X0E?oc=5",
-   "source": "reNEWS",
-   "date": "2026-12-18",
-   "img": ""
-  },
-  {
-   "title": "Dutch dredging giant Boskalis plans move to Luxembourg",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSFlFUFhjaHJaSmRkeGhUb3VQQjNYeTk5ZERUOF83NXgzYm51V2ppejRlaHExb1g1aGowUUNvS21POFJxdVlZV2pONGhkN0pBMkJDRnZoQmlkakRWMVpDdGQ0YS0wWHZGYjI4TFp0Wm5JWVZHREpFenpISzdPa3JkcEFLUkFMYVR4eWtJQ0dCcHhWeHRGSGhWZFRkbndXbHYwSVpvU2JRYw?oc=5",
-   "source": "Luxembourg Times",
-   "date": "2026-12-18",
-   "img": ""
   }
  ],
  "cadeler": [
   {
-   "title": "Cadeler secures vessel reservation agreement for Berwick Bank B offshore wind farm",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZzlHVlMwSjY2S2hJM2ZvbFpTMkd3NEFfWlJJZnlFT3JZeHl3OTQwMmllWVk2MHVWTzJZbG1sYmhaaTU4RjMyb3RGcVhIUHlVVlFkU0hHVFBJQW45OXRPSmQweHdjTk8yNFYzdmY2MnpRb2ZPNHByUVloc1NHSWw4SHRBbmdtUUxsRlFscUtZbFZuVmtIQWRZcGg2MWo2YURwM2hsUXZ0LWI3T29TOHlVX01wWDlxR2lxUVVLZE1GUHZxR0RQ?oc=5",
-   "source": "Energy Global",
-   "date": "2026-12-18",
+   "title": "Cadeler plc (CDLR.OL) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ReVJtMFVaUVhBU2ktZTE5blA1WFVsR2EzVmxBcVZFVHdXU3lnNjE0ZU1RcWpDTmdmT3Q1akl6Z25PUlU1TkY0OHFiUU9BbDRVZDc3bkZzRGVnWDhET3NkZXZBYnh1SDd3ZkE?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-21",
    "img": ""
   },
   {
-   "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
+   "title": "Cadeler secures vessel reservation agreement for Berwick Bank B offshore wind farm",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGg4QWpKTHV6c2gzb2ppc2dPTm9oTE9Fd0NrbUdIay03a3lKWm1OQjZNWkdzQndOSUdqclh5Mk9TRUk4cTVLSk1DTjVUSGtJXy02U0ZySHJBUGN1Q3pSNmRSN04zenoyRUNlTG5VbENDd3hnZktPY3lXMHA3djRLYXo5MFMtQ3RtQ2RQSmJHS01Qc3hlclp1ZlFiZ04wdk5yOUdkb05KY3UxM2pWSUNleXV6TQ?oc=5",
    "source": "Offshore Engineer Magazine",
    "date": "2026-12-14",
@@ -138,16 +138,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Vestas sells CIP stake to global investment giant",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzBWdUcyei15SF85cS01VlpJV3BYUC1RN0Q2bFdSZGZfc2FFNG5JNGNDcHlVWThVb2UtbGcxQjRhNTEyOWVYRmxBRG9IbEZ1Tm9RSzRBalQ4bDBpSm16V2g2WGtDaDBBbUZuaUN4eU5tUEhqbklwRnpGemxTX2cycjQzTS0ySk0zSktWdTZUaUFPTWoyUXZTMFRWZ0lUZEE?oc=5",
+   "title": "Denmark boosts price cap and moves deadline for next offshore wind tender",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcURmQXFiaV9hcThLUWhmVVhKUHdEd0N1Y3BXWUJnWWFKNFlvVmlDcDBPeWFfRzZpXzdsNzAxSmFmVElzU1RrcHNUWTBxVjVXWkt3WGl0aGlTZlZzc2hQbExtTl9YN09vZU5CR0F5aXI4OVhna3ZCd2xsTEthQm5LQ1hBb1dnTG1KNHBYLXN5a3ZHa2pfTHNJNWlETk5JeVhXaFkzSFJhbkpFcUV6LVJjeWNpYnlPcFBZeVpXbXFURkk?oc=5",
    "source": "Recharge News",
-   "date": "2026-12-09",
-   "img": ""
-  },
-  {
-   "title": "Cadeler delisting former Danish parent after moving base to UK",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2ZhVXRtQ3VOQlQ1MmE1cHFpNXNleUlYUW1BVmU5Wnp4RWNzYVUtQ2RiSkltREh0amdxd052NEpnSjVGWW13TVdsYkRfYWxFTlB3OFpsWHBkR0hsc3N0VWx6NnRyQTJUaHdGRmNrNVR4SWtXTm0zTnd1dmZVZjIwTXBTVmdMc2Vnemp1THY0Qm1mQ1F4UWtvaEZDVUlfMm95cloxNVh5alJJMjRRTzlnVmdMRQ?oc=5",
-   "source": "TradeWinds News",
    "date": "2026-12-09",
    "img": ""
   },
@@ -171,7 +164,14 @@ window.NEWS={
    "source": "經濟部",
    "date": "2026-12-01",
    "img": ""
+  },
+  {
+   "title": "Cadeler A/S Q3 Earnings Call Highlights",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWThTcnZrMzFveGcwVy1faWNYd3ozWlYxX2VYVUthMFJKU3ZZZy1uZXVyR2hTRG5jRGdaaEV2b3dkcm05aWN3S21ibTItR21zcjlEYkpwdl9Oc3llNlV5Wl9NZ2I0WVdHaUVxNFhHQ0Y0ejBxc0hEaTBJLVdyYWF4OHFKVzB2SS1IVkhmNDcyckZfb3p2SzUtOEJPcWdzbm1fNGc?oc=5",
+   "source": "TradingView",
+   "date": "2026-11-23",
+   "img": ""
   }
  ],
- "updated": "2026-12-22 02:56 UTC"
+ "updated": "2026-12-23 01:51 UTC"
 };
