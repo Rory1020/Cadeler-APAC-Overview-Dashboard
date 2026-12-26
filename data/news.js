@@ -1,6 +1,20 @@
 window.NEWS={
  "industry": [
   {
+   "title": "Can Tho breaks ground on wind power plant with investment of over US$35 million",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQnBGV1M5ZDlfLTk0VWxrekZJZnF6REc5ZzE2a2J3RXZWYkpRODh3bmhOekxUWV9kY2tMVDROY0tYLUJWRVVCTEV1T096ZEd2STZhcVN6bFdqR25CaVZqSVRSQmVYYkJNQVpQTGhBOVhQZk9MUTNfNGtLRGtwVkRwWHJmZm5JQ01fUzhiUlhtV2pzYnpkMnh5ejBrakx1UXJOSmlSUDFtWDRzcnBjb2R1b2VWcm5fVC1Rb25iaA?oc=5",
+   "source": "english.vov.vn",
+   "date": "2026-12-25",
+   "img": ""
+  },
+  {
+   "title": "Local shipbuilder launches wind-powered vessel",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0xqX0xLVTE5dWZuZmhUc1p4Q01DV0VRVVRtbEkzTmtLdUlWZGVFZktjNFJQSU9mMkZfbGt3c1gySS1HWmV6RlhWUjB0UFVsYmQxWVhtNER5ZU5XczZhc0lya056VUJQWUktdFI3ZG1mY2FKbTBLX3N4TFAzMFpPMTN3MGkzTkF4WW9ZM2l2S1Y?oc=5",
+   "source": "Vietnam+ (VietnamPlus)",
+   "date": "2026-12-25",
+   "img": ""
+  },
+  {
    "title": "Taiwan offshore wind capacity forecast to more than quadruple by 2035",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFFHbHVRU3l0WGpCYVFCRkJzM0hXbGhyT29rRGVEWUNiRDdHbnFmdHVuVEwyZkpmei1zbTFsak9tc2J3M0dnZzR3d3dRSGhJOTJ5aUxHcURLUlVubUdScU5vLTM2V0ZOZEV2bHN0UjlWelcxYjR4ZTluOUZERURqcEpPVzdVcmpZVzNubkI4aWFKN3dUal84bm5wbUZTQml3QXFOY2FYcThBOXNSNlB0TkI5MkhSOTRTZDdDaWF3UQ?oc=5",
    "source": "Windtech International",
@@ -29,31 +43,17 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "\"Scrapped, revived... and now development fund quotas\" Offshore Wind Battered by Local Politics",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10a0o1YWN0a3hITmRlVTNRUURpSFNDV1QwcFJHcFFKdFk3R2lMa0ppelFsbjB1eVJEUGZjOVQwcTNXR1h4cUJnbEFQREVjblJmZG8tTWcwQ203LXJGY2s2TDI4YzM?oc=5",
-   "source": "아시아경제",
+   "title": "Envision Energy signs agreement for 84 MW of wind projects in Vietnam",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFBtTjdOcHVCUU12M3l4Sm5EY0Fndl9aajFkU1dhRzVEUm1zRHdoT2lRSmlrcDNTbk5acWlKcEV3Y3RsTndvbGxtalJ4cGcyM0FzVmZDeFZrbWRwTXNOVlZFMTRLXzBjMzVta0lyZHI0Y3JyY09uWklqbHBxdmp5ZkgtWUF1MVBXSXZrM0U1cDJMNHhRc2tBS19vZDZMU2xEY1ZhUExRNFpkZ0Nza0MzazNCazhUdDg3cjFTcy14S3A0X3FVTEhfcTRNcw?oc=5",
+   "source": "Windtech International",
    "date": "2026-12-24",
    "img": ""
   },
   {
-   "title": "Vietnam launches $77 million offshore wind power project in Ca Mau",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDFBRmFWVmV0cHRHSUJRckQzeWF1VlA4bE5KSVpPb2ZNQnF2MjZrN3ZIY3JrS3hGN2lsLWdUV2tUQzEwbkVOQmVPQTVZTUN1Z0dwZ1F4NUZNeDFpaDVaVDQ0ZWFIcnh4U2VLa2JsbW1zQ1gxSWtmQldyUTdUVk10Qld2U3MyWmg2SHA5VEpIei1DcS13VkxqaXZydklmR0kxZThYdUVyV1B2Z2c?oc=5",
-   "source": "Báo VietNamNet",
+   "title": "Brazil boosts offshore wind hopes and seeks export route for surplus green power",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeE1ra3pTNmZPMWRJVnRFQ2FZWHd2UmtQTGp0RnhjRmpxX21TUTY1SlZpMmV2NTNudlBJNy1xMWRURzd4Yi1Ub3pxVl9wcFdGN2ZGVlZMS0NGWjNBbVdKdTdYbmhqWTZwSC03bnBBcnl1R0xHdHZ2V0pMY1NraDZrTG9Cc0JUTnByZ0NwNGNzaGZ0VlkyeHJaMTctZlUwUVF0amgxeUFIWm9LMExNcnU0TkxTOGdKN0lqc1pvX1JmQTRPeDJPRTB2dFk4b0pTQzVDeTNnOUhiV3g?oc=5",
+   "source": "Upstream Online",
    "date": "2026-12-24",
-   "img": ""
-  },
-  {
-   "title": "Wind power patents: China Three Gorges | CCCC | Vestas | Omterra",
-   "url": "https://www.windpowermonthly.com/article/1978220/wind-power-patents-china-three-gorges-cccc-vestas-omterra",
-   "source": "Windpower Monthly",
-   "date": "2026-12-23",
-   "img": ""
-  },
-  {
-   "title": "PetroGreen and Taisei Partner on 2 GW Philippine Offshore Wind Project",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTlsc2sxd3lCWlJ4cnhIMi1GYkpCbzRLXzNhdWpaOGlRY2E2ZlpnOUM1NUpqSEpGdldic3FCbEJUeXo5NHlwc2loaWgtLXFFNkotdU12dHlPcm50Rm5nTU1DcHhUd25halUzRVZ1aEM4eXBqRjJmbXo4aEhHQlRsc2x3MFpJVU1vSFR0TkcwWTdVLXplQmM0cFJjQnZhVXQ4V05UZ2N4RXdSTllndWljdw?oc=5",
-   "source": "TGS 4C Offshore",
-   "date": "2026-12-23",
    "img": ""
   }
  ],
@@ -94,30 +94,44 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Baltica 2 Offshore Substations Installed on 1.5 GW Farm",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHRzdEhpT0hwWW82aUlrMkRzYnJkMVJIekhzNGh3TlpFdzVKMDRlRXRldEtwRGZHMkNKeHg1alowUzczV2JRTzRlcnVuYkNLS1hFY3ZHbHpOVlI2V0dqUFV3SmJXdW45VlFZVHppdWxscVYzcDUzNmt3aVJvcl95LWFUOHBuSjFMUzY1MzNVU3lZcjctaUVNdg?oc=5",
-   "source": "Construction Review",
-   "date": "2026-12-22",
-   "img": ""
-  },
-  {
-   "title": "Secondary steel scope completed at the OranjeWind project",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZk1QNkJGeWk3dlVuUl9EVlFIZXVHakI1U1R6NVVUcDBDb1RtXzZ3SktZYzhuSkp6LW1TRlNKWlJNRHVOTnJWNF80OTFKcWh5bnM1VmdmVXhNQmJYLXdOTUxxY3Vfa1U1aVJnSHBCLU9lN0VacTFVcm00bmpmOWFtMTZnd2I4SVRY?oc=5",
-   "source": "DredgeWire",
-   "date": "2026-12-22",
-   "img": ""
-  },
-  {
    "title": "Japan's TODA joins Pentland floating offshore wind project as Hexicon exits",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1FraldLLUdEakF2bTVxdlY5U0tlWkQwZGhSUmxxeXlUeUlmUDhSdmd4SlptUmRhRUxabWsyVnRqSDE4SGJwc2VabU5HS1lveFNCNGlDeVNUMGM0czlNZEhZVVlwc1N5SWRzdTRnWl9lX3B1NmRScmtnblpMZVNMa3N3QXF6SFFjd1VSWWZpRmVyZ2o2X2ZpQUNlM2lrb1FpM3VOTlg2SQ?oc=5",
    "source": "Offshore Engineer Magazine",
    "date": "2026-12-21",
    "img": ""
+  },
+  {
+   "title": "Repsol makes decisive FPSO move in Mexico",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHoyMlJWUWhkVks2QldSSURFZ1VRU1RsNFp2Qkd0NnV2OTEyajM3alZJT3h6em1tbmowYXRlbTYzdlhXcXJOWWZGWU5lQTZra0ZwSlk5dEVscVFPdEg3QkhKUEdCYzBQVTQ4d2MxbnFMN29fWG03OUN1SFdfOEZGMXBZNXMxUW1TUzdGVXhyRDIySXdYQ3ZtN1ljSnhNY2RfM0lfZg?oc=5",
+   "source": "Upstream Online",
+   "date": "2026-12-21",
+   "img": ""
+  },
+  {
+   "title": "Foundation installation at OranjeWind offshore wind farm completed",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTlVMYzFhU1ZtOV9YbmxKaXpqaEdPaURqcTJ2UndobmhncVdVazNMSkJLSnplV0xZa2hiMDB3aWNLMVdUWDl0YUN2LXdzSlp4WHpLc2JtLTR1U1NoRWxqYzN3RERIY3hEYVhmOWpVcXdEN0szMVBDR3BlTlBXUzNBYjhWZUUxS1VLZFkySjdfOXpPNVpCT1NkdTNNVUF2ZUhOdldPUzhQOG5GYWZqZXk0?oc=5",
+   "source": "Energy Global",
+   "date": "2026-12-18",
+   "img": ""
   }
  ],
  "cadeler": [
   {
-   "title": "Cadeler secures vessel reservation agreement for Berwick Bank B offshore wind farm",
+   "title": "Cadeler A/S N (CA2.HM) Q1 FY2026 earnings call transcript",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmQ2dHVCOFpwWU9IU3NzbjlNdzFwSmZCY2lRN3dqakhoYTVnMUZFMUZqcDl4MTR5dWNLMkUyMTd4blZiSldOemRLV3J2RUpLajZfS0lPXzY4SF9HZmpTRlhYTlBYdkNncnNwUnNrbzViLWJJZ3hIZjNVNkw1UmJtRFNVenZpT29OT1BJU1A3WGxCQQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23",
+   "img": ""
+  },
+  {
+   "title": "Cadeler signs vessel reservation agreement for Berwick Bank B",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2R0OTd2VG1qSEtXdEFaSF9GZjlXRDhFUk8wLVdKdlhRTEpNSGNvUkFkc01URV9Nc1IteWgxNWRNQ0x3a2E2UGk0VDBTdXYwWXZvbm11bWJ5OG9la1BCSVZLdGJ0TFZDQ0ZqVjYzU19GVWZaSnZDUEhBUjRGYWRtZTBqRUc2S2NranJkSlkzQUV3Mng2a0Z0RDJ4ZFRhQ0xScGpVWDlJZHpoc21Eby1STG45XzJBSi1aRHow?oc=5",
+   "source": "Windtech International",
+   "date": "2026-12-21",
+   "img": ""
+  },
+  {
+   "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGg4QWpKTHV6c2gzb2ppc2dPTm9oTE9Fd0NrbUdIay03a3lKWm1OQjZNWkdzQndOSUdqclh5Mk9TRUk4cTVLSk1DTjVUSGtJXy02U0ZySHJBUGN1Q3pSNmRSN04zenoyRUNlTG5VbENDd3hnZktPY3lXMHA3djRLYXo5MFMtQ3RtQ2RQSmJHS01Qc3hlclp1ZlFiZ04wdk5yOUdkb05KY3UxM2pWSUNleXV6TQ?oc=5",
    "source": "Offshore Engineer Magazine",
    "date": "2026-12-14",
@@ -150,14 +164,7 @@ window.NEWS={
    "source": "TGS 4C Offshore",
    "date": "2026-12-02",
    "img": ""
-  },
-  {
-   "title": "21st UK-Taiwan Renewable Energy Conference and 8th UK-Taiwan Energy Dialogue Highlight Cooperation on Energy Security, Offshore Wind and CCUS",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWM1T0pTUHg5LUptbVQwQzV5eHNtdEtLeThaanNLUWpNYXZlLTBGcVhQUDg2MmdOZmpTT0RfRC1xZlI0bzNBRlJpNHVYVHVMNGV2SGp3aWttT0p4bDAyQXRlZVE3M2p3dWgyc0RoNks5azZhQ3dMSnY4ekpNTWNOaDZtb3k3Q01xOVhIbw?oc=5",
-   "source": "經濟部",
-   "date": "2026-12-01",
-   "img": ""
   }
  ],
- "updated": "2026-12-25 01:58 UTC"
+ "updated": "2026-12-26 01:54 UTC"
 };
