@@ -1,6 +1,27 @@
 window.NEWS={
  "industry": [
   {
+   "title": "1-Point Gain in Utilization Cuts Offshore Wind Cost by 9.6 Won",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tEMlR1ZzVHMmxKaThQT2JubmNVODFXMWtxVzZhUVB4NGlSSllfZHludVM2UEcyNjFDSTZHTXZNdU9YcDU2SllrVkxrcTVtOV9XLS1CeHMteXpYRWEzOHh6WjNhN1lsWXNDcUNWdF9CMEZySWNkcXdMV2VkbmlXNUNYLTN1WVR5RHRXVnV2dlY1MklEUlVxdV8tNzBhQmlq?oc=5",
+   "source": "Seoul Economic Daily",
+   "date": "2026-12-26",
+   "img": ""
+  },
+  {
+   "title": "Renewable energy - the driving force behind Ca Mau's marine economy's breakthrough.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUpuSU5VaUVobFpfVzJ1eWtIVV9JaE5peWp5YkRpaVVSSkxIN3Fsb1FDeGVtYVJKbWxGYU13ZmptbXoxTGtMdlJ6U1M1OTZacVFvOVlQZ25NaHpBV2REY25CWUxnTzlfM0dndnM0NWlnYVh2NGE3Z1U5RnlUQWxHcXdfWjc3ZnVaU3RRa2hB?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-26",
+   "img": ""
+  },
+  {
+   "title": "Taiwan businesses race to lock in green electricity",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBONWFxQzlvUDJUQkt0Q1NFenl6NEJpY2JPUVR4endDT1pJbkdrY3pqZjVWSk82Nm5WRjlxWnJfTm9rYUFBOTJ0UDJsRFVoUm9sQkxmbQ?oc=5",
+   "source": "Taiwan News",
+   "date": "2026-12-25",
+   "img": ""
+  },
+  {
    "title": "Can Tho breaks ground on wind power plant with investment of over US$35 million",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQnBGV1M5ZDlfLTk0VWxrekZJZnF6REc5ZzE2a2J3RXZWYkpRODh3bmhOekxUWV9kY2tMVDROY0tYLUJWRVVCTEV1T096ZEd2STZhcVN6bFdqR25CaVZqSVRSQmVYYkJNQVpQTGhBOVhQZk9MUTNfNGtLRGtwVkRwWHJmZm5JQ01fUzhiUlhtV2pzYnpkMnh5ejBrakx1UXJOSmlSUDFtWDRzcnBjb2R1b2VWcm5fVC1Rb25iaA?oc=5",
    "source": "english.vov.vn",
@@ -34,32 +55,18 @@ window.NEWS={
    "source": "Tokyo Brief",
    "date": "2026-12-24",
    "img": ""
-  },
-  {
-   "title": "South Korea opens 300 MW onshore wind auction",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUlNoWEhLcGpFZGh1TFBHN3lRZDNZUlpuczZFd3JGRy0xa2ZfYTFWSllfZ1Rpd2kxSHRyMmhmX0NDNWNjVEozVWdDbFJHZU5LWjVkS21iOEFkMTJjUzRIc3lldTVxbndQa2ZXV1dLWFJna09UdjBhblhsUFNGamdocmhadVpRODZpQ2JNNjBac25vU1l3VTZxdjJ5eXl2eTZmd1dXc2N0UjZ2Tzg?oc=5",
-   "source": "Windtech International",
-   "date": "2026-12-24",
-   "img": ""
-  },
-  {
-   "title": "Envision Energy signs agreement for 84 MW of wind projects in Vietnam",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFBtTjdOcHVCUU12M3l4Sm5EY0Fndl9aajFkU1dhRzVEUm1zRHdoT2lRSmlrcDNTbk5acWlKcEV3Y3RsTndvbGxtalJ4cGcyM0FzVmZDeFZrbWRwTXNOVlZFMTRLXzBjMzVta0lyZHI0Y3JyY09uWklqbHBxdmp5ZkgtWUF1MVBXSXZrM0U1cDJMNHhRc2tBS19vZDZMU2xEY1ZhUExRNFpkZ0Nza0MzazNCazhUdDg3cjFTcy14S3A0X3FVTEhfcTRNcw?oc=5",
-   "source": "Windtech International",
-   "date": "2026-12-24",
-   "img": ""
-  },
-  {
-   "title": "Brazil boosts offshore wind hopes and seeks export route for surplus green power",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeE1ra3pTNmZPMWRJVnRFQ2FZWHd2UmtQTGp0RnhjRmpxX21TUTY1SlZpMmV2NTNudlBJNy1xMWRURzd4Yi1Ub3pxVl9wcFdGN2ZGVlZMS0NGWjNBbVdKdTdYbmhqWTZwSC03bnBBcnl1R0xHdHZ2V0pMY1NraDZrTG9Cc0JUTnByZ0NwNGNzaGZ0VlkyeHJaMTctZlUwUVF0amgxeUFIWm9LMExNcnU0TkxTOGdKN0lqc1pvX1JmQTRPeDJPRTB2dFk4b0pTQzVDeTNnOUhiV3g?oc=5",
-   "source": "Upstream Online",
-   "date": "2026-12-24",
-   "img": ""
   }
  ],
  "competitors": [
   {
-   "title": "Van Oord completes installation work for Baltica 2 offshore wind farm",
+   "title": "Jan De Nul starts operation of newest cable-laying vessel",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmtTRzhucHA2Tm5ZT2dkVElEZGV0MEc5a1A2bXVmUXFzVDN0aUdOeWtWUkR5eVY3NjMwMmhXNHJpSGNURjFDbHc3UjMwcE5DNzAzNURpZXBWMkxSQ1YweXF6ak5zYjVMM2oyS0hOdUNxNnNtMVYtYmp1bnJ1eXZoODVrTlpVWUlzNHJFTDhwUm53Yzd1Q250ZHQ0VC10YWRjQ0UwZ2xCRzJmRDhZ?oc=5",
+   "source": "Shipping Telegraph",
+   "date": "2026-12-24",
+   "img": ""
+  },
+  {
+   "title": "Van Oord Formally Marks Installation Scope Completion at Baltica 2 Offshore Wind Farm",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmZxMUNNWHpPcEpUTG5iOGhONmpnU3gzQWExRHRtR3RPTDUzSTc0d1BXSDRVZWdIQnJpWl93OXlwMkFveXphTmV6S0lyZVhVNlBxdFFqV25rYUZYNEpzWmlMV3Zfb0ZDdktQa2J2SzUzSnhoLWtLOGNma2FDazdYRmdnMlBPTl9FVVRUU191eUN3RHlzMlBaeGE5U1VUVVU3ZHZfc3ZCanVUVHpyUE1zLTlkc1J5NU13TU9YM1dfUEYxeGlUTnN3ZWhSWQ?oc=5",
    "source": "Windtech International",
    "date": "2026-12-23",
@@ -69,6 +76,13 @@ window.NEWS={
    "title": "WFW advises PGE on acquisition and resale of stake in Polish Baltica 3 offshore wind farm",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdIX25JeG4yWGlGUmptWHZqc1ZyQ2F5cE9SYk1pVGk2LU80YlIxZ0ZmbGl6WnRwaVNxQmVJN2lYeHdweFNLei1DWjlZbV9IMjJ6TWhZWG5DczAwVnRVU2lSZDBiOEQydFJUS0k5WDlBcDZSTE81dm5TcjZUMElqUFh0X29lcXEwbmt4cGRMUDNzWExjaTRBUU9XMTh0c252cThvRXBxVXhHa0FwdEoteFZmTlpRS1daWVJUeTB2aE5qU2pQRmhKaTUzTnF4dw?oc=5",
    "source": "Energy Global",
+   "date": "2026-12-23",
+   "img": ""
+  },
+  {
+   "title": "First Monopiles for Norfolk Vanguard West Offshore Wind Farm Completed",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTUtOHVaczFYMV9teGp3LUczMm16d2ZWdUgwaGE4Z2pnWXZlNzA4OHdpRE1aZEtseVVMV0hxRElSWXA1bUxZdnR6bGFsYkhtLW05TWVGaXZLTDhLNXZlWjZicGRxRUEyOTRxay16M3JnZjQzX1JmYjRIZ2RrLUtIVURhT1BLaG1Ka1EyRVZ2MjlSQ29pN0llQzM2a25uUkVGM09aV1RfdXV6ZzFjRm9n?oc=5",
+   "source": "Offshore Wind",
    "date": "2026-12-23",
    "img": ""
   },
@@ -94,30 +108,16 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Japan's TODA joins Pentland floating offshore wind project as Hexicon exits",
+   "title": "Japanese Company Joins Pentland Floating Wind Project as Hexicon Sells Remaining Stake to CIP",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1FraldLLUdEakF2bTVxdlY5U0tlWkQwZGhSUmxxeXlUeUlmUDhSdmd4SlptUmRhRUxabWsyVnRqSDE4SGJwc2VabU5HS1lveFNCNGlDeVNUMGM0czlNZEhZVVlwc1N5SWRzdTRnWl9lX3B1NmRScmtnblpMZVNMa3N3QXF6SFFjd1VSWWZpRmVyZ2o2X2ZpQUNlM2lrb1FpM3VOTlg2SQ?oc=5",
    "source": "Offshore Engineer Magazine",
    "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "Repsol makes decisive FPSO move in Mexico",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHoyMlJWUWhkVks2QldSSURFZ1VRU1RsNFp2Qkd0NnV2OTEyajM3alZJT3h6em1tbmowYXRlbTYzdlhXcXJOWWZGWU5lQTZra0ZwSlk5dEVscVFPdEg3QkhKUEdCYzBQVTQ4d2MxbnFMN29fWG03OUN1SFdfOEZGMXBZNXMxUW1TUzdGVXhyRDIySXdYQ3ZtN1ljSnhNY2RfM0lfZg?oc=5",
-   "source": "Upstream Online",
-   "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "Foundation installation at OranjeWind offshore wind farm completed",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTlVMYzFhU1ZtOV9YbmxKaXpqaEdPaURqcTJ2UndobmhncVdVazNMSkJLSnplV0xZa2hiMDB3aWNLMVdUWDl0YUN2LXdzSlp4WHpLc2JtLTR1U1NoRWxqYzN3RERIY3hEYVhmOWpVcXdEN0szMVBDR3BlTlBXUzNBYjhWZUUxS1VLZFkySjdfOXpPNVpCT1NkdTNNVUF2ZUhOdldPUzhQOG5GYWZqZXk0?oc=5",
-   "source": "Energy Global",
-   "date": "2026-12-18",
    "img": ""
   }
  ],
  "cadeler": [
   {
-   "title": "Cadeler A/S N (CA2.HM) Q1 FY2026 earnings call transcript",
+   "title": "Deme Group NV (DEMEB.XD) H1 FY2026 earnings call transcript",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmQ2dHVCOFpwWU9IU3NzbjlNdzFwSmZCY2lRN3dqakhoYTVnMUZFMUZqcDl4MTR5dWNLMkUyMTd4blZiSldOemRLV3J2RUpLajZfS0lPXzY4SF9HZmpTRlhYTlBYdkNncnNwUnNrbzViLWJJZ3hIZjNVNkw1UmJtRFNVenZpT29OT1BJU1A3WGxCQQ?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-23",
@@ -125,9 +125,16 @@ window.NEWS={
   },
   {
    "title": "Cadeler signs vessel reservation agreement for Berwick Bank B",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2R0OTd2VG1qSEtXdEFaSF9GZjlXRDhFUk8wLVdKdlhRTEpNSGNvUkFkc01URV9Nc1IteWgxNWRNQ0x3a2E2UGk0VDBTdXYwWXZvbm11bWJ5OG9la1BCSVZLdGJ0TFZDQ0ZqVjYzU19GVWZaSnZDUEhBUjRGYWRtZTBqRUc2S2NranJkSlkzQUV3Mng2a0Z0RDJ4ZFRhQ0xScGpVWDlJZHpoc21Eby1STG45XzJBSi1aRHow?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0FTTVA2UG9QVUVkckMwYWtabURVM0ZXNUJiX0Fqc1ZBbnRWTzdDRktvUzdzd2JHeEE2NmJxODNxSHZ0NjhkZVlQOWtjc2tUM0h1b3NzTFhPQjV1MWpkRVJScEFxamhERHhNaGRHanJPOE94VlBFV2NLMnNUYmczZ3RCNklld1lSel93dkNKdkROOEZMcG9HMTl2UkJkT3d3dlFHQUtsaWZMTUF4b05iaGpnd3pqX3BXcUtFaEpXQzY?oc=5",
    "source": "Windtech International",
    "date": "2026-12-21",
+   "img": ""
+  },
+  {
+   "title": "Introducing Nexera, Apical and Moeve’s Sustainable Aviation Fuel Joint Venture",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlU1a0VxLW5HZi1mZnkyODVnc2pFSXhNcUZRaHl6ZWp0SkJua0R2MHc1QzcwRVJnNDFvUjBrREJiRG02Q2d3N2RDOXU4ZkNiZHU2WUk2Q1lZTjVWanl6WTRlT1lSNTl3VC0xaWVHc0NSTzlIbjYxcHVYQ3pGNTdQNW1oYW52aTlKOTV4dzhpY2twa2hXYndWNVRnSDNOQ2gyV1JUUmRqa2NaOGVWOEE?oc=5",
+   "source": "RGE (Royal Golden Eagle) Group",
+   "date": "2026-12-15",
    "img": ""
   },
   {
@@ -166,5 +173,5 @@ window.NEWS={
    "img": ""
   }
  ],
- "updated": "2026-12-26 01:54 UTC"
+ "updated": "2026-12-27 01:05 UTC"
 };
