@@ -1,9 +1,23 @@
 window.NEWS={
  "industry": [
   {
+   "title": "Offshore wind needs legal framework, sustainable profit to lure international capital",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1liWDBRd2xDUzhoT0x5SE1jNE5KQ0Jua3hpVG83aUtBN2FyMGY2U0lXc2lBYW1nTURLSlljYWQ3VS1zcGhKak85R0syMGdqUnlIa1NnaGtObm9UYTJBcDdUc0kzdnYxdmJRVUFGcWJWU2xNYjN4QkhjWTNCZzE4Z0RsQlZjSFk3OUlBNmtWbElnOTdvVVNWNU5sSmh6S2RKcWlMS01OVmUzaUxva1VLU3B3QzdxYktxeTV5WGJtUmtwRE0?oc=5",
+   "source": "Vietnam+ (VietnamPlus)",
+   "date": "2026-12-27",
+   "img": ""
+  },
+  {
    "title": "1-Point Gain in Utilization Cuts Offshore Wind Cost by 9.6 Won",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tEMlR1ZzVHMmxKaThQT2JubmNVODFXMWtxVzZhUVB4NGlSSllfZHludVM2UEcyNjFDSTZHTXZNdU9YcDU2SllrVkxrcTVtOV9XLS1CeHMteXpYRWEzOHh6WjNhN1lsWXNDcUNWdF9CMEZySWNkcXdMV2VkbmlXNUNYLTN1WVR5RHRXVnV2dlY1MklEUlVxdV8tNzBhQmlq?oc=5",
    "source": "Seoul Economic Daily",
+   "date": "2026-12-26",
+   "img": ""
+  },
+  {
+   "title": "China’s Mingyang eyes offshore wind investments in PH",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVFXeV9KS2Vrb3RoT3FKTVQ0YWZRcGE4bnJ3OHltQkIxQkU5LV9XUlc2dDJsb1pZd25lZEFQcEdtaVlKNmFxSnBDX2JNcHRjdzZuM1l3aVhoUG0xMjE3WDgtV19aemhZOGNhZWx1V19hSEs0TVdTdlIxd2czcmNQZHdscVZjREJJVUZUQ1psaTU?oc=5",
+   "source": "Manila Standard",
    "date": "2026-12-26",
    "img": ""
   },
@@ -15,16 +29,23 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Taiwan businesses race to lock in green electricity",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBONWFxQzlvUDJUQkt0Q1NFenl6NEJpY2JPUVR4endDT1pJbkdrY3pqZjVWSk82Nm5WRjlxWnJfTm9rYUFBOTJ0UDJsRFVoUm9sQkxmbQ?oc=5",
-   "source": "Taiwan News",
+   "title": "TenneT Launches EUR 234 Million Tender for Offshore Cable Repair in German North Sea",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDVoN2IzZkNfTnVVT1ZsNG12eU9HVkxFX204ZWVVRVlwcXFtMnRjNFpaVk1vYnlMTklVSE1rMGItSlZKbS1FV2dIb2xVZnI5b1dVcWFFZVFrYU9wZE1JNlhhN3BWa1h3WWRXSE1WRGo2SXNDakl5QnVJMS0zd2dPMVRPWTBrV09YTXFTMUR0Q2tqbExJNFdpM3lnOWVMNjBFNXlJNlZIUHlodlpwT1RLZ1JuV3RuamNnUjYtdlNQa2ZjUQ?oc=5",
+   "source": "Offshore Wind",
    "date": "2026-12-25",
    "img": ""
   },
   {
-   "title": "Can Tho breaks ground on wind power plant with investment of over US$35 million",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQnBGV1M5ZDlfLTk0VWxrekZJZnF6REc5ZzE2a2J3RXZWYkpRODh3bmhOekxUWV9kY2tMVDROY0tYLUJWRVVCTEV1T096ZEd2STZhcVN6bFdqR25CaVZqSVRSQmVYYkJNQVpQTGhBOVhQZk9MUTNfNGtLRGtwVkRwWHJmZm5JQ01fUzhiUlhtV2pzYnpkMnh5ejBrakx1UXJOSmlSUDFtWDRzcnBjb2R1b2VWcm5fVC1Rb25iaA?oc=5",
-   "source": "english.vov.vn",
+   "title": "[Heavy Industry ON] Permits Equal 32 Nuclear Plants, but Only 1% Is Operating... Why Is Offshore Wind So Slow?",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56LXpjcUlHUWlvVWJHME1xRGIxSUZWaXRiaktTWS1nOERacURSQ1lFcUNWWURCbDFpMDFoLTUyU1E5cXJwN1dVVE90NHluSlNkQUVHbGRJazM1c0RXa2JQSlBXMXc?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-25",
+   "img": ""
+  },
+  {
+   "title": "Taiwan businesses race to lock in green electricity",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBONWFxQzlvUDJUQkt0Q1NFenl6NEJpY2JPUVR4endDT1pJbkdrY3pqZjVWSk82Nm5WRjlxWnJfTm9rYUFBOTJ0UDJsRFVoUm9sQkxmbQ?oc=5",
+   "source": "Taiwan News",
    "date": "2026-12-25",
    "img": ""
   },
@@ -33,27 +54,6 @@ window.NEWS={
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0xqX0xLVTE5dWZuZmhUc1p4Q01DV0VRVVRtbEkzTmtLdUlWZGVFZktjNFJQSU9mMkZfbGt3c1gySS1HWmV6RlhWUjB0UFVsYmQxWVhtNER5ZU5XczZhc0lya056VUJQWUktdFI3ZG1mY2FKbTBLX3N4TFAzMFpPMTN3MGkzTkF4WW9ZM2l2S1Y?oc=5",
    "source": "Vietnam+ (VietnamPlus)",
    "date": "2026-12-25",
-   "img": ""
-  },
-  {
-   "title": "Taiwan offshore wind capacity forecast to more than quadruple by 2035",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFFHbHVRU3l0WGpCYVFCRkJzM0hXbGhyT29rRGVEWUNiRDdHbnFmdHVuVEwyZkpmei1zbTFsak9tc2J3M0dnZzR3d3dRSGhJOTJ5aUxHcURLUlVubUdScU5vLTM2V0ZOZEV2bHN0UjlWelcxYjR4ZTluOUZERURqcEpPVzdVcmpZVzNubkI4aWFKN3dUal84bm5wbUZTQml3QXFOY2FYcThBOXNSNlB0TkI5MkhSOTRTZDdDaWF3UQ?oc=5",
-   "source": "Windtech International",
-   "date": "2026-12-24",
-   "img": ""
-  },
-  {
-   "title": "Japan’s Nissui Merges Marine Capabilities to Target Offshore Wind Projects",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXRIUWkyRFl5dUc2cVB4RWNEYktKYjhHTnk4MW13cFk1T2g4Vm05RG14Y0JhbERlVTZfaTFocEJ1bEgzWjZUd0lxUWtadFhkNnNjMDl4ZjF1dXFQRWdmdlZfd3pVcVZ5cEFjRm1fc0tObWY5amlKZnRUY19IaVFtRmhGbHpzNmh2ZjlMLVBVQm13QXNSNlRqS1otWGlWVUwtMEtnOHlJQVNsM1JRODRYWTBfTQ?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-12-24",
-   "img": ""
-  },
-  {
-   "title": "Japan's offshore wind draft swaps a depth guide for a cost check",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTGxUMXJnc3VNZDhiWS1ybS15TkF0OXNTVVlWaVdhZ2llWHZsRnhxS0s1RFp0YzB3aVVwakEzU1l1QUZSeWo3STBMTGxrTUhWTlJIV3B6Mk51alUxbUo4eXFjY0I0QUhBdVczM2RicE5ITnQtWGJGU2F6enNINGJfczUzamxnUQ?oc=5",
-   "source": "Tokyo Brief",
-   "date": "2026-12-24",
    "img": ""
   }
  ],
@@ -67,8 +67,8 @@ window.NEWS={
   },
   {
    "title": "Van Oord Formally Marks Installation Scope Completion at Baltica 2 Offshore Wind Farm",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmZxMUNNWHpPcEpUTG5iOGhONmpnU3gzQWExRHRtR3RPTDUzSTc0d1BXSDRVZWdIQnJpWl93OXlwMkFveXphTmV6S0lyZVhVNlBxdFFqV25rYUZYNEpzWmlMV3Zfb0ZDdktQa2J2SzUzSnhoLWtLOGNma2FDazdYRmdnMlBPTl9FVVRUU191eUN3RHlzMlBaeGE5U1VUVVU3ZHZfc3ZCanVUVHpyUE1zLTlkc1J5NU13TU9YM1dfUEYxeGlUTnN3ZWhSWQ?oc=5",
-   "source": "Windtech International",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeU1qLXNjRTFVb0YtRm05bzV5dkZSOENPMVNXaGpVOS1QUGF4aWlRR3BIc3R5TzZ3TzdfcFMwaVJwWEd5Q0NlX053azhGNXNPZXJ1QmhwTE41X3BkRVAxU0IwVmgtMm5lb1dBQlY4bUtGMFZxY2JuSnQ3bkQ2LXNSWXZiWk9Hb09hQng0S0lDRm9jRGp5aU1ZakFHbWNjN1RVU2NYYTE1RQ?oc=5",
+   "source": "Offshore Engineer Magazine",
    "date": "2026-12-23",
    "img": ""
   },
@@ -76,13 +76,6 @@ window.NEWS={
    "title": "WFW advises PGE on acquisition and resale of stake in Polish Baltica 3 offshore wind farm",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdIX25JeG4yWGlGUmptWHZqc1ZyQ2F5cE9SYk1pVGk2LU80YlIxZ0ZmbGl6WnRwaVNxQmVJN2lYeHdweFNLei1DWjlZbV9IMjJ6TWhZWG5DczAwVnRVU2lSZDBiOEQydFJUS0k5WDlBcDZSTE81dm5TcjZUMElqUFh0X29lcXEwbmt4cGRMUDNzWExjaTRBUU9XMTh0c252cThvRXBxVXhHa0FwdEoteFZmTlpRS1daWVJUeTB2aE5qU2pQRmhKaTUzTnF4dw?oc=5",
    "source": "Energy Global",
-   "date": "2026-12-23",
-   "img": ""
-  },
-  {
-   "title": "First Monopiles for Norfolk Vanguard West Offshore Wind Farm Completed",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTUtOHVaczFYMV9teGp3LUczMm16d2ZWdUgwaGE4Z2pnWXZlNzA4OHdpRE1aZEtseVVMV0hxRElSWXA1bUxZdnR6bGFsYkhtLW05TWVGaXZLTDhLNXZlWjZicGRxRUEyOTRxay16M3JnZjQzX1JmYjRIZ2RrLUtIVURhT1BLaG1Ka1EyRVZ2MjlSQ29pN0llQzM2a25uUkVGM09aV1RfdXV6ZzFjRm9n?oc=5",
-   "source": "Offshore Wind",
    "date": "2026-12-23",
    "img": ""
   },
@@ -95,23 +88,30 @@ window.NEWS={
   },
   {
    "title": "Belgium relaunches tender for 735 MW of offshore wind power and seeks to expand its capacity to 5.8 GW",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW4xaHEwQnBXSy1pOUVxcThqSFF4bmFXTjlzQTJlTnlZMTJmWVFPYTgzSVROOWFaWERhSGFYWnBMb0Y2bW5iNlRjMTc5SUYzODNYTWduOHJJVU0xSFBwS1FkVzR2c3BxUHdqeVFSS1djZlluc19IY0N0M3RFSl9lTXBldGxzOGpCdnNBbERTZzJMclowMHp0amJscU41TGJrYlh3d2JCa3dIV25OaFVhRndhLVNuYmkxQXEtak1uSnpsdjE1TmJLR0tLUnhheWxISW9YVXpadC0ta25r?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbFpLNFpaczVxbFlVVF9XRHdsUEJqQkl0cGF3Q0p2U3RQTHJVRlZUc05reHZlVURBWm1iYTFrOVkzNndZT0R3ckpRZFBhcTUyOFdMUkI5STZfS043cXF2RXlzNGhTLUNvMWtjcnJuWmw0T0NlU1pKeGdpWERmUk5Rd19ZcGhibFdST2ZaQjRnUjdvM0FqUWNmTkUzejFCZjFTd3l2V1hXalM2bFFrMGVYSmJRbzAwanRhdkVmUjdleTY5STdxSTAyNHQ1ZUVwMXFFQnNTQm1CVUVVRl9xZVFKNjU3Y2IxN0JjcDN1ZmR6OGQ4RUg4WEE?oc=5",
    "source": "Energía Estratégica",
    "date": "2026-12-22",
    "img": ""
   },
   {
-   "title": "Greater Changhua 2b and 4 offshore wind farms enter commercial operation",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa29ZbVVlbFZfTmwxTm9rUEtja0M2dGR1dm1FRkE2ZEtrTlVGRnpDUDhlNGFNR19qT25BSlNlX1BtRmtTaFlXNzVfWU5JSUhvczJzX2dFS3BxSTJDVy12c0tCREc5T0pwWEN3SlA3S18yZW4wWE1tSUQydk02S0otZ2FBSzFWVnJkU2g3X0RScGs4VlZweHNhWXVCbUw?oc=5",
-   "source": "DredgeWire",
-   "date": "2026-12-22",
+   "title": "All Four Offshore Substations In Place at Poland’s 1.5 GW Baltica 2",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFhhd3VVUVhlWXZUa0JmUm42UjFlZ3RZZ09hckRuc1Q0SmFTM25Ga19lenN0aVZQc0tLejQwaV9oSlJyNW9jcGJZelZ0aVJ6dU5wNDhuYnlmQ29RaWQ1QU5zZU1ueUNlT0JoV01CdnhXeHlQVjQ3aFNaa1VTM2k5Mlk1Y2w0SlN5d3NGNjl2RDNKVERkejBybFdyYnNlLWFGdnFlTTBzNzQ?oc=5",
+   "source": "Offshore Wind",
+   "date": "2026-12-21",
    "img": ""
   },
   {
-   "title": "Japanese Company Joins Pentland Floating Wind Project as Hexicon Sells Remaining Stake to CIP",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1FraldLLUdEakF2bTVxdlY5U0tlWkQwZGhSUmxxeXlUeUlmUDhSdmd4SlptUmRhRUxabWsyVnRqSDE4SGJwc2VabU5HS1lveFNCNGlDeVNUMGM0czlNZEhZVVlwc1N5SWRzdTRnWl9lX3B1NmRScmtnblpMZVNMa3N3QXF6SFFjd1VSWWZpRmVyZ2o2X2ZpQUNlM2lrb1FpM3VOTlg2SQ?oc=5",
-   "source": "Offshore Engineer Magazine",
+   "title": "Vard Lays Keel for Second UPO Commissioning Service Operation Vessel",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTQzazdpajVKTW5GRVlROURTNERCakxXR3dINXVxNDBrMFdGWW1HV25heW5kdGZEX2RzR0RKSlpHZEFsbl9VZF95MXB0ZTQ4RnZHaGRFZ1ZRZGdvYWR6MzRMRnNfVDkydzQtQzdDYjBBb1JuY2VLUkt2ZVNIU1FSR2IwcGx6MWRNQ1M2MjVqVWJjUWF4WFZVWW9kX19tazFwMkYyUkFEMV9kU1Q2?oc=5",
+   "source": "Offshore Wind",
    "date": "2026-12-21",
+   "img": ""
+  },
+  {
+   "title": "Greater Changhua 2b and 4 offshore wind farms enter commercial operation",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDFjTFJ4S2xtQ1JjYW5wajFXdk1WcDNrWG1rY2NqMkpMclBPdnk1TWVRQlJzbks2eUUwUXJyOTQyampYeGRTWlc3dTQzcGVDUWFoQjlZRVJNbVBfNXdoNUZiSU5HU2hXeklQTzU1NTA2eUIwZFpSM1BtMUxlbzVQdnp5ekZsbjVKM3ZKbEcwM1dFOUY1c0hCc0JkMm53eHhvbVhkS1hpcEZFU3NQT3ppZ1ltRWFxdUhOejRpcGFwRkN3eXE2ZWtBS0F4aFczVmc?oc=5",
+   "source": "Windtech International",
+   "date": "2026-12-18",
    "img": ""
   }
  ],
@@ -131,24 +131,10 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Introducing Nexera, Apical and Moeve’s Sustainable Aviation Fuel Joint Venture",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlU1a0VxLW5HZi1mZnkyODVnc2pFSXhNcUZRaHl6ZWp0SkJua0R2MHc1QzcwRVJnNDFvUjBrREJiRG02Q2d3N2RDOXU4ZkNiZHU2WUk2Q1lZTjVWanl6WTRlT1lSNTl3VC0xaWVHc0NSTzlIbjYxcHVYQ3pGNTdQNW1oYW52aTlKOTV4dzhpY2twa2hXYndWNVRnSDNOQ2gyV1JUUmRqa2NaOGVWOEE?oc=5",
-   "source": "RGE (Royal Golden Eagle) Group",
-   "date": "2026-12-15",
-   "img": ""
-  },
-  {
    "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGg4QWpKTHV6c2gzb2ppc2dPTm9oTE9Fd0NrbUdIay03a3lKWm1OQjZNWkdzQndOSUdqclh5Mk9TRUk4cTVLSk1DTjVUSGtJXy02U0ZySHJBUGN1Q3pSNmRSN04zenoyRUNlTG5VbENDd3hnZktPY3lXMHA3djRLYXo5MFMtQ3RtQ2RQSmJHS01Qc3hlclp1ZlFiZ04wdk5yOUdkb05KY3UxM2pWSUNleXV6TQ?oc=5",
    "source": "Offshore Engineer Magazine",
    "date": "2026-12-14",
-   "img": ""
-  },
-  {
-   "title": "NextEra tops first Recharge Index of the wind industry’s biggest players",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjlTNVlxV1hxS3ZzdDE5Q0J6X2JiNnQyVlNtZXU0OHVGX1I4LVFwYVc4c3VXM1dGZExSNmRVSXBPYTJDRmg1MGNHcDc4aTV6UGdaN1lyWFV3bDFHR1J5dVNNODdQaWtQV0hPdmF5UFI3R3AtSXBycGoxQ0NYN3BqY2o5TUFQbmRSMWtfVlVrM1g4NVc4SFBrRkp1RHUyOG8tcW50a1FUd2lhR2xGNUh4Ym5ZV215LTd1Y0ZIQUFfWQ?oc=5",
-   "source": "Recharge News",
-   "date": "2026-12-13",
    "img": ""
   },
   {
@@ -173,5 +159,5 @@ window.NEWS={
    "img": ""
   }
  ],
- "updated": "2026-12-27 01:05 UTC"
+ "updated": "2026-12-28 01:48 UTC"
 };
