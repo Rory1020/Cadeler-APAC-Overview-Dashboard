@@ -1,59 +1,59 @@
 window.NEWS={
  "industry": [
   {
-   "title": "Offshore wind needs legal framework, sustainable profit to lure international capital",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1liWDBRd2xDUzhoT0x5SE1jNE5KQ0Jua3hpVG83aUtBN2FyMGY2U0lXc2lBYW1nTURLSlljYWQ3VS1zcGhKak85R0syMGdqUnlIa1NnaGtObm9UYTJBcDdUc0kzdnYxdmJRVUFGcWJWU2xNYjN4QkhjWTNCZzE4Z0RsQlZjSFk3OUlBNmtWbElnOTdvVVNWNU5sSmh6S2RKcWlMS01OVmUzaUxva1VLU3B3QzdxYktxeTV5WGJtUmtwRE0?oc=5",
-   "source": "Vietnam+ (VietnamPlus)",
-   "date": "2026-12-27",
-   "img": ""
-  },
-  {
-   "title": "1-Point Gain in Utilization Cuts Offshore Wind Cost by 9.6 Won",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tEMlR1ZzVHMmxKaThQT2JubmNVODFXMWtxVzZhUVB4NGlSSllfZHludVM2UEcyNjFDSTZHTXZNdU9YcDU2SllrVkxrcTVtOV9XLS1CeHMteXpYRWEzOHh6WjNhN1lsWXNDcUNWdF9CMEZySWNkcXdMV2VkbmlXNUNYLTN1WVR5RHRXVnV2dlY1MklEUlVxdV8tNzBhQmlq?oc=5",
-   "source": "Seoul Economic Daily",
-   "date": "2026-12-26",
-   "img": ""
-  },
-  {
-   "title": "China’s Mingyang eyes offshore wind investments in PH",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVFXeV9KS2Vrb3RoT3FKTVQ0YWZRcGE4bnJ3OHltQkIxQkU5LV9XUlc2dDJsb1pZd25lZEFQcEdtaVlKNmFxSnBDX2JNcHRjdzZuM1l3aVhoUG0xMjE3WDgtV19aemhZOGNhZWx1V19hSEs0TVdTdlIxd2czcmNQZHdscVZjREJJVUZUQ1psaTU?oc=5",
-   "source": "Manila Standard",
-   "date": "2026-12-26",
-   "img": ""
-  },
-  {
-   "title": "Renewable energy - the driving force behind Ca Mau's marine economy's breakthrough.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUpuSU5VaUVobFpfVzJ1eWtIVV9JaE5peWp5YkRpaVVSSkxIN3Fsb1FDeGVtYVJKbWxGYU13ZmptbXoxTGtMdlJ6U1M1OTZacVFvOVlQZ25NaHpBV2REY25CWUxnTzlfM0dndnM0NWlnYVh2NGE3Z1U5RnlUQWxHcXdfWjc3ZnVaU3RRa2hB?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-26",
-   "img": ""
-  },
-  {
-   "title": "TenneT Launches EUR 234 Million Tender for Offshore Cable Repair in German North Sea",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDVoN2IzZkNfTnVVT1ZsNG12eU9HVkxFX204ZWVVRVlwcXFtMnRjNFpaVk1vYnlMTklVSE1rMGItSlZKbS1FV2dIb2xVZnI5b1dVcWFFZVFrYU9wZE1JNlhhN3BWa1h3WWRXSE1WRGo2SXNDakl5QnVJMS0zd2dPMVRPWTBrV09YTXFTMUR0Q2tqbExJNFdpM3lnOWVMNjBFNXlJNlZIUHlodlpwT1RLZ1JuV3RuamNnUjYtdlNQa2ZjUQ?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-12-25",
-   "img": ""
-  },
-  {
-   "title": "[Heavy Industry ON] Permits Equal 32 Nuclear Plants, but Only 1% Is Operating... Why Is Offshore Wind So Slow?",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56LXpjcUlHUWlvVWJHME1xRGIxSUZWaXRiaktTWS1nOERacURSQ1lFcUNWWURCbDFpMDFoLTUyU1E5cXJwN1dVVE90NHluSlNkQUVHbGRJazM1c0RXa2JQSlBXMXc?oc=5",
+   "title": "Renewable Energy Price Caps and Preferred Prices to Be Reworked... Cost Assessment Task Force Launched",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41RHJNYm5kbnRLal9ZWHVxdDNtNDl6Y1hQeHFSOWpiUS1pVmpiaWRQNjJYbU9ydFdETVhycHphU3NOU2VEM01aOFI0NHI4ZE90M00wUkFCRlZBUGViM1VIQWJqbWRucjZsekMzaERmbjNabWtQVllSMQ?oc=5",
    "source": "아시아경제",
-   "date": "2026-12-25",
+   "date": "2026-12-29",
    "img": ""
   },
   {
-   "title": "Taiwan businesses race to lock in green electricity",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBONWFxQzlvUDJUQkt0Q1NFenl6NEJpY2JPUVR4endDT1pJbkdrY3pqZjVWSk82Nm5WRjlxWnJfTm9rYUFBOTJ0UDJsRFVoUm9sQkxmbQ?oc=5",
-   "source": "Taiwan News",
-   "date": "2026-12-25",
+   "title": "Ca Mau shares the aspiration of becoming a \"strong maritime nation\" - Part 2: Awakening \"clean energy resources\" and the maritime economy.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRDNNeG9GaHVsYWlsRW5IR3JsWUtZN2ZFR1BTYmVlcVl5NFp6WWRtVTFuS2dRWkF0b1pVVklUM2NrTlNXVFJRWTU1bVlDVXJfMUo1RDdLdFBlNC1TRFQwWHV1ejA0X1ZKaS16cFFyNkQwSzJMMUdyakwyX1dmZ0NsUlhzNVlSY040T29hUW9PQkdvZ09KZFF2TVVrUlBMZFJPSkFqVVkxUm02ZUM2VmNCSk9Ya1Bqdld1V05HTVBR?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-29",
    "img": ""
   },
   {
-   "title": "Local shipbuilder launches wind-powered vessel",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0xqX0xLVTE5dWZuZmhUc1p4Q01DV0VRVVRtbEkzTmtLdUlWZGVFZktjNFJQSU9mMkZfbGt3c1gySS1HWmV6RlhWUjB0UFVsYmQxWVhtNER5ZU5XczZhc0lya056VUJQWUktdFI3ZG1mY2FKbTBLX3N4TFAzMFpPMTN3MGkzTkF4WW9ZM2l2S1Y?oc=5",
-   "source": "Vietnam+ (VietnamPlus)",
-   "date": "2026-12-25",
+   "title": "Ørsted’s sustainability edge helped secure Taiwan offshore wind tender",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fX0lwNjRVSHNBTHRWdUlWejB4RnlxQUVvTnZjb3hENGJqdFBsWUJ4bTBaVjkxN1hzRHQwQVRWV2FCUVFPa19lYXc0azFKWDE3MGlVaHhrel84RnV2U2hUX0xtRi1XOThSRU9r?oc=5",
+   "source": "EnergyWatch",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Seabird protections factor in Scotland's floating wind farm consent",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHRxR2ZpSG1ESzIzRGdrVXJaMlFiUEk0dXVVcUl5MnRDWUxIR19lT0lKS21fd3NnTW9JdDZ4aHg0b2pvS0FHNi13OXplYWd1aEZVU3JpUl9pQ0RPbjgxdzBKR3h3SjY2XzV6dkpjSmJkQ3lfcUZqaUxDUDZrbkJ2ZE9fanM5ZmRLamEtSFcwRzUzRmplZHdTNEFJbzIxZEsyb2ZDUWwtQmN3dw?oc=5",
+   "source": "Oceanographic Magazine",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Along America's hurricane coast, billions in offshore wind turbines are rising from the sea before science can say whether they will survive the next major storm",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcGxEMXdTY1pTVmY2UFdSTDMwT3p5NTRVd242Z3RtaWozVkpRUTFrU20xZ0JhRzlzTzF2QzA5ellIQ2RCRzUxY2Rxd1FuWS1hbVliM0UwQnVVVEk4TlB4RWZRekV1RERURktKeVRXdzlHVXQy?oc=5",
+   "source": "Energies Media",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Ørsted Exits 1,045 MW Baltica 3 Wind Project",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00WlR3Z09iQzZ2RVhqQ1Y3YXJLZ1BrN3MtZmo0YTNBWFZkZzVETFkwd1RVVU1JUUI1ZnBXWE9iVzd3TGRfUUZIZTJpXzVxYzVNSG9mYU4zajJqWmJicDlXc2Zn?oc=5",
+   "source": "ESG News",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Sec. Frederick Go calls for faster offshore wind development to strengthen PH energy security",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWDkwVy1wZWJoQk9JcGU3QjF1NTc0SHlPa2NwTHUwRmVXUVVHTmdkdFdIWW93R3FtS2FZZWV5Z01OU2RFSWZyeGRDNy10YVFjd2hhQ3IyWlNhTExaVTcyZXBRbnZfTlFHNDUySkdYWmR1ZW02czdrNUdWRmNJQUU0dGRDSHJpdTNvdmgwaUJ6VWtxMjlQakZzWWp3RGdtSklIb0M5UTZ3QzJLeXg5bTZnOGdVdHhBNUU?oc=5",
+   "source": "www.dof.gov.ph",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "CIP urges North Sea zones for combined offshore wind and hydrogen",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KNzVzRDI3VXJOSVZLTWF0MGlmMzI0THlfVjFjQXJUSk9UTGRxdlNhNXYzVjlGQVNLVDlMQzFNTnpRaWlpSnpCUkFDMU5ObjYyRDVzZlpobW9ES0dValdyR2hpQU5mZE5VWUZj?oc=5",
+   "source": "EnergyWatch",
+   "date": "2026-12-28",
    "img": ""
   }
  ],
@@ -67,15 +67,15 @@ window.NEWS={
   },
   {
    "title": "Van Oord Formally Marks Installation Scope Completion at Baltica 2 Offshore Wind Farm",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeU1qLXNjRTFVb0YtRm05bzV5dkZSOENPMVNXaGpVOS1QUGF4aWlRR3BIc3R5TzZ3TzdfcFMwaVJwWEd5Q0NlX053azhGNXNPZXJ1QmhwTE41X3BkRVAxU0IwVmgtMm5lb1dBQlY4bUtGMFZxY2JuSnQ3bkQ2LXNSWXZiWk9Hb09hQng0S0lDRm9jRGp5aU1ZakFHbWNjN1RVU2NYYTE1RQ?oc=5",
-   "source": "Offshore Engineer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmZxMUNNWHpPcEpUTG5iOGhONmpnU3gzQWExRHRtR3RPTDUzSTc0d1BXSDRVZWdIQnJpWl93OXlwMkFveXphTmV6S0lyZVhVNlBxdFFqV25rYUZYNEpzWmlMV3Zfb0ZDdktQa2J2SzUzSnhoLWtLOGNma2FDazdYRmdnMlBPTl9FVVRUU191eUN3RHlzMlBaeGE5U1VUVVU3ZHZfc3ZCanVUVHpyUE1zLTlkc1J5NU13TU9YM1dfUEYxeGlUTnN3ZWhSWQ?oc=5",
+   "source": "Windtech International",
    "date": "2026-12-23",
    "img": ""
   },
   {
-   "title": "WFW advises PGE on acquisition and resale of stake in Polish Baltica 3 offshore wind farm",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdIX25JeG4yWGlGUmptWHZqc1ZyQ2F5cE9SYk1pVGk2LU80YlIxZ0ZmbGl6WnRwaVNxQmVJN2lYeHdweFNLei1DWjlZbV9IMjJ6TWhZWG5DczAwVnRVU2lSZDBiOEQydFJUS0k5WDlBcDZSTE81dm5TcjZUMElqUFh0X29lcXEwbmt4cGRMUDNzWExjaTRBUU9XMTh0c252cThvRXBxVXhHa0FwdEoteFZmTlpRS1daWVJUeTB2aE5qU2pQRmhKaTUzTnF4dw?oc=5",
-   "source": "Energy Global",
+   "title": "First Monopiles for Norfolk Vanguard West Offshore Wind Farm Completed",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTUtOHVaczFYMV9teGp3LUczMm16d2ZWdUgwaGE4Z2pnWXZlNzA4OHdpRE1aZEtseVVMV0hxRElSWXA1bUxZdnR6bGFsYkhtLW05TWVGaXZLTDhLNXZlWjZicGRxRUEyOTRxay16M3JnZjQzX1JmYjRIZ2RrLUtIVURhT1BLaG1Ka1EyRVZ2MjlSQ29pN0llQzM2a25uUkVGM09aV1RfdXV6ZzFjRm9n?oc=5",
+   "source": "Offshore Wind",
    "date": "2026-12-23",
    "img": ""
   },
@@ -101,9 +101,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Vard Lays Keel for Second UPO Commissioning Service Operation Vessel",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTQzazdpajVKTW5GRVlROURTNERCakxXR3dINXVxNDBrMFdGWW1HV25heW5kdGZEX2RzR0RKSlpHZEFsbl9VZF95MXB0ZTQ4RnZHaGRFZ1ZRZGdvYWR6MzRMRnNfVDkydzQtQzdDYjBBb1JuY2VLUkt2ZVNIU1FSR2IwcGx6MWRNQ1M2MjVqVWJjUWF4WFZVWW9kX19tazFwMkYyUkFEMV9kU1Q2?oc=5",
-   "source": "Offshore Wind",
+   "title": "Japan's TODA Joins Pentland Floating Wind Project as Hexicon Exits",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1FraldLLUdEakF2bTVxdlY5U0tlWkQwZGhSUmxxeXlUeUlmUDhSdmd4SlptUmRhRUxabWsyVnRqSDE4SGJwc2VabU5HS1lveFNCNGlDeVNUMGM0czlNZEhZVVlwc1N5SWRzdTRnWl9lX3B1NmRScmtnblpMZVNMa3N3QXF6SFFjd1VSWWZpRmVyZ2o2X2ZpQUNlM2lrb1FpM3VOTlg2SQ?oc=5",
+   "source": "Offshore Engineer Magazine",
    "date": "2026-12-21",
    "img": ""
   },
@@ -117,47 +117,61 @@ window.NEWS={
  ],
  "cadeler": [
   {
+   "title": "Cadeler signs €200M–€300M European offshore wind foundation contract",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjBWdEhPN2ZONThsWjhDRHBNMDBFZnQzVnctQ1IzSmhpQlB4NGxNSTYyUF84TXZPcTNkWFpKSmJ3NXA3SnhxNFVfLThWeUpmbXNGbU56b0tfbVJmNDFLTGl3bHh5aHVrczJUMEpwYUF3MTVZbXVxODBvQUdwdkprYVc4dWgtbEp5VmozeE1jS3liemhUTXdNdkpVUGlnbUVuUy1FeFVn?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Cadeler enters into a “significant” agreement on foundations for offshore wind in Europe",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NSGRDaHRlbGt3VGdtcmJyQzlqRTctNkRJTk5wUUhpNWZCb3dCYTA4cTgtNzVlUUl4RDhuSlNzUmpuUmVmQkFJcHRFU2VRaDhGcWhmbVVNbTRtVkVPT1E1bmVtRERhV09Zem00?oc=5",
+   "source": "EnergyWatch",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Cadeler Lines Up Two-Vessel Offshore Wind Job Worth Up to $320M",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzVEUVgtMURZblA4bDFfXzlabkFCa25PRkFwRW4yOGstOURtS0JaTGFpSmlfUF85VmRiNnRnLUVubS1mR0xoeF9fZzVYVGo2SGhqMGt0bmhVMWNiaGhMUHJJSU1yWURCMkdZeGlPeHM0ck1PVVlMOG5iRTBxUUtJTFA5UHE3Rms?oc=5",
+   "source": "Marine Link",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Cadeler wins offshore wind contract worth EUR 200 million to 300 million",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGt5MWtmVzMya1JHVjBVal9CeU5ycmpmNGNta2RSek5uQWkyd0d2eVRUSG9TNWNEWVpQTGhscExUbVpjSU9qenpFRE05Wm43Mnl5bW8wZXNIbmhxcW9HMTdHakttZ1FMNmFKZjRjeWN2dEkyRHI4RmRGN01lbFZOM2ExRk9TdE1MRHJ5RUpvU0dNZ19kdFZDa0tJMA?oc=5",
+   "source": "energynews.pro",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "WisdomTree Asia Defense Fund declares annual distribution of $0.1209",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQzljRnlXQjl0ZFhiN1dlbUdVU080ZkJMM0F1bmxSR25ucHYtNS1ZNnhWXzE5QllQV19SandaelN4ZzYwVTNYRXgtZHU5T0E1X3NFcjlPUDM4a0swemRmR1YwT0l0REU3STdZVk1wWExHd0pWNXc1dFdLSXo5ai1qT3NwbHFxOGRhMThqV0czMVlPU2Nua3ZSTjcxWFhfLVZLWVFZaHJiWnYza0dwd3BhUzB6RWNsQTBKUzNjWlVLTDF4VFNYaEZ1LTRn?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "Cadeler Wins European Wind Farm Foundations Contract - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWE1QRk5TSlJDSy05cmlLVDFZUFZBbkJKcVoyejFmOEt3WG9oVzJtZjUwSy1zVEtrWk5QUmE5NnhFYlBrZDFTMTRwX25uVmFzNEx5eGw5cDAxZGNscXpjS0pvbTFDUTg5Qnl6T0lxYXliR19vTlZzeHhvNFgzdnVZTmdmb3gtM2xFQ0NHWXI0ejlWQQ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
+   "title": "20 Stocks Moving Premarket: Cadeler shares rise in premarket trading as €300 million offshore wind contract leads stock movers",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOb0s5NXVjV1Jwb1dmc2xkbzc4cThNYmQ5WW9Palc4Ry1zUXRYN3FVVGx5ZjFWajdLWTlwRGtSZEItaEhxejIwd0lHb05TQ1dOMFFIVE9rRlIwTzQtWjNEZlhQUFZYVmdrekZvaWpaaE12NVFnbTY4aGRNZWxGZzJuVW5Mb24wNndrai1SaU5ncTJHZkpwTjBhTnE3dWpVSzF1cnpSOGVjWXByUzY5bmF0d0hnOW81cmFXV2hJZG5PSDdLUVZGcXBBSjk5UWpyamZ6a0RtWnFlU0lNY0dEUFpfdTItV1QwSm9JTEdwU0FKc1A5OTktZk40Y2pKc3Z1OHRTM19Z?oc=5",
+   "source": "Business Upturn",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
    "title": "Deme Group NV (DEMEB.XD) H1 FY2026 earnings call transcript",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmQ2dHVCOFpwWU9IU3NzbjlNdzFwSmZCY2lRN3dqakhoYTVnMUZFMUZqcDl4MTR5dWNLMkUyMTd4blZiSldOemRLV3J2RUpLajZfS0lPXzY4SF9HZmpTRlhYTlBYdkNncnNwUnNrbzViLWJJZ3hIZjNVNkw1UmJtRFNVenZpT29OT1BJU1A3WGxCQQ?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-23",
    "img": ""
-  },
-  {
-   "title": "Cadeler signs vessel reservation agreement for Berwick Bank B",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0FTTVA2UG9QVUVkckMwYWtabURVM0ZXNUJiX0Fqc1ZBbnRWTzdDRktvUzdzd2JHeEE2NmJxODNxSHZ0NjhkZVlQOWtjc2tUM0h1b3NzTFhPQjV1MWpkRVJScEFxamhERHhNaGRHanJPOE94VlBFV2NLMnNUYmczZ3RCNklld1lSel93dkNKdkROOEZMcG9HMTl2UkJkT3d3dlFHQUtsaWZMTUF4b05iaGpnd3pqX3BXcUtFaEpXQzY?oc=5",
-   "source": "Windtech International",
-   "date": "2026-12-21",
-   "img": ""
-  },
-  {
-   "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGg4QWpKTHV6c2gzb2ppc2dPTm9oTE9Fd0NrbUdIay03a3lKWm1OQjZNWkdzQndOSUdqclh5Mk9TRUk4cTVLSk1DTjVUSGtJXy02U0ZySHJBUGN1Q3pSNmRSN04zenoyRUNlTG5VbENDd3hnZktPY3lXMHA3djRLYXo5MFMtQ3RtQ2RQSmJHS01Qc3hlclp1ZlFiZ04wdk5yOUdkb05KY3UxM2pWSUNleXV6TQ?oc=5",
-   "source": "Offshore Engineer Magazine",
-   "date": "2026-12-14",
-   "img": ""
-  },
-  {
-   "title": "Overall Construction Progress on Formosa 4 Reaches 30 Pct, Cable Landfall Drilling Completed",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaUlmWW04bzdZbTZ5eTNDeGgzUklpbzZxSnVaUXk5ejJ2Rnc0RFJzdXlUTWxucHY0QnVzaEZVYVhodk9yeG85SDZjUnZ2ZWJBbmZzcUN4Q0lDb1RxZWpuSVJDRGIyQjZtbHNtOFZfWU5kSlZLUEY3UFh4eDcydUZEemxScmVmNW1lN0RNWDZFYm45LWl4REhfVlYxUzJmU3h3OTRlUDNFc2dyaVVqUUpSWGNibHM4YWM0S056bmdka3l5RnF1TGMzdzlTRQ?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-12-10",
-   "img": ""
-  },
-  {
-   "title": "COLUMN | The Twelve Days of Christmas 2026: Six abused journalists, five extra ADES rigs, and four new WTIVs at Cadeler (part one of two) [Offshore Accounts]",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcWZHbHFDbHhsVmpYS2E0YWhYOHBKYlB3amE3LTlOOVpsY2VhNXdsSXItZkFzNHplTUJ6dGk2aEVPUlJUalo4SnAyM3I0LUpOLUlmRWREcU1XNW1MMzFvMkdnaHBMTlJ0RktDWlZSTWRXdWNMZjRwWjBvWmxkY2RGSFhjWTNtTk5ENVUyUjg0cGVqNl9TVmlHZ0Zob0d2UTRRb1Q2cXJlM29VeUVZYURhZ1BLNVlBVDUydUk4dTktRF84YjE5RUM3T3VRTVBLUHducjIzQTQ5NEhEOS1iT2Zob0JsT0c2VVVPVFRTRDhHMWU2TGlrZi1ZLVlwdjAxRWNnZ1ZmVDhMbW56Qm40NTlsS3lNbl90Z9IBowJBVV95cUxQRWtscEhIZkxSVlF1eWltVVkzVzlfMkhXN2pfdVhueGFOMWZlZzhmZjRfbUtXNk9UZmhVblVQbE1ieUphTUtaLXZDMW42NVJyRW02aU45UXItejlfSlJ4ZmtfM0NydkF1dS1sSktLUElNRXdoYXZ3MjBqVE52LXJISkRwUzJMSEIzZjZZWnE5OGo2MFY0MGpXd2lDaTZGbEJnWTVDTUlZZFNNTDZ5eVE4c2RZZDFqeHhpYkRTclpwalVPd0tZR3NtVGE1VERqZzB2SHpORktyOG9rQTlPbGx5SXJRcFBUUnkzREtCRUR5TU16SFYtRWFVUWVxZU9VckFoNXBkODFMT0NwU2FDNVd2NWlwSTFpMjFJMk56QWFqd0hpazg?oc=5",
-   "source": "Baird Maritime",
-   "date": "2026-12-07",
-   "img": ""
-  },
-  {
-   "title": "NOV secures Hanwa jack-up vessel contract",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHEtdTFmamhka3RDT0U4SXpSNEtMTVMwV0Njamc5NlVOaFlXbjNKM0NvWUdjVnVzZkVERVVvTFNZVDJDOFZlN1p2QW9mRUxJUjVkWE9abi1NVEt1d1RSNWJHRTJ5UDRGRGJHN1NMLXdIZ0xKMlJNcXFKQnlhcnFPUTVTRi1pUW9kOFE?oc=5",
-   "source": "TGS 4C Offshore",
-   "date": "2026-12-02",
-   "img": ""
   }
  ],
- "updated": "2026-12-28 01:48 UTC"
+ "updated": "2026-12-29 04:03 UTC"
 };
