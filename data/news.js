@@ -1,6 +1,41 @@
 window.NEWS={
  "industry": [
   {
+   "title": "PH offshore wind push gains momentum with pilot project",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZExIRmxSN19vV1l5VUpuMnptbVRwR2M3WW1Oa3hMTldKdExIeHdsYnZfOHN0M2FKbmk1cFhMb0c5S21oTEZpREVyaHhUbGNfTmo4WjcwZ29UVHpXU2lBWHJJdjd1Y0JxVlgwb3BKVGxxYnZKTEV1YUVyX2ZZVmh6a2FlSkhjT0NtaFA1c1k4bnhVQUc3dmsyYjF3?oc=5",
+   "source": "thephilbiznews",
+   "date": "2027-01-02",
+   "img": ""
+  },
+  {
+   "title": "Philippines seeks to advance offshore wind development",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNlYS1la282NjhDejdNOXFqbXJuRUhjRTdUUnloTW5oODBKd1l4SllBQTZFUzVGRTZmYVd5d1NrM1V6eVFoMnFiYzRMR3V2Wmw4RWhGZnlReU42WWdPbjk2M1c4dXd6eTVJbnZpdHpKdkFWSDUxTHZucHV4OE9fWTRHUWRUNjF2em5jMG1KdDgzT1VoeVJBdWpRNUwtOXp3Rkk2SnhzR1RNNjQ?oc=5",
+   "source": "Windtech International",
+   "date": "2027-01-01",
+   "img": ""
+  },
+  {
+   "title": "Paving the way for 11,200 MW of offshore wind and 16,800 MW of LNG in the North.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmozeTdxUkwtY1RaUHpySm9uSnM1cEwxWkFHblRLcnVFTWIyZjl6bGFtWF8zZWV0cGF6Nk5WUXR1U0l3OUVPVnRYeHpMWE9wX2NQZ0FkZkxScHlsZkttdWJERDhVMDBSZmkya0VUS2J6dEZFT3k1TnY0YWlMQlZOeTJQUHIzc0traHFpNkVqdl8zc0x5ZGh4eWFR?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2027-01-01",
+   "img": ""
+  },
+  {
+   "title": "The girl in the soldier's uniform: 'Small but mighty'",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xVVhnNWU4Y0FIMnFqYndMRk0tTkdsWjRHZVZZbG9kQ2hXN2MtM1JVWU9JZE1haS1TNjU3X0ZhQ3p2dHlWVkxFN0M0REtHdTFQVzRibm0tMlV2MWczeEl6Y3pvaw?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2027-01-01",
+   "img": ""
+  },
+  {
+   "title": "Off Japan's Goto Islands, researchers read the sea like an invisible guestbook beside floating wind turbines, finding horse mackerel DNA peaked at 2,280 copies per liter near the structures",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MQWZTQUUxTGl3VDlLbkI2MVhXeE5KRFlfSkVhOHVBNUVVUmtfeGRiQklXZi1ITzlFRXNHeGJnd3BBZUdyaHB4LV9QR3BvNVBDeTd3QlpqZkhueXpVenVOMDJ5cjZpQWZXZXdmaTRHYkZibC04aVE?oc=5",
+   "source": "EcoPortal.net",
+   "date": "2027-01-01",
+   "img": ""
+  },
+  {
    "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjRDdmlUcE1CU0tYZXhhblFyZENBRV9PQzJVWDVkdzAxbFlvb0hlX2FlS2owMmRPMUFnUDlWRzFBWjFTMTRMQVFzN25kbzM4NHV5RHdTb3I0c0g0a01IWUtxYWJiNWVWcGZUTU01S3NPYmYxd094ZmFCY3g5UkpMYUxMWS1VS2JFektEN1lvMFg4bWR6al92X0dVQV8zOTVoVmNfZ2J3amtkc25pTW1qU9IBtgFBVV95cUxOMUZhUUp6dFdvZWptTkpRSW5FSkswVWd0dXVpYXl1a1VQNjVUVjNQWExlX3ZuTkpKd3djNWtNV3FySHVhTGxHaE9FaUVTb1JMSVFtLXQ4R2JzZENWaWxrRnNrTEI3TXNneHNucXA0NkdQLWpTSjJLbkRxX3h2bGNNSHpxNnB2OHJPVF93N0cxUEVmM0UtU1VuVlR2OWdFSzFHU3htejVreEtzN1U4YkZyNlhmOHlfQQ?oc=5",
    "source": "Mongabay",
@@ -20,41 +55,6 @@ window.NEWS={
    "source": "energynews.pro",
    "date": "2026-12-31",
    "img": ""
-  },
-  {
-   "title": "Vard Launches Diesel-Electric Walk-to-Work Vessel for SPHI Marine",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzRuVEFTOF94Y3NlLVJnQndtSlRZNnN2YWsxa200aXM5ZTd5SkJFeTAyUHFGTGRRbDVkWXI5VElpYmk4anc5Y2hlcnN2TGJickxOSkxwOXlRbjdZR3VxcE1oMkdhdWg5bjF1NU96YWItdWpJNE1KWGM0WkV2ZFA1UWU2X3dMMXBiLWZrbUVRUzdhQkIwSnNkMlpxMFpIQXJvZmphZ3lLWW0?oc=5",
-   "source": "Offshore Wind",
-   "date": "2026-12-31",
-   "img": ""
-  },
-  {
-   "title": "CS Wind — Energy company",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lUDIwV0lFZ2Y3MjMtNTRXLUNyNHRBcFVod3pBdWdCejBYMFZXV1M3U0l2N2ZDSW12ZHdXVVZBd0JzMlYybDQ4aDRubktWa2s?oc=5",
-   "source": "energynews.pro",
-   "date": "2026-12-31",
-   "img": ""
-  },
-  {
-   "title": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRzQ1LS1EQ1VVZ2c5RWxzMXZjaGpWTVF0VnBtUEVWVHplWGNXcHNKbVVJa1RuZFF2eW14bVJhdU1XdEpqV2x5bVFkUzZ6blc3eFQ0MFBSYUpHY3Bjbml3clVkZENuSVhRR3lzVmtHUHhHMHlsSFcwWkFnYXFleXhLeHFzWmoyR3JkLU9Fa2VEV0k1MFlNNG9kRDZIc2tzdw?oc=5",
-   "source": "Nikkei Asia",
-   "date": "2026-12-31",
-   "img": ""
-  },
-  {
-   "title": "KRISO Demonstrates Offshore Hydrogen Production on Floating Barge, Secures Core Tech",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01OU96TEprZGlsU1ZiMTVGQmJwNTRPMV9wd3hRZXotZFRTMFpwRmdrSGVqOW01VWt5dDV4UjZkbHBRdUtGUHlmWnJvV2hORGpoeGlocjUxSUxUc01xcHlvaWpzazFLSndPNHQ4V3V4V2pJaVY3?oc=5",
-   "source": "Businesskorea",
-   "date": "2026-12-31",
-   "img": ""
-  },
-  {
-   "title": "Vestas bags 600MW APAC offshore wind deal",
-   "url": "https://www.renews.biz/offshore-wind/vestas-bags-600mw-apac-offshore-wind-deal/",
-   "source": "reNEWS",
-   "date": "2026-12-30",
-   "img": "https://www.renews.biz/wp-content/uploads/2026/12/2025-Vestas-Offshore-V236-He-Dreiht-1529-Web-300x200-1.jpg"
   }
  ],
  "competitors": [
@@ -69,6 +69,13 @@ window.NEWS={
    "title": "Vestas announces a 600 MW order for an undisclosed offshore wind project in Asia Pacific",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzY4Y1lNWmRENnZzVHhIU0dRSXZrd041Q2w2aHRaSVFUdnZrQlRGSFVCc2FWaDFxY2hueTBWanZKLWZLb2tHbmtfcWUyUzJYVmVtMVh6cmtERHdVWGdwT2JMMndRUTBOT25nelpWWXlFdXlKWEtMTi1MS3cyaGZDQURvS2t5V2Z6RVpOZHRmR3FWWFFxQVNmVjFXQkpaUzVr?oc=5",
    "source": "Offshore Engineer Magazine",
+   "date": "2026-12-30",
+   "img": ""
+  },
+  {
+   "title": "Jan De Nul starts operation of newest cable-laying vessel",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmtTRzhucHA2Tm5ZT2dkVElEZGV0MEc5a1A2bXVmUXFzVDN0aUdOeWtWUkR5eVY3NjMwMmhXNHJpSGNURjFDbHc3UjMwcE5DNzAzNURpZXBWMkxSQ1YweXF6ak5zYjVMM2oyS0hOdUNxNnNtMVYtYmp1bnJ1eXZoODVrTlpVWUlzNHJFTDhwUm53Yzd1Q250ZHQ0VC10YWRjQ0UwZ2xCRzJmRDhZ?oc=5",
+   "source": "Shipping Telegraph",
    "date": "2026-12-30",
    "img": ""
   },
@@ -101,16 +108,9 @@ window.NEWS={
    "img": ""
   },
   {
-   "title": "Van Oord Formally Marks Installation Scope Completion at Baltica 2 Offshore Wind Farm",
+   "title": "Van Oord completes installation work for Baltica 2 offshore wind farm",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmZxMUNNWHpPcEpUTG5iOGhONmpnU3gzQWExRHRtR3RPTDUzSTc0d1BXSDRVZWdIQnJpWl93OXlwMkFveXphTmV6S0lyZVhVNlBxdFFqV25rYUZYNEpzWmlMV3Zfb0ZDdktQa2J2SzUzSnhoLWtLOGNma2FDazdYRmdnMlBPTl9FVVRUU191eUN3RHlzMlBaeGE5U1VUVVU3ZHZfc3ZCanVUVHpyUE1zLTlkc1J5NU13TU9YM1dfUEYxeGlUTnN3ZWhSWQ?oc=5",
    "source": "Windtech International",
-   "date": "2026-12-23",
-   "img": ""
-  },
-  {
-   "title": "Glasgow Startup Secures Innovate UK Funding for Push-Button Offshore Wind Foundation Connector",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTB0Nk5FRVdKMGRVMG5MYkNnQk9YX1hNYVNnUFdtTTMzQ0pua1R4Smh2QTJLU1RjMnk5ZW95SVJ5WFhuNlBZcERrdHlFUklCRjAxWXFvLVZVS0VPUlFHTUo1LWRzRGdYanl2VTRuSWRrbmVwaExPRFF5bm9sMG5KaWs0X1RUYlF1OXQwRk5Ta3J3OEloSDd0NHNtQmhueGpXYmZCRGRvYlFWcGtsM29yV3VEc1FMOUg5MWg5dHgzaGtSZW1ua29ybmIxMVY2V0k?oc=5",
-   "source": "Offshore Wind",
    "date": "2026-12-23",
    "img": ""
   }
@@ -159,19 +159,19 @@ window.NEWS={
    "img": ""
   },
   {
+   "title": "Cadeler wins offshore wind contract worth EUR 200 million to 300 million",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGt5MWtmVzMya1JHVjBVal9CeU5ycmpmNGNta2RSek5uQWkyd0d2eVRUSG9TNWNEWVpQTGhscExUbVpjSU9qenpFRE05Wm43Mnl5bW8wZXNIbmhxcW9HMTdHakttZ1FMNmFKZjRjeWN2dEkyRHI4RmRGN01lbFZOM2ExRk9TdE1MRHJ5RUpvU0dNZ19kdFZDa0tJMA?oc=5",
+   "source": "energynews.pro",
+   "date": "2026-12-28",
+   "img": ""
+  },
+  {
    "title": "WisdomTree Asia Defense Fund declares annual distribution of $0.1209",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQzljRnlXQjl0ZFhiN1dlbUdVU080ZkJMM0F1bmxSR25ucHYtNS1ZNnhWXzE5QllQV19SandaelN4ZzYwVTNYRXgtZHU5T0E1X3NFcjlPUDM4a0swemRmR1YwT0l0REU3STdZVk1wWExHd0pWNXc1dFdLSXo5ai1qT3NwbHFxOGRhMThqV0czMVlPU2Nua3ZSTjcxWFhfLVZLWVFZaHJiWnYza0dwd3BhUzB6RWNsQTBKUzNjWlVLTDF4VFNYaEZ1LTRn?oc=5",
    "source": "TradingView",
    "date": "2026-12-28",
    "img": ""
-  },
-  {
-   "title": "Cadeler lines up two vessels for European foundation job",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUpyY2xjLVZfU0cxdFJwRzJBWjZpTkJBaUVLN2FrTGlnWi1uTlotV0tYLVhrWmFxVGhEbW9kLWxlMWFkRVFyZGEtb203VUpUVmVRTUF5b3VPbmlBT1cwak9raEtZbUhiRVRhSXNPeWhYNlY4dzAxRU9MaWp1ZTBWbGxBT3Q0UQ?oc=5",
-   "source": "Splash247",
-   "date": "2026-12-28",
-   "img": ""
   }
  ],
- "updated": "2027-01-01 02:18 UTC"
+ "updated": "2027-01-02 02:19 UTC"
 };
